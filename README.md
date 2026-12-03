@@ -16,6 +16,11 @@ Dokumen terkait:
 - [PLAN_MAIN_QUEST.md](PLAN_MAIN_QUEST.md): rencana Main Quest Data Science.
 - [checklist_data_science.md](checklist_data_science.md): progres checklist.
 
+## Kolaborator
+
+- [@icans007](https://github.com/icans007)
+- [@syfworkspace-lgtm](https://github.com/syfworkspace-lgtm)
+
 ## Sumber & keterbatasan data
 
 | Bagian | Jenis | Sumber |
