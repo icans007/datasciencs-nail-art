@@ -60,7 +60,11 @@ section[data-testid="stSidebar"] h2 { font-family: 'Newsreader', serif; font-wei
 /* kartu KPI */
 div[data-testid="stMetric"] { background: #fff; border: 1px solid #e8e1da; border-radius: 10px; padding: .95rem 1.05rem; }
 div[data-testid="stMetricLabel"] p { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: #80776f; font-weight: 500; }
-div[data-testid="stMetricValue"] { font-family: 'Newsreader', serif; font-size: 1.9rem; font-weight: 500; color: #2b2623; }
+div[data-testid="stMetricValue"] { font-family: 'Newsreader', serif; font-size: clamp(1.3rem, 1.9vw, 1.9rem); font-weight: 500; color: #2b2623; }
+/* jangan potong teks dengan "..." */
+div[data-testid="stMetricValue"], div[data-testid="stMetricValue"] > div,
+div[data-testid="stMetricLabel"], div[data-testid="stMetricLabel"] p, div[data-testid="stMetricLabel"] > div {
+    overflow: visible !important; text-overflow: clip !important; white-space: normal !important; word-break: keep-all; }
 
 /* kontainer grafik */
 div[data-testid="stVerticalBlockBorderWrapper"] { background: #fff; border-color: #e8e1da !important; border-radius: 10px; }
@@ -145,7 +149,7 @@ kepala(SUMBER_INFO[jenis])
 
 # ------------------------------------------------------------------ filter
 with st.container(border=True):
-    f1, f2, f3, f4 = st.columns([1.3, 1, 1, 1])
+    f1, f2, f3, f4 = st.columns([1.5, 1, 1, 1])
     tmin, tmax = df_all["tanggal"].min().date(), df_all["tanggal"].max().date()
     rentang = f1.date_input("Rentang tanggal layanan", (tmin, tmax), min_value=tmin, max_value=tmax, format="DD/MM/YYYY")
     status_ada = [s for s in D.STATUS_URUT if s in set(df_all["status"])]
@@ -166,7 +170,7 @@ if df.empty:
 m = D.metrik(df)
 pct = lambda x: "–" if x is None else f"{x:.1%}"  # noqa: E731
 st.write("")
-k = st.columns(6)
+k = st.columns([1, 1, 1, 1, 1, 1.6])
 k[0].metric("Reservasi", f"{m['total']:,}".replace(",", "."), help=f"{m['per_minggu']:.1f} per minggu" if m["per_minggu"] else None)
 k[1].metric("Selesai", f"{m['selesai']:,}".replace(",", "."))
 k[2].metric("No-show rate", pct(m["no_show_rate"]), help="tidak hadir ÷ (selesai + tidak hadir), sama dengan FR-10")
