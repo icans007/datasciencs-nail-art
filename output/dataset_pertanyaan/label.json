@@ -1,0 +1,99 @@
+{
+  "versi": "v1.0",
+  "status": "Baseline sesuai project plan (disusun DS); tim AI dapat menyesuaikan",
+  "riwayat_versi": [
+    {
+      "versi": "v1.0",
+      "tanggal": "2026-11-21",
+      "oleh": "Tim DS",
+      "perubahan": "Baseline 11 label sesuai project plan; 'lainnya' diganti 'di_luar_konteks'; ditambah aksi_asisten, fakta, dan asal per label."
+    }
+  ],
+  "aksi_asisten": {
+    "jawab_dari_fakta": "Jawaban generatif HANYA dari fakta_usaha.json bagian `fakta`; tidak boleh mengarang.",
+    "arahkan_ke_reservasi": "Arahkan ke halaman reservasi; ketersediaan slot selalu dari backend (GET /availability), bukan model.",
+    "arahkan_ke_cek_reservasi": "Arahkan ke halaman cek reservasi (kode booking + no HP); jadwal ulang lewat kontak studio.",
+    "balas_sapaan": "Balas sapaan singkat lalu tawarkan bantuan.",
+    "arahkan_ke_kontak": "Tidak menjawab isi; arahkan ke kontak studio (WhatsApp/Instagram)."
+  },
+  "fallback": "Bila keyakinan model rendah atau input ambigu → perlakukan sebagai `di_luar_konteks`. Input kosong ditolak sebelum ke model.",
+  "label": {
+    "harga": {
+      "definisi": "Menanyakan harga, tarif, kisaran biaya, atau total biaya layanan.",
+      "bukan": "Cara membayar/metode bayar → `pembayaran`. Promo kerja sama/endorse → `lainnya`.",
+      "aksi_asisten": "jawab_dari_fakta",
+      "fakta": "harga",
+      "asal": "Interview: harga ditanyakan berulang di WhatsApp; project plan: asisten tidak menetapkan harga, hanya menyampaikan harga katalog."
+    },
+    "layanan_desain": {
+      "definisi": "Menanyakan jenis layanan atau desain yang tersedia, termasuk apakah layanan tertentu ada atau bisa dibuat.",
+      "bukan": "Harga layanan → `harga`. Lama pengerjaan → `durasi`. Cara memesan → `cara_reservasi`.",
+      "aksi_asisten": "jawab_dari_fakta",
+      "fakta": "layanan_desain",
+      "asal": "Interview: layanan & foto desain dikirim satu per satu; katalog adalah fitur wajib."
+    },
+    "durasi": {
+      "definisi": "Menanyakan lama pengerjaan layanan atau estimasi waktu selesai.",
+      "bukan": "Jam buka/tutup studio → `jam_operasional`. Ketersediaan slot → `cara_reservasi`.",
+      "aksi_asisten": "jawab_dari_fakta",
+      "fakta": "durasi",
+      "asal": "Katalog layanan (durasi per layanan); dipakai customer memilih slot."
+    },
+    "jam_operasional": {
+      "definisi": "Menanyakan jam buka, jam tutup, jam istirahat, hari buka, atau hari libur studio.",
+      "bukan": "Slot kosong untuk tanggal tertentu → `cara_reservasi`. Lama layanan → `durasi`.",
+      "aksi_asisten": "jawab_dari_fakta",
+      "fakta": "jam_operasional",
+      "asal": "Interview: jam buka ditanyakan berulang."
+    },
+    "lokasi": {
+      "definisi": "Menanyakan alamat, lokasi, petunjuk arah, parkir, atau patokan studio.",
+      "bukan": "Layanan panggilan ke rumah ditanyakan sebagai layanan → `layanan_desain`.",
+      "aksi_asisten": "jawab_dari_fakta",
+      "fakta": "lokasi",
+      "asal": "Interview: lokasi ditanyakan berulang."
+    },
+    "cara_reservasi": {
+      "definisi": "Menanyakan cara memesan, ketersediaan slot/jadwal, atau ingin membuat reservasi.",
+      "bukan": "Membatalkan/mengubah/mengecek reservasi yang sudah ada → `cek_ubah_batal`. Jam buka umum → `jam_operasional`.",
+      "aksi_asisten": "arahkan_ke_reservasi",
+      "fakta": "cara_reservasi",
+      "asal": "Use case: alur reservasi mandiri; project plan: asisten tidak membuat reservasi/memastikan slot."
+    },
+    "cek_ubah_batal": {
+      "definisi": "Mengecek status, membatalkan, menjadwal ulang, atau mengubah reservasi yang sudah dibuat.",
+      "bukan": "Membuat reservasi baru → `cara_reservasi`.",
+      "aksi_asisten": "arahkan_ke_cek_reservasi",
+      "fakta": "cek_ubah_batal",
+      "asal": "Backend FR-05 (cek/batal dengan kode booking + no HP); project plan: asisten tidak mengubah jadwal."
+    },
+    "pembayaran": {
+      "definisi": "Menanyakan metode pembayaran, DP/uang muka, bukti transfer, atau waktu pembayaran.",
+      "bukan": "Besaran harga → `harga`.",
+      "aksi_asisten": "jawab_dari_fakta",
+      "fakta": "pembayaran",
+      "asal": "Interview: pembayaran di tempat (tunai/transfer/QRIS); DP di luar scope."
+    },
+    "perawatan_keluhan": {
+      "definisi": "Keluhan hasil layanan, perbaikan/garansi, atau cara merawat kuku setelah layanan.",
+      "bukan": "Memesan layanan repair/remove sebagai layanan baru → `cara_reservasi` atau `harga`.",
+      "aksi_asisten": "jawab_dari_fakta",
+      "fakta": "perawatan_keluhan",
+      "asal": "Interview: keluhan setelah layanan (mis. kuku lepas) ditangani lewat WhatsApp."
+    },
+    "sapaan": {
+      "definisi": "Sapaan, ucapan terima kasih, salam penutup, atau basa-basi tanpa pertanyaan.",
+      "bukan": "Sapaan yang disertai pertanyaan dilabeli sesuai pertanyaannya.",
+      "aksi_asisten": "balas_sapaan",
+      "fakta": "sapaan",
+      "asal": "Pola chat customer: sapaan/terima kasih tanpa pertanyaan."
+    },
+    "di_luar_konteks": {
+      "definisi": "Di luar konteks studio atau terlalu ambigu untuk dijawab; diarahkan ke kontak studio.",
+      "bukan": "Pertanyaan tentang layanan yang tidak tersedia (mis. eyelash) → `layanan_desain`.",
+      "aksi_asisten": "arahkan_ke_kontak",
+      "fakta": "di_luar_konteks",
+      "asal": "Project plan: pertanyaan ambigu atau di luar konteks diarahkan ke informasi kontak."
+    }
+  }
+}

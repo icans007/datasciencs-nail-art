@@ -1,0 +1,72 @@
+[
+  {
+    "tanggal": "2026-04-14",
+    "hari": "Selasa",
+    "alasan": "owner sakit",
+    "jenis": "pribadi",
+    "status_tanggal": "pasti"
+  },
+  {
+    "tanggal": "2026-04-15",
+    "hari": "Rabu",
+    "alasan": "owner sakit",
+    "jenis": "pribadi",
+    "status_tanggal": "pasti"
+  },
+  {
+    "tanggal": "2026-05-14",
+    "hari": "Kamis",
+    "alasan": "Kenaikan Isa Almasih",
+    "jenis": "libur_nasional",
+    "status_tanggal": "perkiraan"
+  },
+  {
+    "tanggal": "2026-05-27",
+    "hari": "Rabu",
+    "alasan": "Idul Adha",
+    "jenis": "libur_nasional",
+    "status_tanggal": "perkiraan"
+  },
+  {
+    "tanggal": "2026-06-16",
+    "hari": "Selasa",
+    "alasan": "1 Muharram",
+    "jenis": "libur_nasional",
+    "status_tanggal": "perkiraan"
+  },
+  {
+    "tanggal": "2026-07-20",
+    "hari": "Senin",
+    "alasan": "cuti keluarga",
+    "jenis": "pribadi",
+    "status_tanggal": "pasti"
+  },
+  {
+    "tanggal": "2026-08-17",
+    "hari": "Senin",
+    "alasan": "HUT RI",
+    "jenis": "libur_nasional",
+    "status_tanggal": "pasti"
+  },
+  {
+    "tanggal": "2026-08-25",
+    "hari": "Selasa",
+    "alasan": "Maulid Nabi",
+    "jenis": "libur_nasional",
+    "status_tanggal": "perkiraan"
+  },
+  {
+    "tanggal": "2026-09-08",
+    "hari": "Selasa",
+    "alasan": "ikut kelas nail art",
+    "jenis": "pribadi",
+    "status_tanggal": "pasti"
+  },
+  {
+    "tanggal": "2026-09-09",
+    "hari": "Rabu",
+    "alasan": "ikut kelas nail art",
+    "jenis": "pribadi",
+    "status_tanggal": "pasti"
+  }
+]

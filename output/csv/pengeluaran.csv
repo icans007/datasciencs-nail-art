@@ -1,0 +1,38 @@
+pengeluaran_id,tanggal,bulan,keterangan,kategori,jumlah,metode_bayar,status_tanggal,flags
+P001,2026-04-01,2026-04,bayar sewa tempat,sewa,1500000,transfer,saran_v2,tanggal_saran_v2
+P002,2026-04-09,2026-04,token listrik + wifi,utilitas,411000,transfer,asli,
+P003,2026-04-21,2026-04,"kapas, tisu, cleanser",bahan,120000,qris,asli,
+P004,2026-04-23,2026-04,gel polish + base top coat,bahan,600000,tunai,asli,
+P005,2026-05-01,2026-05,bayar sewa tempat,sewa,1500000,transfer,saran_v2,tanggal_saran_v2
+P006,2026-05-07,2026-05,token listrik + wifi,utilitas,325000,qris,asli,kategori_diisi_dari_keterangan_cek
+P007,2026-05-09,2026-05,ganti lampu UV,alat,185000,qris,asli,
+P008,2026-05-15,2026-05,kapas tisu alkohol,bahan,70000,tunai,asli,kategori_diisi_dari_keterangan_cek
+P009,2026-05-20,2026-05,beli cat gel baru,bahan,600000,qris,asli,kategori_diisi_dari_keterangan_cek
+P010,2026-06-01,2026-06,bayar sewa tempat,sewa,1500000,tunai,saran_v2,tanggal_saran_v2
+P011,2026-06-03,2026-06,beli bor kuku baru,alat,350000,transfer,asli,
+P012,2026-06-09,2026-06,token listrik + wifi,utilitas,419000,tunai,asli,
+P013,2026-06-19,2026-06,bensin belanja,transport,20000,tunai,asli,
+P014,2026-06-22,2026-06,beli hiasan,bahan,40000,tunai,asli,kategori_diisi_dari_keterangan_cek
+P015,2026-06-24,2026-06,boost post IG,iklan,150000,transfer,asli,
+P016,2026-06-26,2026-06,"kapas, tisu, cleanser",bahan,110000,qris,asli,
+P017,2026-07-01,2026-07,bayar sewa tempat,sewa,1500000,transfer,asli,
+P018,2026-07-09,2026-07,boost post IG,iklan,200000,transfer,saran_otomatis,tanggal_saran_otomatis
+P019,2026-07-11,2026-07,token listrik + wifi,utilitas,274000,tunai,asli,kategori_diisi_dari_keterangan_cek
+P020,2026-07-18,2026-07,beli tisu & kapas,bahan,130,qris,asli,jumlah_mencurigakan;kategori_diisi_dari_keterangan_cek
+P021,2026-07-23,2026-07,beli gel polish,bahan,650000,transfer,asli,
+P022,2026-08-05,2026-08,bayar sewa tempat,sewa,1500000,transfer,asli,
+P023,2026-08-06,2026-08,token listrik + wifi,utilitas,286000,qris,asli,
+P024,2026-08-10,2026-08,"kapas, tisu, cleanser",bahan,120000,tunai,asli,kategori_diisi_dari_keterangan_cek
+P025,2026-08-12,2026-08,rhinestone + charm 3D,bahan,210000,transfer,asli,
+P026,2026-08-20,2026-08,beli gel polish,bahan,300000,transfer,asli,kategori_diisi_dari_keterangan_cek
+P027,2026-08-24,2026-08,ads instagram,iklan,50000,transfer,asli,kategori_diisi_dari_keterangan_cek
+P028,2026-09-02,2026-09,bayar sewa tempat,sewa,1500000,tunai,asli,
+P029,2026-09-07,2026-09,token listrik + wifi,utilitas,327000,transfer,asli,
+P030,2026-09-10,2026-09,bayar kelas nail art,pelatihan,750000,transfer,asli,
+P031,2026-09-18,2026-09,restock gel,bahan,700000,tunai,asli,
+P032,2026-09-20,2026-09,lain2,belum_dikategorikan,50000,tunai,asli,kategori_tidak_diisi
+P033,2026-09-25,2026-09,"kapas, tisu, cleanser",bahan,140000,tunai,asli,kategori_diisi_dari_keterangan_cek
+P034,2026-10-03,2026-10,bayar sewa tempat,sewa,1500000,transfer,asli,
+P035,2026-10-08,2026-10,listrik,utilitas,283000,transfer,asli,
+P036,2026-10-14,2026-10,alkohol 70% + kapas,bahan,160000,qris,asli,
+P037,2026-10-15,2026-10,beli cat gel baru,bahan,600000,qris,asli,

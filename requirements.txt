@@ -1,0 +1,13 @@
+# Environment analisis (notebook). Pipeline scripts/clean.py & validate.py cukup stdlib.
+# Setup:  sudo apt install python3-venv python3-pip   (sekali, di WSL)
+#         python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+numpy==2.3.4
+pandas==2.3.3
+matplotlib==3.10.7
+seaborn==0.13.2
+jupyter==1.1.1
+ipykernel==7.1.0
+nbconvert==7.16.6
+# Dasbor (dashboard/) & tes
+streamlit==1.50.0
+pytest==8.4.2

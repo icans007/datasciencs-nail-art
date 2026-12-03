@@ -1,0 +1,16 @@
+service_id,nama_layanan,kategori,harga_min,harga_maks,harga_tetap,durasi_menit,aktif,catatan
+S01,Manicure Basic,manicure,60000,60000,true,60,true,
+S02,Pedicure Basic,pedicure,80000,80000,true,60,true,
+S03,Manicure + Pedicure,paket,130000,130000,true,120,true,
+S04,Gel Polish Polos,gel_polish,100000,100000,true,60,true,
+S05,Gel Polish + Nail Art Simple,gel_polish,150000,175000,false,90,true,tergantung tingkat kerumitan
+S06,Gel Polish + Nail Art Full,nail_art,200000,260000,false,120,true,harga naik kalau pakai charm/3D
+S07,French Tip / Ombre,nail_art,140000,170000,false,90,true,
+S08,Nail Extension (Soft Gel),extension,250000,290000,false,150,true,"harga per set, panjang kuku mempengaruhi"
+S09,Nail Extension + Art,extension,320000,400000,false,180,true,
+S10,Refill Extension,extension,180000,220000,false,120,true,maks 4 minggu dari ext terakhir
+S11,Cat Eye / Chrome,nail_art,170000,200000,false,90,true,
+S12,Remove Gel,tambahan,40000,40000,true,30,true,
+S13,Remove Extension,tambahan,60000,60000,true,45,true,gratis kalau ext dikerjakan di sini
+S14,Nail Repair (per kuku),tambahan,15000,15000,true,15,true,harga per kuku
+S15,Paket Wisuda / Bridal,paket,400000,550000,false,180,true,sudah termasuk remove gel

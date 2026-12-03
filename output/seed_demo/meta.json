@@ -1,0 +1,53 @@
+{
+  "jenis_data": "demo",
+  "catatan": "Data demo: gabungan data reservasi yang disetujui owner dan reservasi sintetis berpola. Nama & nomor HP fiktif.",
+  "dibuat_dengan": "python3 scripts/buat_seed_demo.py",
+  "hari_ini": "2026-11-21",
+  "waktu_patokan": "2026-11-21T08:00:00+07:00",
+  "hari_demo": [
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16"
+  ],
+  "sampai": "2026-12-26",
+  "seed": 2026,
+  "aturan": {
+    "SLOT_STEP_MINUTES": 30,
+    "BOOKING_BUFFER_MINUTES": 15,
+    "MAX_ADVANCE_DAYS": 60
+  },
+  "jumlah": {
+    "reservasi": 347,
+    "riwayat_status": 672,
+    "per_status": {
+      "completed": 277,
+      "cancelled": 32,
+      "no_show": 16,
+      "confirmed": 19,
+      "pending": 3
+    },
+    "per_asal": {
+      "dummy_v2": 295,
+      "sintetis_pola": 51,
+      "skenario_demo": 1
+    },
+    "per_source": {
+      "admin": 344,
+      "online": 3
+    },
+    "pelanggan_fiktif": 205
+  },
+  "penyesuaian_dummy_v2": {
+    "digeser_ke_slot_terdekat": 14,
+    "layanan_tidak_diketahui": 5
+  },
+  "skenario_demo": [
+    {
+      "tanggal": "2026-12-14",
+      "jam": "15:00",
+      "booking_code": "NP-20261214-DMT9",
+      "layanan": "Gel Polish Polos",
+      "skenario": "Pesan jam yang sama sebagai customer harus ditolak 409 SLOT_UNAVAILABLE"
+    }
+  ]
+}

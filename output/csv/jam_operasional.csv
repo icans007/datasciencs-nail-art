@@ -1,0 +1,8 @@
+hari,buka,jam_buka,jam_tutup,istirahat_mulai,istirahat_selesai,menit_efektif,keterangan
+Senin,true,10:00,19:00,12:00,13:00,480,
+Selasa,true,10:00,19:00,12:00,13:00,480,
+Rabu,true,10:00,19:00,12:00,13:00,480,
+Kamis,true,10:00,19:00,12:00,13:00,480,
+Jumat,true,10:00,19:00,11:30,13:00,450,istirahat lebih lama utk ibadah
+Sabtu,true,10:00,19:00,12:00,13:00,480,"paling ramai, sebaiknya booking H-3"
+Minggu,false,,,,,0,"tutup (kecuali request khusus, via WA)"

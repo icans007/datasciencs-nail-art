@@ -1,0 +1,33 @@
+{
+  "jenis_data": "dummy_disetujui_owner",
+  "catatan": "Baseline dari data reservasi yang disetujui owner; pembanding definisi metrik dashboard aplikasi (FR-10), bukan target.",
+  "periode": "2026-03-04 s/d 2026-10-31",
+  "metrik": {
+    "no_show_rate": {
+      "nilai": 0.0526,
+      "ci95": [
+        0.0316,
+        0.0864
+      ],
+      "definisi": "no_show / (completed + no_show)"
+    },
+    "online_booking_ratio": {
+      "nilai": 0.0,
+      "definisi": "reservasi source=online / seluruh reservasi"
+    },
+    "cancel_rate": {
+      "nilai": 0.0548,
+      "definisi": "cancelled / seluruh reservasi"
+    },
+    "jadwal_bentrok_manual": {
+      "nilai": 15,
+      "definisi": "baris v2 bertanda jadwal_bentrok (pencatatan manual)"
+    },
+    "booking_per_minggu": {
+      "nilai": 9.4
+    },
+    "lead_time_median_hari": {
+      "nilai": 3.0
+    }
+  }
+}

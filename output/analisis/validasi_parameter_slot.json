@@ -1,0 +1,51 @@
+{
+  "jenis_data": "dummy_disetujui_owner",
+  "sumber": "notebooks/analisis_reservasi.ipynb",
+  "parameter": {
+    "SLOT_STEP_MINUTES": {
+      "nilai_backend": 30,
+      "bukti": {
+        "pct_jam_mulai_di_grid_30": 1.0
+      },
+      "kesimpulan": "sesuai"
+    },
+    "BOOKING_BUFFER_MINUTES": {
+      "nilai_backend": 15,
+      "bukti": {
+        "pct_durasi_riil_dalam_katalog_plus_buffer": 0.8359,
+        "n_durasi_asli": 128,
+        "pasangan_jeda_kurang_15": 5,
+        "pasangan_tumpang_tindih": 2
+      },
+      "durasi_usulan_naik": {
+        "S05": {
+          "katalog": 90,
+          "usulan": 105
+        }
+      },
+      "kesimpulan": "sesuai dengan penyesuaian durasi layanan tertentu (lihat durasi_usulan_naik); semua durasi riil masih <= katalog + 30 menit"
+    },
+    "MAX_ADVANCE_DAYS": {
+      "nilai_backend": 60,
+      "bukti": {
+        "pct_lead_time_dalam_batas": 1.0,
+        "lead_time_maks_hari": 60,
+        "lead_time_p90_hari": 13.1,
+        "pct_hari_H": 0.2345
+      },
+      "kesimpulan": "sesuai"
+    },
+    "jam_operasional": {
+      "bukti": {
+        "pct_booking_sesuai_aturan_slot": 0.9658,
+        "pelanggaran": {
+          "durasi_tidak_diketahui": 4,
+          "melewati_istirahat": 3,
+          "lewat_jam_tutup": 2,
+          "hari_tutup": 1
+        }
+      },
+      "kesimpulan": "sesuai; pelanggaran adalah kasus pencatatan manual yang akan ditolak aplikasi"
+    }
+  }
+}

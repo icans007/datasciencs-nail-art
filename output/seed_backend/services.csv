@@ -1,0 +1,16 @@
+service_code,name,description,category,price,duration_minutes,image_url,is_active
+S01,Manicure Basic,,manicure,60000,60,,true
+S02,Pedicure Basic,,pedicure,80000,60,,true
+S03,Manicure + Pedicure,,paket,130000,120,,true
+S04,Gel Polish Polos,,gel_polish,100000,60,,true
+S05,Gel Polish + Nail Art Simple,Kisaran harga Rp150.000–Rp175.000. Tergantung tingkat kerumitan.,gel_polish,150000,90,,true
+S06,Gel Polish + Nail Art Full,Kisaran harga Rp200.000–Rp260.000. Harga naik jika pakai charm atau 3D.,nail_art,200000,120,,true
+S07,French Tip / Ombre,Kisaran harga Rp140.000–Rp170.000.,nail_art,140000,90,,true
+S08,Nail Extension (Soft Gel),"Kisaran harga Rp250.000–Rp290.000. Harga per set, panjang kuku memengaruhi.",extension,250000,150,,true
+S09,Nail Extension + Art,Kisaran harga Rp320.000–Rp400.000.,extension,320000,180,,true
+S10,Refill Extension,Kisaran harga Rp180.000–Rp220.000. Maksimal 4 minggu dari extension terakhir.,extension,180000,120,,true
+S11,Cat Eye / Chrome,Kisaran harga Rp170.000–Rp200.000.,nail_art,170000,90,,true
+S12,Remove Gel,,tambahan,40000,30,,true
+S13,Remove Extension,Gratis jika extension dikerjakan di sini.,tambahan,60000,45,,true
+S14,Nail Repair (per kuku),Harga per kuku.,tambahan,15000,15,,true
+S15,Paket Wisuda / Bridal,Kisaran harga Rp400.000–Rp550.000. Sudah termasuk remove gel.,paket,400000,180,,true

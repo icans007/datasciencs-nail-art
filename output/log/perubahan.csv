@@ -1,0 +1,21 @@
+tabel,id,kolom,nilai_lama,nilai_baru,alasan
+booking,BK-0040,tanggal_layanan,2026-12-05,2026-05-12,tukar hari-bulan (saran otomatis)
+booking,BK-0041,tanggal_catat,2026-07-05,2026-05-07,tukar hari-bulan (saran otomatis)
+booking,BK-0082,tanggal_layanan,2026-11-06,2026-06-11,tukar hari-bulan (saran otomatis)
+booking,BK-0085,tanggal_catat,2026-10-06,2026-06-10,tukar hari-bulan (saran otomatis)
+booking,BK-0233,tanggal_layanan,2026-05-09,2026-09-05,tukar hari-bulan (saran otomatis)
+booking,BK-0267,tanggal_layanan,2026-06-10,2026-10-06,tukar hari-bulan (saran otomatis)
+booking,BK-0269,tanggal_layanan,2026-07-10,2026-10-07,tukar hari-bulan (saran otomatis)
+booking,BK-0182,tanggal_catat,2026-03-08,2026-08-03,"tukar hari-bulan (jeda >60 hari, tidak cocok dengan tetangga)"
+booking,BK-0186,tanggal_catat,2026-04-08,2026-08-04,"tukar hari-bulan (jeda >60 hari, tidak cocok dengan tetangga)"
+booking,BK-0187,tanggal_catat,2026-04-08,2026-08-04,"tukar hari-bulan (jeda >60 hari, tidak cocok dengan tetangga)"
+booking,BK-0268,tanggal_catat,2026-07-10,2026-10-07,"tukar hari-bulan (jeda >60 hari, tidak cocok dengan tetangga)"
+booking,BK-0016,*,,,dihapus: duplikat dari BK-0015
+booking,BK-0064,*,,,dihapus: duplikat dari BK-0063
+booking,BK-0097,*,,,dihapus: duplikat dari BK-0096
+booking,BK-0153,*,,,dihapus: duplikat dari BK-0152
+booking,BK-0180,*,,,dihapus: duplikat dari BK-0179
+booking,BK-0185,*,,,dihapus: duplikat dari BK-0184
+booking,BK-0256,*,,,dihapus: duplikat dari BK-0255
+booking,BK-0269,*,,,dihapus: duplikat dari BK-0268
+pengeluaran,P018,tanggal,2026-09-07,2026-07-09,tukar hari-bulan (tidak urut dengan ID tetangga)

@@ -1,0 +1,167 @@
+[
+  {
+    "service_id": "S01",
+    "nama_layanan": "Manicure Basic",
+    "kategori": "manicure",
+    "harga_min": 60000,
+    "harga_maks": 60000,
+    "harga_tetap": true,
+    "durasi_menit": 60,
+    "aktif": true,
+    "catatan": null
+  },
+  {
+    "service_id": "S02",
+    "nama_layanan": "Pedicure Basic",
+    "kategori": "pedicure",
+    "harga_min": 80000,
+    "harga_maks": 80000,
+    "harga_tetap": true,
+    "durasi_menit": 60,
+    "aktif": true,
+    "catatan": null
+  },
+  {
+    "service_id": "S03",
+    "nama_layanan": "Manicure + Pedicure",
+    "kategori": "paket",
+    "harga_min": 130000,
+    "harga_maks": 130000,
+    "harga_tetap": true,
+    "durasi_menit": 120,
+    "aktif": true,
+    "catatan": null
+  },
+  {
+    "service_id": "S04",
+    "nama_layanan": "Gel Polish Polos",
+    "kategori": "gel_polish",
+    "harga_min": 100000,
+    "harga_maks": 100000,
+    "harga_tetap": true,
+    "durasi_menit": 60,
+    "aktif": true,
+    "catatan": null
+  },
+  {
+    "service_id": "S05",
+    "nama_layanan": "Gel Polish + Nail Art Simple",
+    "kategori": "gel_polish",
+    "harga_min": 150000,
+    "harga_maks": 175000,
+    "harga_tetap": false,
+    "durasi_menit": 90,
+    "aktif": true,
+    "catatan": "tergantung tingkat kerumitan"
+  },
+  {
+    "service_id": "S06",
+    "nama_layanan": "Gel Polish + Nail Art Full",
+    "kategori": "nail_art",
+    "harga_min": 200000,
+    "harga_maks": 260000,
+    "harga_tetap": false,
+    "durasi_menit": 120,
+    "aktif": true,
+    "catatan": "harga naik kalau pakai charm/3D"
+  },
+  {
+    "service_id": "S07",
+    "nama_layanan": "French Tip / Ombre",
+    "kategori": "nail_art",
+    "harga_min": 140000,
+    "harga_maks": 170000,
+    "harga_tetap": false,
+    "durasi_menit": 90,
+    "aktif": true,
+    "catatan": null
+  },
+  {
+    "service_id": "S08",
+    "nama_layanan": "Nail Extension (Soft Gel)",
+    "kategori": "extension",
+    "harga_min": 250000,
+    "harga_maks": 290000,
+    "harga_tetap": false,
+    "durasi_menit": 150,
+    "aktif": true,
+    "catatan": "harga per set, panjang kuku mempengaruhi"
+  },
+  {
+    "service_id": "S09",
+    "nama_layanan": "Nail Extension + Art",
+    "kategori": "extension",
+    "harga_min": 320000,
+    "harga_maks": 400000,
+    "harga_tetap": false,
+    "durasi_menit": 180,
+    "aktif": true,
+    "catatan": null
+  },
+  {
+    "service_id": "S10",
+    "nama_layanan": "Refill Extension",
+    "kategori": "extension",
+    "harga_min": 180000,
+    "harga_maks": 220000,
+    "harga_tetap": false,
+    "durasi_menit": 120,
+    "aktif": true,
+    "catatan": "maks 4 minggu dari ext terakhir"
+  },
+  {
+    "service_id": "S11",
+    "nama_layanan": "Cat Eye / Chrome",
+    "kategori": "nail_art",
+    "harga_min": 170000,
+    "harga_maks": 200000,
+    "harga_tetap": false,
+    "durasi_menit": 90,
+    "aktif": true,
+    "catatan": null
+  },
+  {
+    "service_id": "S12",
+    "nama_layanan": "Remove Gel",
+    "kategori": "tambahan",
+    "harga_min": 40000,
+    "harga_maks": 40000,
+    "harga_tetap": true,
+    "durasi_menit": 30,
+    "aktif": true,
+    "catatan": null
+  },
+  {
+    "service_id": "S13",
+    "nama_layanan": "Remove Extension",
+    "kategori": "tambahan",
+    "harga_min": 60000,
+    "harga_maks": 60000,
+    "harga_tetap": true,
+    "durasi_menit": 45,
+    "aktif": true,
+    "catatan": "gratis kalau ext dikerjakan di sini"
+  },
+  {
+    "service_id": "S14",
+    "nama_layanan": "Nail Repair (per kuku)",
+    "kategori": "tambahan",
+    "harga_min": 15000,
+    "harga_maks": 15000,
+    "harga_tetap": true,
+    "durasi_menit": 15,
+    "aktif": true,
+    "catatan": "harga per kuku"
+  },
+  {
+    "service_id": "S15",
+    "nama_layanan": "Paket Wisuda / Bridal",
+    "kategori": "paket",
+    "harga_min": 400000,
+    "harga_maks": 550000,
+    "harga_tetap": false,
+    "durasi_menit": 180,
+    "aktif": true,
+    "catatan": "sudah termasuk remove gel"
+  }
+]

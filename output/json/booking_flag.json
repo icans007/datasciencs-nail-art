@@ -1,0 +1,858 @@
+[
+  {
+    "booking_id": "BK-0001",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0002",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0003",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0015",
+    "flag": "jadwal_bentrok"
+  },
+  {
+    "booking_id": "BK-0017",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0017",
+    "flag": "jadwal_bentrok"
+  },
+  {
+    "booking_id": "BK-0018",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0019",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0019",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0021",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0022",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0024",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0025",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0027",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0027",
+    "flag": "melewati_jam_istirahat"
+  },
+  {
+    "booking_id": "BK-0027",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0028",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0031",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0032",
+    "flag": "id_kosong_diisi"
+  },
+  {
+    "booking_id": "BK-0032",
+    "flag": "rating_dari_format_tanggal"
+  },
+  {
+    "booking_id": "BK-0033",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0034",
+    "flag": "harga_skala_mencurigakan_kurang_1000"
+  },
+  {
+    "booking_id": "BK-0034",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0035",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0036",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0037",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0038",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0039",
+    "flag": "harga_di_bawah_katalog"
+  },
+  {
+    "booking_id": "BK-0040",
+    "flag": "harga_nol"
+  },
+  {
+    "booking_id": "BK-0040",
+    "flag": "nama_beda_untuk_no_hp_sama"
+  },
+  {
+    "booking_id": "BK-0040",
+    "flag": "tanggal_saran_otomatis"
+  },
+  {
+    "booking_id": "BK-0041",
+    "flag": "selesai_lewat_jam_tutup"
+  },
+  {
+    "booking_id": "BK-0041",
+    "flag": "tanggal_saran_otomatis"
+  },
+  {
+    "booking_id": "BK-0042",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0042",
+    "flag": "nama_kosong"
+  },
+  {
+    "booking_id": "BK-0043",
+    "flag": "customer_id_kosong"
+  },
+  {
+    "booking_id": "BK-0043",
+    "flag": "no_hp_kosong"
+  },
+  {
+    "booking_id": "BK-0044",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0047",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0048",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0052",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0056",
+    "flag": "customer_id_dari_nama_perlu_cek"
+  },
+  {
+    "booking_id": "BK-0056",
+    "flag": "no_hp_kosong"
+  },
+  {
+    "booking_id": "BK-0057",
+    "flag": "customer_id_kosong"
+  },
+  {
+    "booking_id": "BK-0057",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0057",
+    "flag": "no_hp_kosong"
+  },
+  {
+    "booking_id": "BK-0058",
+    "flag": "customer_id_dari_nama_perlu_cek"
+  },
+  {
+    "booking_id": "BK-0058",
+    "flag": "no_hp_kosong"
+  },
+  {
+    "booking_id": "BK-0059",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0061",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0063",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0065",
+    "flag": "harga_skala_mencurigakan_lebih_5x_katalog"
+  },
+  {
+    "booking_id": "BK-0069",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0069",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0070",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0071",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0074",
+    "flag": "customer_id_kosong"
+  },
+  {
+    "booking_id": "BK-0074",
+    "flag": "no_hp_kosong"
+  },
+  {
+    "booking_id": "BK-0076",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0076",
+    "flag": "nama_beda_untuk_no_hp_sama"
+  },
+  {
+    "booking_id": "BK-0077",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0079",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0082",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0082",
+    "flag": "tanggal_saran_otomatis"
+  },
+  {
+    "booking_id": "BK-0083",
+    "flag": "melewati_jam_istirahat"
+  },
+  {
+    "booking_id": "BK-0085",
+    "flag": "tanggal_saran_otomatis"
+  },
+  {
+    "booking_id": "BK-0086",
+    "flag": "harga_skala_mencurigakan_kurang_1000"
+  },
+  {
+    "booking_id": "BK-0087",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0092",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0100",
+    "flag": "harga_skala_mencurigakan_lebih_5x_katalog"
+  },
+  {
+    "booking_id": "BK-0100",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0101",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0101",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0105",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0105",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0106",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0107",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0108",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0109",
+    "flag": "rating_dari_format_tanggal"
+  },
+  {
+    "booking_id": "BK-0111",
+    "flag": "nama_kosong"
+  },
+  {
+    "booking_id": "BK-0113",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0115",
+    "flag": "customer_id_kosong"
+  },
+  {
+    "booking_id": "BK-0115",
+    "flag": "no_hp_kosong"
+  },
+  {
+    "booking_id": "BK-0118",
+    "flag": "durasi_kosong"
+  },
+  {
+    "booking_id": "BK-0118",
+    "flag": "layanan_kosong"
+  },
+  {
+    "booking_id": "BK-0119",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0119",
+    "flag": "id_kosong_diisi"
+  },
+  {
+    "booking_id": "BK-0121",
+    "flag": "customer_id_dari_nama_perlu_cek"
+  },
+  {
+    "booking_id": "BK-0121",
+    "flag": "no_hp_kosong"
+  },
+  {
+    "booking_id": "BK-0122",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0124",
+    "flag": "customer_id_kosong"
+  },
+  {
+    "booking_id": "BK-0124",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0124",
+    "flag": "no_hp_kosong"
+  },
+  {
+    "booking_id": "BK-0124",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0125",
+    "flag": "durasi_kosong"
+  },
+  {
+    "booking_id": "BK-0125",
+    "flag": "layanan_kosong"
+  },
+  {
+    "booking_id": "BK-0126",
+    "flag": "customer_id_dari_nama_perlu_cek"
+  },
+  {
+    "booking_id": "BK-0126",
+    "flag": "harga_di_bawah_katalog"
+  },
+  {
+    "booking_id": "BK-0126",
+    "flag": "no_hp_kosong"
+  },
+  {
+    "booking_id": "BK-0126",
+    "flag": "rating_di_luar_1_5"
+  },
+  {
+    "booking_id": "BK-0126",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0127",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0129",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0133",
+    "flag": "nama_kosong"
+  },
+  {
+    "booking_id": "BK-0134",
+    "flag": "harga_skala_mencurigakan_kurang_1000"
+  },
+  {
+    "booking_id": "BK-0136",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0141",
+    "flag": "booking_hari_tutup"
+  },
+  {
+    "booking_id": "BK-0141",
+    "flag": "tanggal_catat_setelah_tanggal_layanan"
+  },
+  {
+    "booking_id": "BK-0141",
+    "flag": "tanggal_perlu_dicek"
+  },
+  {
+    "booking_id": "BK-0143",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0143",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0144",
+    "flag": "harga_di_bawah_katalog"
+  },
+  {
+    "booking_id": "BK-0144",
+    "flag": "melewati_jam_istirahat"
+  },
+  {
+    "booking_id": "BK-0145",
+    "flag": "layanan_pemetaan_perlu_cek"
+  },
+  {
+    "booking_id": "BK-0145",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0146",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0147",
+    "flag": "jadwal_bentrok"
+  },
+  {
+    "booking_id": "BK-0148",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0148",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0150",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0152",
+    "flag": "durasi_kosong"
+  },
+  {
+    "booking_id": "BK-0152",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0152",
+    "flag": "layanan_kosong"
+  },
+  {
+    "booking_id": "BK-0154",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0157",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0157",
+    "flag": "id_kosong_diisi"
+  },
+  {
+    "booking_id": "BK-0159",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0161",
+    "flag": "harga_di_bawah_katalog"
+  },
+  {
+    "booking_id": "BK-0164",
+    "flag": "jadwal_bentrok"
+  },
+  {
+    "booking_id": "BK-0164",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0171",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0173",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0174",
+    "flag": "harga_nol"
+  },
+  {
+    "booking_id": "BK-0175",
+    "flag": "harga_di_bawah_katalog"
+  },
+  {
+    "booking_id": "BK-0176",
+    "flag": "customer_id_kosong"
+  },
+  {
+    "booking_id": "BK-0176",
+    "flag": "nama_kosong"
+  },
+  {
+    "booking_id": "BK-0176",
+    "flag": "no_hp_kosong"
+  },
+  {
+    "booking_id": "BK-0182",
+    "flag": "tanggal_saran_otomatis"
+  },
+  {
+    "booking_id": "BK-0186",
+    "flag": "tanggal_saran_otomatis"
+  },
+  {
+    "booking_id": "BK-0187",
+    "flag": "tanggal_saran_otomatis"
+  },
+  {
+    "booking_id": "BK-0189",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0195",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0198",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0200",
+    "flag": "customer_id_kosong"
+  },
+  {
+    "booking_id": "BK-0200",
+    "flag": "no_hp_kosong"
+  },
+  {
+    "booking_id": "BK-0201",
+    "flag": "harga_di_bawah_katalog"
+  },
+  {
+    "booking_id": "BK-0201",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0202",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0202",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0203",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0204",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0205",
+    "flag": "rating_di_luar_1_5"
+  },
+  {
+    "booking_id": "BK-0208",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0209",
+    "flag": "customer_id_kosong"
+  },
+  {
+    "booking_id": "BK-0209",
+    "flag": "no_hp_kosong"
+  },
+  {
+    "booking_id": "BK-0209",
+    "flag": "rating_dari_format_tanggal"
+  },
+  {
+    "booking_id": "BK-0210",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0211",
+    "flag": "harga_di_bawah_katalog"
+  },
+  {
+    "booking_id": "BK-0217",
+    "flag": "harga_di_bawah_katalog"
+  },
+  {
+    "booking_id": "BK-0219",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0221",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0222",
+    "flag": "harga_di_bawah_katalog"
+  },
+  {
+    "booking_id": "BK-0223",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0225",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0228",
+    "flag": "harga_skala_mencurigakan_kurang_1000"
+  },
+  {
+    "booking_id": "BK-0229",
+    "flag": "harga_di_bawah_katalog"
+  },
+  {
+    "booking_id": "BK-0229",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0231",
+    "flag": "harga_di_bawah_katalog"
+  },
+  {
+    "booking_id": "BK-0231",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0233",
+    "flag": "tanggal_saran_otomatis"
+  },
+  {
+    "booking_id": "BK-0234",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0235",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0235",
+    "flag": "nama_kosong"
+  },
+  {
+    "booking_id": "BK-0237",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0237",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0239",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0243",
+    "flag": "nama_kosong"
+  },
+  {
+    "booking_id": "BK-0245",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0246",
+    "flag": "durasi_kosong"
+  },
+  {
+    "booking_id": "BK-0246",
+    "flag": "layanan_ambigu"
+  },
+  {
+    "booking_id": "BK-0246",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0248",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0251",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0255",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0255",
+    "flag": "selesai_lewat_jam_tutup"
+  },
+  {
+    "booking_id": "BK-0257",
+    "flag": "harga_nol"
+  },
+  {
+    "booking_id": "BK-0257",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0258",
+    "flag": "harga_skala_mencurigakan_kurang_1000"
+  },
+  {
+    "booking_id": "BK-0259",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0259",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0260",
+    "flag": "harga_di_bawah_katalog"
+  },
+  {
+    "booking_id": "BK-0263",
+    "flag": "harga_skala_mencurigakan_kurang_1000"
+  },
+  {
+    "booking_id": "BK-0265",
+    "flag": "tanggal_saran_v2"
+  },
+  {
+    "booking_id": "BK-0266",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0267",
+    "flag": "tanggal_saran_otomatis"
+  },
+  {
+    "booking_id": "BK-0268",
+    "flag": "tanggal_saran_otomatis"
+  },
+  {
+    "booking_id": "BK-0270",
+    "flag": "harga_skala_mencurigakan_lebih_5x_katalog"
+  },
+  {
+    "booking_id": "BK-0272",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0273",
+    "flag": "harga_di_atas_katalog"
+  },
+  {
+    "booking_id": "BK-0279",
+    "flag": "tanggal_catat_setelah_tanggal_layanan"
+  },
+  {
+    "booking_id": "BK-0279",
+    "flag": "tanggal_perlu_dicek"
+  },
+  {
+    "booking_id": "BK-0283",
+    "flag": "customer_id_dari_nama_perlu_cek"
+  },
+  {
+    "booking_id": "BK-0283",
+    "flag": "no_hp_kosong"
+  },
+  {
+    "booking_id": "BK-0284",
+    "flag": "pembayaran_kosong_status_selesai"
+  },
+  {
+    "booking_id": "BK-0285",
+    "flag": "harga_di_bawah_katalog"
+  },
+  {
+    "booking_id": "BK-0286",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0287",
+    "flag": "layanan_kosong"
+  },
+  {
+    "booking_id": "BK-0288",
+    "flag": "harga_di_bawah_katalog"
+  },
+  {
+    "booking_id": "BK-0290",
+    "flag": "harga_di_bawah_katalog"
+  },
+  {
+    "booking_id": "BK-0292",
+    "flag": "harga_di_bawah_katalog"
+  },
+  {
+    "booking_id": "BK-0294",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0295",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0299",
+    "flag": "harga_kosong"
+  },
+  {
+    "booking_id": "BK-0300",
+    "flag": "rating_di_luar_1_5"
+  }
+]

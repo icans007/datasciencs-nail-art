@@ -1,0 +1,83 @@
+{
+  "jenis_data": "sintetis",
+  "catatan": "Dataset demo (sintetis, sesuai project plan) buatan tim DS dari kalimat dasar + variasi gaya chat; proporsi label adalah hasil desain.",
+  "versi_label": "v1.0",
+  "seed": 2026,
+  "varian_per_dasar": 8,
+  "jumlah": {
+    "dibangkitkan": 1688,
+    "akhir": 1211,
+    "kalimat_dasar": 211,
+    "kelompok_split": 210,
+    "dibuang_kosong_atau_konflik_label": 1,
+    "pasangan_potensi_ambigu": 0
+  },
+  "teks_dibuang": {
+    "(kosong setelah normalisasi)": [
+      "di_luar_konteks"
+    ]
+  },
+  "per_label": {
+    "cara_reservasi": 121,
+    "cek_ubah_batal": 105,
+    "di_luar_konteks": 122,
+    "durasi": 117,
+    "harga": 146,
+    "jam_operasional": 96,
+    "layanan_desain": 129,
+    "lokasi": 82,
+    "pembayaran": 85,
+    "perawatan_keluhan": 87,
+    "sapaan": 121
+  },
+  "per_split": {
+    "train": {
+      "total": 875,
+      "cara_reservasi": 88,
+      "cek_ubah_batal": 79,
+      "di_luar_konteks": 86,
+      "durasi": 85,
+      "harga": 102,
+      "jam_operasional": 70,
+      "layanan_desain": 92,
+      "lokasi": 62,
+      "pembayaran": 62,
+      "perawatan_keluhan": 64,
+      "sapaan": 85
+    },
+    "val": {
+      "total": 172,
+      "cara_reservasi": 19,
+      "cek_ubah_batal": 13,
+      "di_luar_konteks": 17,
+      "durasi": 16,
+      "harga": 22,
+      "jam_operasional": 15,
+      "layanan_desain": 19,
+      "lokasi": 10,
+      "pembayaran": 11,
+      "perawatan_keluhan": 12,
+      "sapaan": 18
+    },
+    "test": {
+      "total": 164,
+      "cara_reservasi": 14,
+      "cek_ubah_batal": 13,
+      "di_luar_konteks": 19,
+      "durasi": 16,
+      "harga": 22,
+      "jam_operasional": 11,
+      "layanan_desain": 18,
+      "lokasi": 10,
+      "pembayaran": 12,
+      "perawatan_keluhan": 11,
+      "sapaan": 18
+    }
+  },
+  "sha256": {
+    "train.csv": "fa657df06cb0c84e7099419d817932347ea1882772e701fe2fe51ea5fa7a9e8c",
+    "val.csv": "576851a3fa5639920019dcb9abcbddb69e878ccbe76a78f8452031047d92f1ae",
+    "test.csv": "bd29443808800a15a74e24dc5d88ea3f648efc21b2e2939d33d4eba92c942ead"
+  },
+  "test_dikunci": true
+}

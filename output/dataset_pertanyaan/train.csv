@@ -1,0 +1,876 @@
+id,teks,label,group_id
+Q0001,bisa reservasi online?,cara_reservasi,cara_reservasi-04
+Q0002,Bisa resevrasi online ya,cara_reservasi,cara_reservasi-04
+Q0003,kak bisa reservasi online min,cara_reservasi,cara_reservasi-04
+Q0004,"KAK NUMPANG TANYA, BISA RESERVASI ONLINE?",cara_reservasi,cara_reservasi-04
+Q0005,"maaf kak, bisa reservasi online?",cara_reservasi,cara_reservasi-04
+Q0006,min bisa reservasi online??,cara_reservasi,cara_reservasi-04
+Q0007,hai kak mau pesan jadwal buat rabu dong kak,cara_reservasi,cara_reservasi-06
+Q0008,"halo kak, mau pesan jdwl buat weekend kak",cara_reservasi,cara_reservasi-06
+Q0009,"KAK NUMPANG TANYA, MAU PESAN JADWAL BUAT WEEKEND",cara_reservasi,cara_reservasi-06
+Q0010,mau pesan jadwal buat selasa,cara_reservasi,cara_reservasi-06
+Q0011,mau pesan jadwal buat senin,cara_reservasi,cara_reservasi-06
+Q0012,mau pesan jdwl buat minggu,cara_reservasi,cara_reservasi-06
+Q0013,Min mau pesan jadwal buat sabtu min,cara_reservasi,cara_reservasi-06
+Q0014,min mau pesan jdwl buat mgg,cara_reservasi,cara_reservasi-06
+Q0015,Hai kak slot kosong kapan aja mgg ini kak?,cara_reservasi,cara_reservasi-07
+Q0016,hai kak slot kosong kapan aja minggu ini?,cara_reservasi,cara_reservasi-07
+Q0017,kak slot kosong kapan aja minggu ini,cara_reservasi,cara_reservasi-07
+Q0018,slot kosong kapan aja mgg ini??,cara_reservasi,cara_reservasi-07
+Q0019,slot kosong kapan aja minggu ini?,cara_reservasi,cara_reservasi-07
+Q0020,Boking nya lewat mana kak?,cara_reservasi,cara_reservasi-08
+Q0021,Bokingan nya lewat mana kak?,cara_reservasi,cara_reservasi-08
+Q0022,booking nya lewat mana kak?,cara_reservasi,cara_reservasi-08
+Q0023,booking nya lewat mana kak ya,cara_reservasi,cara_reservasi-08
+Q0024,kak bokingan nya lewat mana kak?,cara_reservasi,cara_reservasi-08
+Q0025,"kak mau tanya, booking nya lewat mana kak?",cara_reservasi,cara_reservasi-08
+Q0026,min book nya lewat mana kak kak,cara_reservasi,cara_reservasi-08
+Q0027,bisa bokingan buat 2 orang sekaligus?,cara_reservasi,cara_reservasi-09
+Q0028,bisa booking buat 2 orang sekaligus?,cara_reservasi,cara_reservasi-09
+Q0029,BISA BOOKING BUAT 2 ORANG SEKALIGUS YA KAK,cara_reservasi,cara_reservasi-09
+Q0030,min bisa booking buat 2 orang sekaligus?,cara_reservasi,cara_reservasi-09
+Q0031,min bs booking buat 2 orang sekaligus,cara_reservasi,cara_reservasi-09
+Q0032,"permisi kak, bisa bokingan buat 2 orang sekaligus?",cara_reservasi,cara_reservasi-09
+Q0033,hai kak mau daftar ombre jumat sore kak?,cara_reservasi,cara_reservasi-10
+Q0034,mau daftar copot extension jumat jam 7 malam,cara_reservasi,cara_reservasi-10
+Q0035,Mau daftar french tip senin pagi ya,cara_reservasi,cara_reservasi-10
+Q0036,mau daftar gel art simple weekend sore kak?,cara_reservasi,cara_reservasi-10
+Q0037,mau daftar gel polish polos jumat jam 5 sore kak?,cara_reservasi,cara_reservasi-10
+Q0038,mau daftar kutek gel selasa jam 10,cara_reservasi,cara_reservasi-10
+Q0039,mau daftar paket wisuda sabtu sore,cara_reservasi,cara_reservasi-10
+Q0040,"permisi kak, mau daftar extension + art besok jam 10",cara_reservasi,cara_reservasi-10
+Q0041,"halo kak, masih bs bokingan buat hari ini min",cara_reservasi,cara_reservasi-11
+Q0042,"kak numpang tanya, masih bs booking buat hari ini?",cara_reservasi,cara_reservasi-11
+Q0043,masih bisa booking buat hari ini?,cara_reservasi,cara_reservasi-11
+Q0044,Masih bisa booking buat hari ini ya,cara_reservasi,cara_reservasi-11
+Q0045,masih bs bokingan buat hari ini min,cara_reservasi,cara_reservasi-11
+Q0046,"Permisi kak, masih bs booking buat hari ini?",cara_reservasi,cara_reservasi-11
+Q0047,Boking h-brp sebaiknya?,cara_reservasi,cara_reservasi-12
+Q0048,bokingan h-brp sebaiknya,cara_reservasi,cara_reservasi-12
+Q0049,Book h-brapa sebaiknya kak?,cara_reservasi,cara_reservasi-12
+Q0050,book h-brp sebaiknya?,cara_reservasi,cara_reservasi-12
+Q0051,booking h-berapa sebaiknya?,cara_reservasi,cara_reservasi-12
+Q0052,booking h-brp sebaiknya dong kak,cara_reservasi,cara_reservasi-12
+Q0053,hai kak kak mau book pedi,cara_reservasi,cara_reservasi-13
+Q0054,Hai kak kakak mau book french tip,cara_reservasi,cara_reservasi-13
+Q0055,ka mau book gel art dikit ya kak,cara_reservasi,cara_reservasi-13
+Q0056,ka mau book manicure ya,cara_reservasi,cara_reservasi-13
+Q0057,Kak mau book gel polos,cara_reservasi,cara_reservasi-13
+Q0058,KAK MAU BOOK PAKET PENGANITN,cara_reservasi,cara_reservasi-13
+Q0059,kak mau book soft gel extension,cara_reservasi,cara_reservasi-13
+Q0060,"permisi kak, kak mau book perbaikan kuku",cara_reservasi,cara_reservasi-13
+Q0061,boleh walk in?,cara_reservasi,cara_reservasi-14
+Q0062,boleh walk in ya kak,cara_reservasi,cara_reservasi-14
+Q0063,hai kak boleh walk in,cara_reservasi,cara_reservasi-14
+Q0064,"halo kak, boleh walk in?",cara_reservasi,cara_reservasi-14
+Q0065,"Kak mau tanya, boleh walk in?",cara_reservasi,cara_reservasi-14
+Q0066,"Maaf kak, boelh walk in?",cara_reservasi,cara_reservasi-14
+Q0067,"maaf kak, boleh walk in 🙏",cara_reservasi,cara_reservasi-14
+Q0068,bisa boking jauh hari buat wisuda bulan depan?,cara_reservasi,cara_reservasi-16
+Q0069,bisa bokingan jauh hari buat wisuda bulan depan?,cara_reservasi,cara_reservasi-16
+Q0070,bisa book jauh hari buat wisuda bulan depan?,cara_reservasi,cara_reservasi-16
+Q0071,bisa booking jauh hari buat wisuda bulan depan?,cara_reservasi,cara_reservasi-16
+Q0072,hai kak bisa book jauh hari buat wisuda bulan depan min,cara_reservasi,cara_reservasi-16
+Q0073,hai kak bisa booking jauh hari buat wisuda bulan depan?,cara_reservasi,cara_reservasi-16
+Q0074,"maaf kak, bisa booking jauh hari buat wisuda bulan depan ya kak",cara_reservasi,cara_reservasi-16
+Q0075,"HALO KAK, SELASA PENUH GA KAK?",cara_reservasi,cara_reservasi-17
+Q0076,kak weekend penuh g kak kak?,cara_reservasi,cara_reservasi-17
+Q0077,kamis penuh gak ka?,cara_reservasi,cara_reservasi-17
+Q0078,kamis penuh gak kak dong,cara_reservasi,cara_reservasi-17
+Q0079,minggu penuh ga kak?,cara_reservasi,cara_reservasi-17
+Q0080,rabu penuh gak ka dong kak,cara_reservasi,cara_reservasi-17
+Q0081,selasa penuh ga ka dong,cara_reservasi,cara_reservasi-17
+Q0082,senin penuh ga ka?,cara_reservasi,cara_reservasi-17
+Q0083,"halo kak, pesan slot jam 1 siang bisa??",cara_reservasi,cara_reservasi-18
+Q0084,min pesan slot jam 5 sore bisa min,cara_reservasi,cara_reservasi-18
+Q0085,pesan slot jam 10 bisa?,cara_reservasi,cara_reservasi-18
+Q0086,pesan slot jam 3 sore bisa?,cara_reservasi,cara_reservasi-18
+Q0087,pesan slot pagi bisa?,cara_reservasi,cara_reservasi-18
+Q0088,Pesan slot sore bisa?,cara_reservasi,cara_reservasi-18
+Q0089,hai kak mau batalin booking,cek_ubah_batal,cek_ubah_batal-01
+Q0090,"kak mau tanya, mau batalin book",cek_ubah_batal,cek_ubah_batal-01
+Q0091,mau batalin boking,cek_ubah_batal,cek_ubah_batal-01
+Q0092,mau batalin booking,cek_ubah_batal,cek_ubah_batal-01
+Q0093,"permisi kak, mau batalin booking dong kak",cek_ubah_batal,cek_ubah_batal-01
+Q0094,BISA RESCHEDULE G KAK?,cek_ubah_batal,cek_ubah_batal-02
+Q0095,bisa reschedule ga ka ya kak,cek_ubah_batal,cek_ubah_batal-02
+Q0096,bisa reschedule ga kak?,cek_ubah_batal,cek_ubah_batal-02
+Q0097,bisa reschedule nggak kakak?,cek_ubah_batal,cek_ubah_batal-02
+Q0098,Bs reschedule ga kakak,cek_ubah_batal,cek_ubah_batal-02
+Q0099,min bisa reschedule gak kak,cek_ubah_batal,cek_ubah_batal-02
+Q0100,"permisi kak, bisa reschedule ga kak",cek_ubah_batal,cek_ubah_batal-02
+Q0101,"Permisi kak, bisa reschedule nggak kak",cek_ubah_batal,cek_ubah_batal-02
+Q0102,"kak mau tanya, mau ganti jdwl ke minggu kak?",cek_ubah_batal,cek_ubah_batal-03
+Q0103,"kak numpang tanya, mau ganti jdwl ke senin kak?",cek_ubah_batal,cek_ubah_batal-03
+Q0104,mau ganti jadwal ke hari ini??,cek_ubah_batal,cek_ubah_batal-03
+Q0105,mau ganti jadwal ke hari ini kak,cek_ubah_batal,cek_ubah_batal-03
+Q0106,mau ganti jadwal ke kamis,cek_ubah_batal,cek_ubah_batal-03
+Q0107,mau ganti jadwal ke seinn ya kak,cek_ubah_batal,cek_ubah_batal-03
+Q0108,mau ganti jdwl ke jumat dong,cek_ubah_batal,cek_ubah_batal-03
+Q0109,mau ganti jdwl ke mgg min,cek_ubah_batal,cek_ubah_batal-03
+Q0110,cek status boking saya,cek_ubah_batal,cek_ubah_batal-04
+Q0111,cek status bokingan saya,cek_ubah_batal,cek_ubah_batal-04
+Q0112,cek status book saya kak,cek_ubah_batal,cek_ubah_batal-04
+Q0113,cek status booking saya,cek_ubah_batal,cek_ubah_batal-04
+Q0114,cek stauts book saya ya kak,cek_ubah_batal,cek_ubah_batal-04
+Q0115,Kak cek status boking saya,cek_ubah_batal,cek_ubah_batal-04
+Q0116,"permisi kak, cek status booking saya ya kak",cek_ubah_batal,cek_ubah_batal-04
+Q0117,"halo kak, kode booking saya hilang gimana?",cek_ubah_batal,cek_ubah_batal-06
+Q0118,kode bokingan saya hilang gimn?,cek_ubah_batal,cek_ubah_batal-06
+Q0119,kode booking saya hilang gimana?,cek_ubah_batal,cek_ubah_batal-06
+Q0120,kode booking saya hilang gmn?,cek_ubah_batal,cek_ubah_batal-06
+Q0121,"halo kak, mau ganti layanan jadi mani basic",cek_ubah_batal,cek_ubah_batal-07
+Q0122,"Kak mau tanya, mau ganti layanan jadi refill extension",cek_ubah_batal,cek_ubah_batal-07
+Q0123,"maaf kak, mau ganti layanan jadi cat eye",cek_ubah_batal,cek_ubah_batal-07
+Q0124,MAU GANTI LAYANAN JADI EXTENSION NAIL ART??,cek_ubah_batal,cek_ubah_batal-07
+Q0125,mau ganti layanan jadi kutek gel,cek_ubah_batal,cek_ubah_batal-07
+Q0126,mau ganti layanan jadi manicure pedicure,cek_ubah_batal,cek_ubah_batal-07
+Q0127,mau ganti layanan jadi soft gel extension,cek_ubah_batal,cek_ubah_batal-07
+Q0128,min mau ganti layanan jadi gel + art simple,cek_ubah_batal,cek_ubah_batal-07
+Q0129,"halo kak, saya telat 15 menit masih bisa?",cek_ubah_batal,cek_ubah_batal-08
+Q0130,"maaf kak, saya telat 15 menit masih bisa",cek_ubah_batal,cek_ubah_batal-08
+Q0131,"permisi kak, saya telat 15 menit masih bisa?",cek_ubah_batal,cek_ubah_batal-08
+Q0132,saya telat 15 menit masih bisa?,cek_ubah_batal,cek_ubah_batal-08
+Q0133,saya telat 15 menit masih bisa dong kak,cek_ubah_batal,cek_ubah_batal-08
+Q0134,SAYA TELAT 15 MENIT MASIH BS?,cek_ubah_batal,cek_ubah_batal-08
+Q0135,saya tleat 15 menit masih bisa?,cek_ubah_batal,cek_ubah_batal-08
+Q0136,kak maaf kak hari ini ga jadi datang ya kak,cek_ubah_batal,cek_ubah_batal-09
+Q0137,"kak numpang tanya, maaf kak hari ini gak jadi datang",cek_ubah_batal,cek_ubah_batal-09
+Q0138,"kak numpang tanya, maaf kak hari ini gak jadi datang ya kak",cek_ubah_batal,cek_ubah_batal-09
+Q0139,maaf kak hari ini ga jadi datang,cek_ubah_batal,cek_ubah_batal-09
+Q0140,maaf kak hari ini ga jadi datang ya,cek_ubah_batal,cek_ubah_batal-09
+Q0141,maaf kak hari ini nggak jadi datang 🙏,cek_ubah_batal,cek_ubah_batal-09
+Q0142,maaf kakak hari ini ga jadi datang kak?,cek_ubah_batal,cek_ubah_batal-09
+Q0143,cacnel h-1 kena biaya ga,cek_ubah_batal,cek_ubah_batal-12
+Q0144,cancel h-1 kena biaya ga?,cek_ubah_batal,cek_ubah_batal-12
+Q0145,cancel h-1 kena biaya gak?,cek_ubah_batal,cek_ubah_batal-12
+Q0146,hai kak cancel h-1 kena biaya g?,cek_ubah_batal,cek_ubah_batal-12
+Q0147,"halo kak, cancel h-1 kena biaya ga?",cek_ubah_batal,cek_ubah_batal-12
+Q0148,hai kak mau undur jam booking,cek_ubah_batal,cek_ubah_batal-13
+Q0149,"halo kak, mau undur jam booking",cek_ubah_batal,cek_ubah_batal-13
+Q0150,kak mau undur jam book kak?,cek_ubah_batal,cek_ubah_batal-13
+Q0151,"kak numpang tanya, mau undur jam book ya kak",cek_ubah_batal,cek_ubah_batal-13
+Q0152,mau undur jam booking,cek_ubah_batal,cek_ubah_batal-13
+Q0153,kak kenapa boking saya belum dikonfirmasi min,cek_ubah_batal,cek_ubah_batal-14
+Q0154,"kak mau tanya, kenapa booking saya belum dikonfirmasi",cek_ubah_batal,cek_ubah_batal-14
+Q0155,kenapa boking saya belum dikonfirmasi,cek_ubah_batal,cek_ubah_batal-14
+Q0156,kenapa booking saya belum dikonfirmasi,cek_ubah_batal,cek_ubah_batal-14
+Q0157,kenapa booking saya belum dikonfirmasi min,cek_ubah_batal,cek_ubah_batal-14
+Q0158,"permisi kak, kenapa booking saya belum dikonfirmasi",cek_ubah_batal,cek_ubah_batal-14
+Q0159,"Permisi kak, kenapa booking saya belum dikonfirmasi kak?",cek_ubah_batal,cek_ubah_batal-14
+Q0160,"halo kak, mau pindah jadwal sore",cek_ubah_batal,cek_ubah_batal-16
+Q0161,"halo kak, mau pindah jdwl jam 1 siang kak",cek_ubah_batal,cek_ubah_batal-16
+Q0162,"kak mau tanya, mau pindah jdwl jam 7 malam",cek_ubah_batal,cek_ubah_batal-16
+Q0163,"kak numpang tanya, mau pindah jadwal jam 5 sore",cek_ubah_batal,cek_ubah_batal-16
+Q0164,"maaf kak, mau pindah jdwl jam 4",cek_ubah_batal,cek_ubah_batal-16
+Q0165,mau pindah jadwal jam 4,cek_ubah_batal,cek_ubah_batal-16
+Q0166,mau pindah jadwal jam 5 sore,cek_ubah_batal,cek_ubah_batal-16
+Q0167,Mau pindah jdwl jam 3 sore,cek_ubah_batal,cek_ubah_batal-16
+Q0168,ada lowongan kerja?,di_luar_konteks,di_luar_konteks-01
+Q0169,ada lowongan kerja kak,di_luar_konteks,di_luar_konteks-01
+Q0170,ada lowongan kerja ya,di_luar_konteks,di_luar_konteks-01
+Q0171,bisa kerja sama endorse?,di_luar_konteks,di_luar_konteks-02
+Q0172,bisa kerja sama endorse kak,di_luar_konteks,di_luar_konteks-02
+Q0173,bisa kerja sama endorse ya,di_luar_konteks,di_luar_konteks-02
+Q0174,bisa kreja sama endorse?,di_luar_konteks,di_luar_konteks-02
+Q0175,Bs kerja sama endorse?,di_luar_konteks,di_luar_konteks-02
+Q0176,bs kerja sama endorse kak,di_luar_konteks,di_luar_konteks-02
+Q0177,ka,di_luar_konteks,di_luar_konteks-03
+Q0178,ka kak,di_luar_konteks,di_luar_konteks-03
+Q0179,kak,di_luar_konteks,di_luar_konteks-03
+Q0180,mau tanya,di_luar_konteks,di_luar_konteks-06
+Q0181,Mau tanya min,di_luar_konteks,di_luar_konteks-06
+Q0182,mau tnaya,di_luar_konteks,di_luar_konteks-06
+Q0183,cuaca jambi hari ini gimana,di_luar_konteks,di_luar_konteks-09
+Q0184,cuaca jambi hari ini gimana kak,di_luar_konteks,di_luar_konteks-09
+Q0185,cuaca jambi hari ini gimana min,di_luar_konteks,di_luar_konteks-09
+Q0186,cuaca jambi hari ini gmn kak,di_luar_konteks,di_luar_konteks-09
+Q0187,cuaca jambi hari ini gmn ya kak,di_luar_konteks,di_luar_konteks-09
+Q0188,kak ownernya siapa namanya?,di_luar_konteks,di_luar_konteks-10
+Q0189,kak ownernya siapa namanya ya,di_luar_konteks,di_luar_konteks-10
+Q0190,kak ownernya siapa namanya ya kak,di_luar_konteks,di_luar_konteks-10
+Q0191,kak ownernya sipaa namanya min,di_luar_konteks,di_luar_konteks-10
+Q0192,bisa pinjam uang?,di_luar_konteks,di_luar_konteks-11
+Q0193,bisa pinjam uang kak,di_luar_konteks,di_luar_konteks-11
+Q0194,bs pinjam uang?,di_luar_konteks,di_luar_konteks-11
+Q0195,Ada kelas bealjar nail art?,di_luar_konteks,di_luar_konteks-12
+Q0196,ada kelas belajar nail art?,di_luar_konteks,di_luar_konteks-12
+Q0197,ada kelas belajar nail art min,di_luar_konteks,di_luar_konteks-12
+Q0198,Ada kelas belajar nail art ya kak,di_luar_konteks,di_luar_konteks-12
+Q0199,Ada kleas belajar nail art?,di_luar_konteks,di_luar_konteks-12
+Q0200,nomor wa pribadi admin berapa,di_luar_konteks,di_luar_konteks-13
+Q0201,nomor wa pribadi admin berapa min,di_luar_konteks,di_luar_konteks-13
+Q0202,nomor wa pribadi admin brapa,di_luar_konteks,di_luar_konteks-13
+Q0203,nomor wa pribadi admin brapa kak,di_luar_konteks,di_luar_konteks-13
+Q0204,nomor wa pribadi admin brp,di_luar_konteks,di_luar_konteks-13
+Q0205,kamu robot ya?,di_luar_konteks,di_luar_konteks-14
+Q0206,kamu robot ya kak,di_luar_konteks,di_luar_konteks-14
+Q0207,kamu robot ya min,di_luar_konteks,di_luar_konteks-14
+Q0208,kamu roobt ya min,di_luar_konteks,di_luar_konteks-14
+Q0209,rekomendasi salon rambut dong,di_luar_konteks,di_luar_konteks-15
+Q0210,rekomendasi salon rambut dong kak,di_luar_konteks,di_luar_konteks-15
+Q0211,rekomendasi salon rambut dong min,di_luar_konteks,di_luar_konteks-15
+Q0212,rekomendasi salon rambut dong ya kak,di_luar_konteks,di_luar_konteks-15
+Q0213,REKOMENDASI SALON RAMBUT DONK,di_luar_konteks,di_luar_konteks-15
+Q0214,tes,di_luar_konteks,di_luar_konteks-16
+Q0215,tes min,di_luar_konteks,di_luar_konteks-16
+Q0216,tes ya,di_luar_konteks,di_luar_konteks-16
+Q0217,tes ya kak,di_luar_konteks,di_luar_konteks-16
+Q0218,p,di_luar_konteks,di_luar_konteks-17
+Q0219,P MIN,di_luar_konteks,di_luar_konteks-17
+Q0220,P ya kak,di_luar_konteks,di_luar_konteks-17
+Q0221,mau tanya dong ka penting,di_luar_konteks,di_luar_konteks-18
+Q0222,mau tanya dong ka penting ya,di_luar_konteks,di_luar_konteks-18
+Q0223,mau tanya dong ka penting ya kak,di_luar_konteks,di_luar_konteks-18
+Q0224,mau tanya dong kak penting,di_luar_konteks,di_luar_konteks-18
+Q0225,mau tanya donk kak penting,di_luar_konteks,di_luar_konteks-18
+Q0226,Mau tayna donk kak penting,di_luar_konteks,di_luar_konteks-18
+Q0227,ini nomor siapa ya?,di_luar_konteks,di_luar_konteks-21
+Q0228,ini nomor siapa ya min,di_luar_konteks,di_luar_konteks-21
+Q0229,ini nomor siapa ya ya,di_luar_konteks,di_luar_konteks-21
+Q0230,ini nomor siapa ya ya kak,di_luar_konteks,di_luar_konteks-21
+Q0231,kak tau tempat makan enak deket situ?,di_luar_konteks,di_luar_konteks-22
+Q0232,Kak tau tempat makan enak deket situ ya kak,di_luar_konteks,di_luar_konteks-22
+Q0233,kakak tau tempat makan enak deket situ?,di_luar_konteks,di_luar_konteks-22
+Q0234,Ada giveaway g ka?,di_luar_konteks,di_luar_konteks-24
+Q0235,Ada giveaway ga ka?,di_luar_konteks,di_luar_konteks-24
+Q0236,ada giveaway ga kak?,di_luar_konteks,di_luar_konteks-24
+Q0237,ada giveaway ga kak kak,di_luar_konteks,di_luar_konteks-24
+Q0238,ada giveaway ga kak ya kak,di_luar_konteks,di_luar_konteks-24
+Q0239,ka aku mau curhat,di_luar_konteks,di_luar_konteks-26
+Q0240,ka aku mau curhat min,di_luar_konteks,di_luar_konteks-26
+Q0241,kak aku mau curhat,di_luar_konteks,di_luar_konteks-26
+Q0242,Kakak aku mau curhat,di_luar_konteks,di_luar_konteks-26
+Q0243,harga bensin naik ya,di_luar_konteks,di_luar_konteks-27
+Q0244,Harga bensin naik ya kak,di_luar_konteks,di_luar_konteks-27
+Q0245,hrg bensin naik ya,di_luar_konteks,di_luar_konteks-27
+Q0246,HRG BENSIN NAIK YA YA,di_luar_konteks,di_luar_konteks-27
+Q0247,hrg bnesin naik ya,di_luar_konteks,di_luar_konteks-27
+Q0248,kakak orang mana?,di_luar_konteks,di_luar_konteks-28
+Q0249,kakak orang mana kak,di_luar_konteks,di_luar_konteks-28
+Q0250,kakak orang mana ya,di_luar_konteks,di_luar_konteks-28
+Q0251,ada yang jual kuku palsu tempel?,di_luar_konteks,di_luar_konteks-30
+Q0252,ada yg jual kuku palsu tempel?,di_luar_konteks,di_luar_konteks-30
+Q0253,ada yg jual kuku palsu tempel min,di_luar_konteks,di_luar_konteks-30
+Q0254,Berapa lama nail repair,durasi,durasi-01
+Q0255,berapa lama pedicure?,durasi,durasi-01
+Q0256,berapa lama repair kuku?,durasi,durasi-01
+Q0257,berapa lma sambung kuku + art min,durasi,durasi-01
+Q0258,"Halo kak, berapa lama chrome 🙏",durasi,durasi-01
+Q0259,Min brapa lma mani pedi ya,durasi,durasi-01
+Q0260,"permisi kak, berapa lama nail art full min",durasi,durasi-01
+Q0261,"Permisi kak, brp lama pedi?",durasi,durasi-01
+Q0262,COPOT GEL LMA GA KAK KAK,durasi,durasi-02
+Q0263,french lama ga kak kak?,durasi,durasi-02
+Q0264,Gel + art simple lama ga kak,durasi,durasi-02
+Q0265,"halo kak, lepas ext lma ga kakak dong",durasi,durasi-02
+Q0266,Paket pengantin lma nggak kak,durasi,durasi-02
+Q0267,Remove gel lama ga kakak?,durasi,durasi-02
+Q0268,repair kuku lama ga ka,durasi,durasi-02
+Q0269,sambung kuku + art lama ga kak?,durasi,durasi-02
+Q0270,benerin kuku patah kira2 berapa jam,durasi,durasi-03
+Q0271,extension kira2 brp jam?,durasi,durasi-03
+Q0272,gel art dikit kira2 berapa jam,durasi,durasi-03
+Q0273,gel art simple kira2 brapa jam?,durasi,durasi-03
+Q0274,gel polish polos kira2 berapa jam?,durasi,durasi-03
+Q0275,"halo kak, french kira2 berapa jam",durasi,durasi-03
+Q0276,"Kak mau tanya, copot extension kira2 berapa jam min",durasi,durasi-03
+Q0277,MIN OMBRE PINK KIRA2 BRAPA JAM?,durasi,durasi-03
+Q0278,pengerjaan french makan waktu brp lama?,durasi,durasi-04
+Q0279,pengerjaan gel art simple makan waktu brapa lma?,durasi,durasi-04
+Q0280,Pengerjaan lepas ext makan waktu brapa lama,durasi,durasi-04
+Q0281,pengerjaan nail extension makan waktu berapa lama?,durasi,durasi-04
+Q0282,pengerjaan refill extension makan waktu berapa lama,durasi,durasi-04
+Q0283,pengerjaan refill makan waktu berapa lma?,durasi,durasi-04
+Q0284,pengerjaan sambung kuku + art makan waktu berapa lama 🙏,durasi,durasi-04
+Q0285,"permisi kak, pengerjaan repair kuku makan waktu berapa lama",durasi,durasi-04
+Q0286,1 jam cukup g buat soft gel extension 🙏,durasi,durasi-07
+Q0287,1 jam cukup ga buat lepas ext?,durasi,durasi-07
+Q0288,1 jam cukup ga buat lepas gel?,durasi,durasi-07
+Q0289,1 jam cukup ga buat nail extension?,durasi,durasi-07
+Q0290,1 jam cukup gak buat paket bridal?,durasi,durasi-07
+Q0291,"kak mau tanya, 1 jam cukup ga buat remove gel?",durasi,durasi-07
+Q0292,"kak numpang tanya, 1 jam cukup ga buat ombre 🙏",durasi,durasi-07
+Q0293,"Maaf kak, 1 jam cukup ga buat sambung kuku + art min",durasi,durasi-07
+Q0294,estiamsi waktu gel polish berapa menit?,durasi,durasi-08
+Q0295,estimasi waktu benerin kuku patah brp menit dong,durasi,durasi-08
+Q0296,estimasi waktu copot gel berapa menit dong kak,durasi,durasi-08
+Q0297,estimasi waktu full art brapa menit ya kak,durasi,durasi-08
+Q0298,estimasi waktu paket bridal brp menit kak,durasi,durasi-08
+Q0299,estimasi waktu paket pengantin berapa menit?,durasi,durasi-08
+Q0300,kak estimasi waktu full art berapa menit,durasi,durasi-08
+Q0301,"kak numpang tanya, estimasi waktu ombre pink brp menit",durasi,durasi-08
+Q0302,"hai kak saya cuma punya waktu 1 jam, keburu ext",durasi,durasi-09
+Q0303,"hai kak saya cuma punya waktu 1 jam, keburu manicure?",durasi,durasi-09
+Q0304,"maaf kak, saya cuma punya waktu 1 jam, keburu nail art simple?",durasi,durasi-09
+Q0305,"min saya cuma punya waktu 1 jam, keburu gelpolish",durasi,durasi-09
+Q0306,"min saya cuma punya waktu 1 jam, keburu paket bridal?",durasi,durasi-09
+Q0307,"saya cuma punya waktu 1 jam, keburu pedicure basic?",durasi,durasi-09
+Q0308,"Saya cuma punya waktu 1 jam, keburu refill ext dong kak",durasi,durasi-09
+Q0309,"saya cuma punya waktu 1 jam, keburu sambung kuku + art ya kak",durasi,durasi-09
+Q0310,kak lma pengerjaan remove gel berapa menit,durasi,durasi-11
+Q0311,"kak mau tanya, lma pengerjaan remove gel berapa menit",durasi,durasi-11
+Q0312,lama pengerjaan remove gel berapa menit,durasi,durasi-11
+Q0313,lama pengerjaan remove gel berapa menit dong,durasi,durasi-11
+Q0314,lma pengerjaan remove gel berapa menit,durasi,durasi-11
+Q0315,lma pengerjaan remove gel brapa menit,durasi,durasi-11
+Q0316,"halo kak, kalau desain rumit jadi lebih lma ga",durasi,durasi-12
+Q0317,kalau desain rumit jadi lebih lama ga?,durasi,durasi-12
+Q0318,kalau desain rumit jadi lebih lma ga,durasi,durasi-12
+Q0319,kalo desain rumit jadi lebih lama g?,durasi,durasi-12
+Q0320,"maaf kak, kalau desain rumit jadi lebih lama g ya",durasi,durasi-12
+Q0321,"maaf kak, kalo desain rumit jadi lebih lama ga?",durasi,durasi-12
+Q0322,min kalau desain rumit jadi lebih lma ga?,durasi,durasi-12
+Q0323,benerin kuku patah sejam selesai dong,durasi,durasi-13
+Q0324,cateye sejam selesai?,durasi,durasi-13
+Q0325,gelpolish sejam selesai dong,durasi,durasi-13
+Q0326,"kak numpang tanya, kuku buat wisuda sejam selesai 🙏",durasi,durasi-13
+Q0327,"kak numpang tanya, magnet sejam selesai dong",durasi,durasi-13
+Q0328,nail extension sejam selesai ya,durasi,durasi-13
+Q0329,ombre sejam selesai?,durasi,durasi-13
+Q0330,remove extension sejam selesai?,durasi,durasi-13
+Q0331,berapa menit sih chrome,durasi,durasi-14
+Q0332,berapa menit sih french,durasi,durasi-14
+Q0333,berapa menit sih lepas gel,durasi,durasi-14
+Q0334,BERAPA MENIT SIH LEPAS GEL DONG KAK,durasi,durasi-14
+Q0335,berapa menit sih manicure pedicure dong kak,durasi,durasi-14
+Q0336,hai kak brp menit sih extension nail art kak?,durasi,durasi-14
+Q0337,"kak mau tanya, berapa menit sih sambung kuku + art",durasi,durasi-14
+Q0338,"maaf kak, berapa menit sih remove gel kak",durasi,durasi-14
+Q0339,berapa harga manicure basic?,harga,harga-01
+Q0340,berapa harga pedi?,harga,harga-01
+Q0341,berapa harga sambung kuku + art?,harga,harga-01
+Q0342,berapa hrg copot gel?,harga,harga-01
+Q0343,berapa hrg sambung kuku + art?,harga,harga-01
+Q0344,brapa harga mani basic?,harga,harga-01
+Q0345,BRP HRG KUKU BUAT WISUDA?,harga,harga-01
+Q0346,min berapa harga gel + art simple,harga,harga-01
+Q0347,harga cat eye berapa ya?,harga,harga-02
+Q0348,harga cateye berapa ya?,harga,harga-02
+Q0349,hrg paket wisuda berapa ya dong,harga,harga-02
+Q0350,hrg remove extension bearpa ya?,harga,harga-02
+Q0351,Hrg soft gel extension berapa ya kak?,harga,harga-02
+Q0352,kak harga extension nail art brp ya 🙏,harga,harga-02
+Q0353,"maaf kak, harga ext berapa ya",harga,harga-02
+Q0354,"permisi kak, harga gelpolish brapa ya kak",harga,harga-02
+Q0355,kiasran hrg manicure biasa brp 🙏,harga,harga-04
+Q0356,kisaran harga paket pengantin berapa?,harga,harga-04
+Q0357,kisaran hrg cateye berapa?,harga,harga-04
+Q0358,kisaran hrg gel art simple berapa?,harga,harga-04
+Q0359,kisaran hrg kuku buat wisuda berapa,harga,harga-04
+Q0360,Kisaran hrg pedi berapa?,harga,harga-04
+Q0361,"maaf kak, kisaran hrg copot gel berapa ya",harga,harga-04
+Q0362,"Permisi kak, kisaran harga pedicure basic brp",harga,harga-04
+Q0363,boleh minta daftar harga?,harga,harga-06
+Q0364,boleh minta daftar hrg?,harga,harga-06
+Q0365,"halo kak, boleh minta daftar harga??",harga,harga-06
+Q0366,"kak mau tanya, boleh minta daftar harga",harga,harga-06
+Q0367,min boleh minta dafatr hrg?,harga,harga-06
+Q0368,"permisi kak, boleh minta daftar harga?",harga,harga-06
+Q0369,benerin kuku patah mulai dari berapa,harga,harga-07
+Q0370,gel art full mulai dari berapa?,harga,harga-07
+Q0371,gel art simple mulai dari berapa?,harga,harga-07
+Q0372,"Kak mau tanya, mani pedi mulai dari brapa?",harga,harga-07
+Q0373,"kak numpang tanya, ext mulai dari brapa dong",harga,harga-07
+Q0374,mani pedi mulai dari berapa?,harga,harga-07
+Q0375,soft gel extension mulai dari brapa,harga,harga-07
+Q0376,"halo kak, kalo remove gel plus remove gel jadi berapa?",harga,harga-08
+Q0377,kalau manicure biasa plus remove gel jadi berapa?,harga,harga-08
+Q0378,Kalau paket pengantin plus remove gel jadi brp?,harga,harga-08
+Q0379,kalau paket wisuda plus remove gel jadi berapa?,harga,harga-08
+Q0380,kalau pedicure plus remove gel jadi berapa dong,harga,harga-08
+Q0381,Kalau refill extension plus remove gel jadi berapa?,harga,harga-08
+Q0382,klo ext + art plus remove gel jadi brp,harga,harga-08
+Q0383,Klo refill extension plus reomve gel jadi berapa?,harga,harga-08
+Q0384,ada harga promo buat extension?,harga,harga-09
+Q0385,ada harga promo buat pedicure biasa?,harga,harga-09
+Q0386,Ada harga promo buat repair kuku?,harga,harga-09
+Q0387,ada hrg promo buat sambung kuku + art?,harga,harga-09
+Q0388,"Halo kak, ada harga promo buat mani basic ya",harga,harga-09
+Q0389,"halo kak, ada harga promo buat repair kuku?",harga,harga-09
+Q0390,kak ada harga promo buat ext + art kak,harga,harga-09
+Q0391,kak ada harga promo buat extension?,harga,harga-09
+Q0392,"halo kak, harga paling murah layanan apa ya kak?",harga,harga-10
+Q0393,harga paling murah layanan apa ya?,harga,harga-10
+Q0394,Harga paling murah layanan apa ya ya,harga,harga-10
+Q0395,harga paling murah layanan apa ya ya kak,harga,harga-10
+Q0396,kak harga paling murah layanan apa ya?,harga,harga-10
+Q0397,"kak mau tanya, harga paling murah layanan apa ya kak?",harga,harga-10
+Q0398,"maaf kak, hrg paling murah layanan apa ya kak?",harga,harga-10
+Q0399,hai kak tarif extension nail art skrg brapa kak??,harga,harga-13
+Q0400,"kak numpang tanya, tarif refill ext skrg berapa kak",harga,harga-13
+Q0401,kak tarif full art sekarang berapa kakak,harga,harga-13
+Q0402,Min tarif mani basic sekarang berapa ka,harga,harga-13
+Q0403,"permisi kak, tarif ombre sekarang berapa kak",harga,harga-13
+Q0404,"permisi kak, tarif remove extension sekarang brapa kak dong kak",harga,harga-13
+Q0405,tarif mani basic sekarang berapa kak,harga,harga-13
+Q0406,tarif paket wisuda sekarang berapa kak,harga,harga-13
+Q0407,art full set di sini mahal ga kak?,harga,harga-15
+Q0408,cat eye di sini mahal ga ka dong kak,harga,harga-15
+Q0409,extension di sini mahal ga kak?,harga,harga-15
+Q0410,HAI KAK CHROME DI SINI MAHAL NGGAK KAKAK?,harga,harga-15
+Q0411,"Halo kak, extension nail art di sini mahal ga kak?",harga,harga-15
+Q0412,"kak numpang tanya, gelpolish di sini mahal ga kak?",harga,harga-15
+Q0413,kuku buat wisuda di sini mahal ga kakak?,harga,harga-15
+Q0414,Remove gel di sini mahal gak kak?,harga,harga-15
+Q0415,hai kak ttoal sambung kuku sama nail art full berapa ya,harga,harga-16
+Q0416,"kak mau tanya, total perbaikan kuku sama nail art full berapa",harga,harga-16
+Q0417,"kak numpang tanya, total pedicure biasa sama nail art full berapa kak",harga,harga-16
+Q0418,kak total manicure basic sama nail art full berapa,harga,harga-16
+Q0419,"permisi kak, total gel polish sama nail art full berapa",harga,harga-16
+Q0420,total cateye sama nail art full berapa,harga,harga-16
+Q0421,total ext sama nail art full brapa,harga,harga-16
+Q0422,total nail extension sama nail art full berapa??,harga,harga-16
+Q0423,berapa ongkos copot extension,harga,harga-17
+Q0424,berapa ongkos paket pengantin,harga,harga-17
+Q0425,brapa onkgos magnet,harga,harga-17
+Q0426,brp ongkos ext + art,harga,harga-17
+Q0427,brp ongkos repair kuku kak,harga,harga-17
+Q0428,"halo kak, berapa ongkos cat eye",harga,harga-17
+Q0429,kak berapa ongkos ombre,harga,harga-17
+Q0430,"Permisi kak, brp ongkos manicure pedicure",harga,harga-17
+Q0431,hai kak hrg charm 3D tambah brapa?,harga,harga-18
+Q0432,"halo kak, hrg charm 3D tambah berapa min",harga,harga-18
+Q0433,harga charm 3D tambah berapa?,harga,harga-18
+Q0434,hrg charm 3D tambah brp,harga,harga-18
+Q0435,"Maaf kak, harga charm 3D tambah brp ya",harga,harga-18
+Q0436,"Permisi kak, harga charm 3D tambah brapa?",harga,harga-18
+Q0437,budget 150 ribu dapet apa aja?,harga,harga-20
+Q0438,budget 150 ribu dapet apa aja kak?,harga,harga-20
+Q0439,HAI KAK BUDGET 150 RIBU DAPET APA AJA,harga,harga-20
+Q0440,kak budget 150 ribu dapet apa aja?,harga,harga-20
+Q0441,buka jam berapa ka??,jam_operasional,jam_operasional-01
+Q0442,buka jam berapa kak?,jam_operasional,jam_operasional-01
+Q0443,buka jam berapa kak ya,jam_operasional,jam_operasional-01
+Q0444,buka jam brp kakak?,jam_operasional,jam_operasional-01
+Q0445,kak buka jam brapa kak??,jam_operasional,jam_operasional-01
+Q0446,"kak mau tanya, buka jam brapa ka?",jam_operasional,jam_operasional-01
+Q0447,"halo kak, rabu buka ga??",jam_operasional,jam_operasional-03
+Q0448,jumat buka ga 🙏,jam_operasional,jam_operasional-03
+Q0449,"kak numpang tanya, sabtu buka ga?",jam_operasional,jam_operasional-03
+Q0450,migngu buka g?,jam_operasional,jam_operasional-03
+Q0451,Selasa buka g?,jam_operasional,jam_operasional-03
+Q0452,selasa buka ga?,jam_operasional,jam_operasional-03
+Q0453,senin buka ga?,jam_operasional,jam_operasional-03
+Q0454,jam operasional nya kapan aja?,jam_operasional,jam_operasional-05
+Q0455,jam operasional nya kapan aja min,jam_operasional,jam_operasional-05
+Q0456,Kak jam operasional nya kapan aja kak?,jam_operasional,jam_operasional-05
+Q0457,min jam operasional nya kapan aja?,jam_operasional,jam_operasional-05
+Q0458,hai kak istirahat jam berapa kak?,jam_operasional,jam_operasional-08
+Q0459,"halo kak, istirahat jam berapa kak?",jam_operasional,jam_operasional-08
+Q0460,istirahat jam berapa kak?,jam_operasional,jam_operasional-08
+Q0461,istirahat jam brapa kak?,jam_operasional,jam_operasional-08
+Q0462,istirahat jam brapa kak min,jam_operasional,jam_operasional-08
+Q0463,kak istirahat jam brapa ka?,jam_operasional,jam_operasional-08
+Q0464,"permisi kak, istirahat jam berapa kak?",jam_operasional,jam_operasional-08
+Q0465,"Kak numpang tanya, pas tanggal merah buka ga",jam_operasional,jam_operasional-09
+Q0466,pas tanggal merah buka ga?,jam_operasional,jam_operasional-09
+Q0467,pas tanggal merah buka ga ya kak,jam_operasional,jam_operasional-09
+Q0468,pas tanggal merah buka gak dong,jam_operasional,jam_operasional-09
+Q0469,Pas tanggal merah buka nggak?,jam_operasional,jam_operasional-09
+Q0470,min natal sama tahun baru buka 🙏,jam_operasional,jam_operasional-10
+Q0471,natal sama tahun baru buka?,jam_operasional,jam_operasional-10
+Q0472,natal sama tahun baru buka dong,jam_operasional,jam_operasional-10
+Q0473,ntaal sama tahun baru buka?,jam_operasional,jam_operasional-10
+Q0474,HAI KAK SABTU BUKA SAMPAI JAM BERAPA KAK,jam_operasional,jam_operasional-12
+Q0475,Kak kmais buka sampai jam brp?,jam_operasional,jam_operasional-12
+Q0476,"kak numpang tanya, selasa buka sampai jam brp 🙏",jam_operasional,jam_operasional-12
+Q0477,kamis buka sampai jam brapa min,jam_operasional,jam_operasional-12
+Q0478,"maaf kak, jumat buka sampai jam berapa min",jam_operasional,jam_operasional-12
+Q0479,min kamis buka samapi jam berapa ya kak,jam_operasional,jam_operasional-12
+Q0480,rabu buka sampai jam berapa?,jam_operasional,jam_operasional-12
+Q0481,weekend buka sampai jam berapa?,jam_operasional,jam_operasional-12
+Q0482,"kak mau tanya, sekarang lagi buka?",jam_operasional,jam_operasional-13
+Q0483,"Kak numpang tanya, sekarang lagi buka?",jam_operasional,jam_operasional-13
+Q0484,"maaf kak, sekarang lagi buka 🙏",jam_operasional,jam_operasional-13
+Q0485,sekarang lagi buka?,jam_operasional,jam_operasional-13
+Q0486,sekarang lagi buka dong kak,jam_operasional,jam_operasional-13
+Q0487,skrg lagi buka 🙏,jam_operasional,jam_operasional-13
+Q0488,"kak numpang tanya, lebaran tutup brp hari ya kak",jam_operasional,jam_operasional-14
+Q0489,lebaarn tutup brapa hari?,jam_operasional,jam_operasional-14
+Q0490,lebaran tutup berapa hari?,jam_operasional,jam_operasional-14
+Q0491,lebaran tutup berapa hari dong,jam_operasional,jam_operasional-14
+Q0492,"maaf kak, lebaran tutup berapa hari?",jam_operasional,jam_operasional-14
+Q0493,"permisi kak, lebaran tutup brp hari?",jam_operasional,jam_operasional-14
+Q0494,"halo kak, jam 7 malam masih buka min",jam_operasional,jam_operasional-15
+Q0495,jam 7 malam masih buka?,jam_operasional,jam_operasional-15
+Q0496,jam 7 malam masih buka ya,jam_operasional,jam_operasional-15
+Q0497,"kak mau tanya, jam 7 malam masih buka?",jam_operasional,jam_operasional-15
+Q0498,"kak numpang tanya, jam 7 malam masih buka?",jam_operasional,jam_operasional-15
+Q0499,min jam 7 malam masih buka??,jam_operasional,jam_operasional-15
+Q0500,Min jam 7 malam masih buka ya kak,jam_operasional,jam_operasional-15
+Q0501,"halo kak, sabtu tutup jam berapa dong",jam_operasional,jam_operasional-16
+Q0502,"maaf kak, sabtu tutup jam brapa",jam_operasional,jam_operasional-16
+Q0503,sabtu tutup jam berapa,jam_operasional,jam_operasional-16
+Q0504,sabtu tutup jam brapa dong kak,jam_operasional,jam_operasional-16
+Q0505,sabtu tutup jam brp,jam_operasional,jam_operasional-16
+Q0506,sabtu tutup jam brp dong,jam_operasional,jam_operasional-16
+Q0507,hai kak studio libur hari apa,jam_operasional,jam_operasional-17
+Q0508,stduio libur hari apa?,jam_operasional,jam_operasional-17
+Q0509,studio libur hari apa?,jam_operasional,jam_operasional-17
+Q0510,studio libur hari apa min,jam_operasional,jam_operasional-17
+Q0511,hai kak layanan nya apa aja ka,layanan_desain,layanan_desain-01
+Q0512,"kak mau tanya, layaann nya apa aja ka?",layanan_desain,layanan_desain-01
+Q0513,"kak mau tanya, layanan nya apa aja kak?",layanan_desain,layanan_desain-01
+Q0514,layanan nya apa aja ka?,layanan_desain,layanan_desain-01
+Q0515,layanan nya apa aja kak?,layanan_desain,layanan_desain-01
+Q0516,layanan nya apa aja kakak?,layanan_desain,layanan_desain-01
+Q0517,"maaf kak, layanan nya apa aja ka",layanan_desain,layanan_desain-01
+Q0518,bisa full art nggak,layanan_desain,layanan_desain-02
+Q0519,bisa gel art simple ga?,layanan_desain,layanan_desain-02
+Q0520,bisa paket wisuda ga?,layanan_desain,layanan_desain-02
+Q0521,bisa pedicure basic ga?,layanan_desain,layanan_desain-02
+Q0522,Bisa remove gel ga dong kak,layanan_desain,layanan_desain-02
+Q0523,bs gel art simple nggak?,layanan_desain,layanan_desain-02
+Q0524,bs pedi ga ya kak,layanan_desain,layanan_desain-02
+Q0525,Hai kak bisa french tip g?,layanan_desain,layanan_desain-02
+Q0526,bisa bikin desain karakter?,layanan_desain,layanan_desain-04
+Q0527,bs bikin desain karakter,layanan_desain,layanan_desain-04
+Q0528,hai kak bisa bikin desain karakter?,layanan_desain,layanan_desain-04
+Q0529,"Kak mau tanya, bisa bikin desain karakter min",layanan_desain,layanan_desain-04
+Q0530,"kak numpang tanya, bisa bikin desain karakter??",layanan_desain,layanan_desain-04
+Q0531,"maaf kak, bisa bikin desain karakter?",layanan_desain,layanan_desain-04
+Q0532,"maaf kak, bisa bikin dseain karakter?",layanan_desain,layanan_desain-04
+Q0533,ada katalog desain nail art?,layanan_desain,layanan_desain-06
+Q0534,"halo kak, ada katalog desain nail art kak?",layanan_desain,layanan_desain-06
+Q0535,KAK ADA KATALOG DESAIN NAIL ART?,layanan_desain,layanan_desain-06
+Q0536,"KAK MAU TANYA, ADA KATALOG DESAIN NAIL ART?",layanan_desain,layanan_desain-06
+Q0537,"maaf kak, ada katalog desain nail art?",layanan_desain,layanan_desain-06
+Q0538,"permisi kak, ada katalog desain nail art?",layanan_desain,layanan_desain-06
+Q0539,ada warna nude atau maroon?,layanan_desain,layanan_desain-10
+Q0540,ada warna nude atau maroon dong,layanan_desain,layanan_desain-10
+Q0541,ada warna nude atau maroon ya kak,layanan_desain,layanan_desain-10
+Q0542,"kak numpang tanya, ada warna nude atau maroon",layanan_desain,layanan_desain-10
+Q0543,"Permisi kak, ada warna nude atau maroon 🙏",layanan_desain,layanan_desain-10
+Q0544,bisa custom desain buat wisuda?,layanan_desain,layanan_desain-11
+Q0545,BS CUSTOM DESAIN BUAT WISUDA 🙏,layanan_desain,layanan_desain-11
+Q0546,Bs custom desain buat wisuda dong,layanan_desain,layanan_desain-11
+Q0547,kak bisa custom desain buat wisuda?,layanan_desain,layanan_desain-11
+Q0548,"Kak numpang tanya, bs custom desain buat wisuda?",layanan_desain,layanan_desain-11
+Q0549,"permisi kak, bs custom desain buat wisuda min",layanan_desain,layanan_desain-11
+Q0550,bisa sekalian pedicure juga?,layanan_desain,layanan_desain-12
+Q0551,bisa sekalian pedicure juga ya,layanan_desain,layanan_desain-12
+Q0552,Bisa sekalian pedicure juga ya kak,layanan_desain,layanan_desain-12
+Q0553,bisa sekalian pediucre juga?,layanan_desain,layanan_desain-12
+Q0554,bs sekalian pedicure juga?,layanan_desain,layanan_desain-12
+Q0555,"halo kak, bisa sekalian pedicure juga",layanan_desain,layanan_desain-12
+Q0556,Kak bisa sekalian pedicure juga?,layanan_desain,layanan_desain-12
+Q0557,bisa bawa referensi desain sendiri?,layanan_desain,layanan_desain-13
+Q0558,bs bawa referensi desain sendiri?,layanan_desain,layanan_desain-13
+Q0559,"halo kak, bisa bawa referensi desain sendiri?",layanan_desain,layanan_desain-13
+Q0560,kak bisa bawa referensi desain sendiri?,layanan_desain,layanan_desain-13
+Q0561,ada glitter atau cat eye?,layanan_desain,layanan_desain-14
+Q0562,kak ada glitter atau cat eye ya kak,layanan_desain,layanan_desain-14
+Q0563,"kak mau tanya, ada glitter atau cat eye",layanan_desain,layanan_desain-14
+Q0564,"kak numpang tanya, ada glitter atau cat eye?",layanan_desain,layanan_desain-14
+Q0565,Min ada glitter atau cat eye,layanan_desain,layanan_desain-14
+Q0566,"permisi kak, ada glitter atau cat eye?",layanan_desain,layanan_desain-14
+Q0567,"permisi kak, ada glitter atau cat eye kak",layanan_desain,layanan_desain-14
+Q0568,boleh liat contoh hasil nail art full kak?,layanan_desain,layanan_desain-15
+Q0569,boleh liat contoh hasil nail art full min,layanan_desain,layanan_desain-15
+Q0570,boleh liat contoh hasil paket bridal dong kak,layanan_desain,layanan_desain-15
+Q0571,boleh liat contoh hasil remove extension?,layanan_desain,layanan_desain-15
+Q0572,"halo kak, boleh liat contoh hasil refill ext?",layanan_desain,layanan_desain-15
+Q0573,"kak mau tanya, boleh liat contoh hasil gel polish polos kak",layanan_desain,layanan_desain-15
+Q0574,min boleh liat contoh hasil manicure?,layanan_desain,layanan_desain-15
+Q0575,"Permisi kak, boleh liat contoh hasil kutek gel?",layanan_desain,layanan_desain-15
+Q0576,bedanya copot extension sama gel polish biasa apa?,layanan_desain,layanan_desain-16
+Q0577,bedanya copot gel sama gel polish biasa apa?,layanan_desain,layanan_desain-16
+Q0578,bedanya full art sama gel polish biasa apa 🙏,layanan_desain,layanan_desain-16
+Q0579,bedanya gel polish sama gel polish biasa apa??,layanan_desain,layanan_desain-16
+Q0580,hai kak bedanya magnet sama gel polish biasa apa,layanan_desain,layanan_desain-16
+Q0581,hai kak bedanya refill ext sama gel polish biasa apa?,layanan_desain,layanan_desain-16
+Q0582,kak bedanya gel polish polos sama gel polish biasa apa?,layanan_desain,layanan_desain-16
+Q0583,"permisi kak, bedanya art full set sama gel polish biasa apa?",layanan_desain,layanan_desain-16
+Q0584,bisa lukis inisial nama di kuku?,layanan_desain,layanan_desain-17
+Q0585,bisa lukis inisial nama di kuku ya kak,layanan_desain,layanan_desain-17
+Q0586,hai kak bisa lukis inisial nama di kuku dong kak,layanan_desain,layanan_desain-17
+Q0587,kak bisa lukis inisial nama di kuku?,layanan_desain,layanan_desain-17
+Q0588,"kak mau tanya, bisa lkuis inisial nama di kuku?",layanan_desain,layanan_desain-17
+Q0589,"Kak numpang tanya, bisa lukis inisial nama di kuku?",layanan_desain,layanan_desain-17
+Q0590,ada layanan eyelash juga g kak,layanan_desain,layanan_desain-18
+Q0591,ada layanan eyelash juga ga?,layanan_desain,layanan_desain-18
+Q0592,"kak numpang tanya, ada layanan eyleash juga nggak ya",layanan_desain,layanan_desain-18
+Q0593,Min ada layanan eyelash juga ga?,layanan_desain,layanan_desain-18
+Q0594,min ada layanan eyelash juga gak ya,layanan_desain,layanan_desain-18
+Q0595,kak kuku saya rusak bs tetap mani pedi?,layanan_desain,layanan_desain-20
+Q0596,Kuku saya rusak bisa tetap gel art dikit min,layanan_desain,layanan_desain-20
+Q0597,kuku saya rusak bisa tetap paekt pengantin?,layanan_desain,layanan_desain-20
+Q0598,kuku saya rusak bisa tetap refill extension?,layanan_desain,layanan_desain-20
+Q0599,"maaf kak, kuku saya rusak bisa tetap lepas gel",layanan_desain,layanan_desain-20
+Q0600,min kuku saya ruask bisa tetap pedicure?,layanan_desain,layanan_desain-20
+Q0601,min kuku saya rusak bisa tetap gel polish?,layanan_desain,layanan_desain-20
+Q0602,min kuku saya rusak bisa tetap manicure biasa?,layanan_desain,layanan_desain-20
+Q0603,alamat nya dimana ka,lokasi,lokasi-01
+Q0604,alamat nya dimana kak?,lokasi,lokasi-01
+Q0605,alamat nya dimana kak min,lokasi,lokasi-01
+Q0606,alamat nya dimana kakak?,lokasi,lokasi-01
+Q0607,"maaf kak, almaat nya dimana ka",lokasi,lokasi-01
+Q0608,"halo kak, share loc donk",lokasi,lokasi-03
+Q0609,min share loc dong min,lokasi,lokasi-03
+Q0610,share loc dong,lokasi,lokasi-03
+Q0611,share loc dong dong kak,lokasi,lokasi-03
+Q0612,share loc dong kak?,lokasi,lokasi-03
+Q0613,share loc donk,lokasi,lokasi-03
+Q0614,deket kampus mana?,lokasi,lokasi-05
+Q0615,kak deket kampus mana,lokasi,lokasi-05
+Q0616,"kak mau tanya, deket kampus mana?",lokasi,lokasi-05
+Q0617,min deket kampus mana?,lokasi,lokasi-05
+Q0618,ada tempat parkir mobil?,lokasi,lokasi-06
+Q0619,ada tempat parkir mobil min,lokasi,lokasi-06
+Q0620,"halo kak, ada tempat parkir mobil?",lokasi,lokasi-06
+Q0621,"KAK NUMPANG TANYA, ADA TEMPAT PARKIR MOBIL MIN",lokasi,lokasi-06
+Q0622,dari simpang kawat jauh ga?,lokasi,lokasi-07
+Q0623,dari simpang kawat jauh gak ya,lokasi,lokasi-07
+Q0624,hai kak dari simpang kawat jauh ga?,lokasi,lokasi-07
+Q0625,"halo kak, dari simpang kawat jauh g",lokasi,lokasi-07
+Q0626,Kak dari simpang kawat jauh ga?,lokasi,lokasi-07
+Q0627,"Kak mau tanya, dari simpang kawat jauh gak min",lokasi,lokasi-07
+Q0628,"kak mau tanya, dari simpang kawat jauh nggak",lokasi,lokasi-07
+Q0629,hai kak patokannya apa kak,lokasi,lokasi-08
+Q0630,"halo kak, patokannya apa kak?",lokasi,lokasi-08
+Q0631,"halo kak, patokannya apa kak kak?",lokasi,lokasi-08
+Q0632,patokannya apa ka ya kak,lokasi,lokasi-08
+Q0633,patokannya apa kak?,lokasi,lokasi-08
+Q0634,PATOKANNYA APA KAK KAK,lokasi,lokasi-08
+Q0635,patokannya apa kakak ya,lokasi,lokasi-08
+Q0636,bisa datang langsung ke temapt,lokasi,lokasi-10
+Q0637,bisa datang langsung ke tempat?,lokasi,lokasi-10
+Q0638,bisa datang langsung ke tempat dong,lokasi,lokasi-10
+Q0639,bisa datang langsung ke tempat dong kak,lokasi,lokasi-10
+Q0640,BISA DATANG LANSGUNG KE TEMPAT?,lokasi,lokasi-10
+Q0641,"kak numpang tanya, bisa datang langsung ke tempat?",lokasi,lokasi-10
+Q0642,"maaf kak, bs datang langsung ke tempat?",lokasi,lokasi-10
+Q0643,"halo kak, rumah nya di lantai berapa?",lokasi,lokasi-11
+Q0644,kak rmuah nya di lantai berapa kak,lokasi,lokasi-11
+Q0645,kak rumah nya di lantai berapa?,lokasi,lokasi-11
+Q0646,rumah nya di lantai berapa?,lokasi,lokasi-11
+Q0647,rumah nya di lantai berapa kak,lokasi,lokasi-11
+Q0648,rumah nya di lantai brapa?,lokasi,lokasi-11
+Q0649,rumah nya di lantai brp ya kak,lokasi,lokasi-11
+Q0650,"kak mau tanya, naik gojek turun di mana?",lokasi,lokasi-13
+Q0651,"kak numpang tanya, naik gojek turun di mana?",lokasi,lokasi-13
+Q0652,"maaf kak, naik gojek turun di mana kak?",lokasi,lokasi-13
+Q0653,naik gojek turun di mana?,lokasi,lokasi-13
+Q0654,"permisi kak, naik gojek turun di mana?",lokasi,lokasi-13
+Q0655,kak studio nya di ruko atau rumah ya,lokasi,lokasi-14
+Q0656,"PERMISI KAK, STUDIO NYA DI RUKO ATAU RUMAH KAK",lokasi,lokasi-14
+Q0657,studio nya di ruko atau rumah?,lokasi,lokasi-14
+Q0658,Studio nya di ruko atau rumah ya kak,lokasi,lokasi-14
+Q0659,"halo kak, jauh ga dari pusat kota?",lokasi,lokasi-15
+Q0660,jauh g dari pusat kota?,lokasi,lokasi-15
+Q0661,jauh ga dari pusat kota?,lokasi,lokasi-15
+Q0662,jauh ga dari pusat kota kak,lokasi,lokasi-15
+Q0663,"kak numpang tanya, jauh ga dari pusat kota?",lokasi,lokasi-15
+Q0664,"maaf kak, jauh ga dari pusat kota ya",lokasi,lokasi-15
+Q0665,bisa bayar pake debit?,pembayaran,pembayaran-01
+Q0666,bisa bayar pake gopay?,pembayaran,pembayaran-01
+Q0667,bisa bayar pake shopeepay ya kak,pembayaran,pembayaran-01
+Q0668,bs bayar pake gopay kak?,pembayaran,pembayaran-01
+Q0669,bs bayar pake ovo?,pembayaran,pembayaran-01
+Q0670,bs bayar pake ovo kak?,pembayaran,pembayaran-01
+Q0671,min bisa baayr pake debit kak,pembayaran,pembayaran-01
+Q0672,min bisa bayar pake ovo ya,pembayaran,pembayaran-01
+Q0673,kak pembayaran nya gimana kak min,pembayaran,pembayaran-02
+Q0674,min pembayaran nya gimana kak ya,pembayaran,pembayaran-02
+Q0675,MIN PEMBAYARAN NYA GIMN KAKAK DONG,pembayaran,pembayaran-02
+Q0676,pembayaran nya gimana kak?,pembayaran,pembayaran-02
+Q0677,Pembayaran nya gmn kak?,pembayaran,pembayaran-02
+Q0678,hai kak perlu dp dulu ga?,pembayaran,pembayaran-03
+Q0679,"maaf kak, prelu dp dulu nggak?",pembayaran,pembayaran-03
+Q0680,perlu dp dulu g?,pembayaran,pembayaran-03
+Q0681,perlu dp dulu ga?,pembayaran,pembayaran-03
+Q0682,perlu dp dulu ga dong,pembayaran,pembayaran-03
+Q0683,perlu dp dulu ga kak?,pembayaran,pembayaran-03
+Q0684,"kak numpang tanya, terima shopeepay",pembayaran,pembayaran-05
+Q0685,"maaf kak, terima debit",pembayaran,pembayaran-05
+Q0686,"maaf kak, terima tf ya kak",pembayaran,pembayaran-05
+Q0687,"permisi kak, terima qris??",pembayaran,pembayaran-05
+Q0688,"permisi kak, terima shopeepay kak",pembayaran,pembayaran-05
+Q0689,terima qris?,pembayaran,pembayaran-05
+Q0690,terima transfer?,pembayaran,pembayaran-05
+Q0691,terima tunai?,pembayaran,pembayaran-05
+Q0692,bisa bayar setelah selesai?,pembayaran,pembayaran-07
+Q0693,Bs bayar setelah selesai dong kak,pembayaran,pembayaran-07
+Q0694,"kak numpang tanya, bisa bayar setelah selesai",pembayaran,pembayaran-07
+Q0695,dp berapa persen?,pembayaran,pembayaran-08
+Q0696,dp berapa persen kak,pembayaran,pembayaran-08
+Q0697,Dp brp persen?,pembayaran,pembayaran-08
+Q0698,kak dp brapa persen,pembayaran,pembayaran-08
+Q0699,"maaf kak, dp brp persen?",pembayaran,pembayaran-08
+Q0700,"permisi kak, dp brapa persen kak?",pembayaran,pembayaran-08
+Q0701,bayar online lewat website bisa?,pembayaran,pembayaran-10
+Q0702,bayar online lewat website bs ya,pembayaran,pembayaran-10
+Q0703,"kak mau tanya, bayar online lewat website bisa?",pembayaran,pembayaran-10
+Q0704,"kak numpang tanya, bayar online lewat website bs?",pembayaran,pembayaran-10
+Q0705,ada biaya admin kalau debit?,pembayaran,pembayaran-11
+Q0706,ada biaya admin kalau qris?,pembayaran,pembayaran-11
+Q0707,ada biaya admin kalau tf?,pembayaran,pembayaran-11
+Q0708,Ada biaya admin klo ovo?,pembayaran,pembayaran-11
+Q0709,"kak mau tanya, ada biaya admin kalau tf?",pembayaran,pembayaran-11
+Q0710,"Kak mau tanya, ada biaya admin kalau tunai ya",pembayaran,pembayaran-11
+Q0711,"maaf kak, ada biaya admin kalau debit dong",pembayaran,pembayaran-11
+Q0712,"Permisi kak, ada biaya admin klo debit?",pembayaran,pembayaran-11
+Q0713,boleh bayar besok kak?,pembayaran,pembayaran-13
+Q0714,boleh bayar besok kak ya,pembayaran,pembayaran-13
+Q0715,boleh bayar bsk ka kak?,pembayaran,pembayaran-13
+Q0716,boleh bayar bsk kak?,pembayaran,pembayaran-13
+Q0717,"halo kak, boleh bayar besok kak ya",pembayaran,pembayaran-13
+Q0718,"kak mau tanya, boleh bayar besok kak kak",pembayaran,pembayaran-13
+Q0719,"kak mau tanya, boleh bayar besok kak ya kak",pembayaran,pembayaran-13
+Q0720,"maaf kak, boleh bayar bsk kak",pembayaran,pembayaran-13
+Q0721,bisa cicil ga?,pembayaran,pembayaran-14
+Q0722,bisa cicil ga ya,pembayaran,pembayaran-14
+Q0723,hai kak bisa cicil g 🙏,pembayaran,pembayaran-14
+Q0724,Kak bisa cicil g min,pembayaran,pembayaran-14
+Q0725,"permisi kak, bisa cicil ga?",pembayaran,pembayaran-14
+Q0726,"PERMISI KAK, BISA CICIL GAK?",pembayaran,pembayaran-14
+Q0727,gel nya ngelupas kak gimana?,perawatan_keluhan,perawatan_keluhan-02
+Q0728,gel nya ngelupas kak gimana ya kak,perawatan_keluhan,perawatan_keluhan-02
+Q0729,hai kak gel nya ngelupas kak gimana 🙏,perawatan_keluhan,perawatan_keluhan-02
+Q0730,Hai kak gel nya ngelupas kakak gimana?,perawatan_keluhan,perawatan_keluhan-02
+Q0731,"kak mau tanya, gel nya ngelupas ka gimn?",perawatan_keluhan,perawatan_keluhan-02
+Q0732,"Kak mau tanya, gel nya ngelupas kakak gimana",perawatan_keluhan,perawatan_keluhan-02
+Q0733,Ada garansi g kalau lepas kak?,perawatan_keluhan,perawatan_keluhan-03
+Q0734,ada garansi ga kalau lepas?,perawatan_keluhan,perawatan_keluhan-03
+Q0735,ada garansi gak kalau lepas?,perawatan_keluhan,perawatan_keluhan-03
+Q0736,"Halo kak, ada garansi ga kalo lepas?",perawatan_keluhan,perawatan_keluhan-03
+Q0737,"maaf kak, ada garansi g kalau lepas?",perawatan_keluhan,perawatan_keluhan-03
+Q0738,"permisi kak, ada garansi nggak kalau lepas??",perawatan_keluhan,perawatan_keluhan-03
+Q0739,extension saya patah bisa dibenerin gratis?,perawatan_keluhan,perawatan_keluhan-04
+Q0740,"halo kak, extension saya patah bisa dibenerin gratis",perawatan_keluhan,perawatan_keluhan-04
+Q0741,kak extension saya patah bisa dibenerin gratis dong,perawatan_keluhan,perawatan_keluhan-04
+Q0742,"Kak numpang tanya, extension saya patah bisa dibenerin gratis?",perawatan_keluhan,perawatan_keluhan-04
+Q0743,cara rawat nail art biar awet?,perawatan_keluhan,perawatan_keluhan-05
+Q0744,cara rawat nail art biar awet min,perawatan_keluhan,perawatan_keluhan-05
+Q0745,CARA RAWAT NAIL ART BIAR AWET YA,perawatan_keluhan,perawatan_keluhan-05
+Q0746,"halo kak, cara rawat nail art biar awet 🙏",perawatan_keluhan,perawatan_keluhan-05
+Q0747,"kak numpang tanya, cara rawat nail art biar awet?",perawatan_keluhan,perawatan_keluhan-05
+Q0748,"kak numpang tanya, cara rawat nail art biar awet ya kak",perawatan_keluhan,perawatan_keluhan-05
+Q0749,"maaf kak, cara rawat nail art biar awet",perawatan_keluhan,perawatan_keluhan-05
+Q0750,min cara rawat nail art biar awet ya,perawatan_keluhan,perawatan_keluhan-05
+Q0751,hai kak warnanya beda sama yang saya minta,perawatan_keluhan,perawatan_keluhan-06
+Q0752,min warnanya beda sama yang saya minta dong kak,perawatan_keluhan,perawatan_keluhan-06
+Q0753,Min warnanya beda sama yg saya minta,perawatan_keluhan,perawatan_keluhan-06
+Q0754,warnanya beda sama yang saya minta,perawatan_keluhan,perawatan_keluhan-06
+Q0755,warnanya beda sama yang saya minta ya,perawatan_keluhan,perawatan_keluhan-06
+Q0756,Kak kuku jadi tipis abis remove gel normal ga,perawatan_keluhan,perawatan_keluhan-07
+Q0757,"Kak mau tanya, kuku jadi tipis abis remove gel normal ga",perawatan_keluhan,perawatan_keluhan-07
+Q0758,"kak numpang tanya, kuku jadi tipis abis remove gel normal ga?",perawatan_keluhan,perawatan_keluhan-07
+Q0759,"kak numpang tanya, kuku jadi tipis abis remove gel normal gak dong kak",perawatan_keluhan,perawatan_keluhan-07
+Q0760,kuku jadi tipis abis remove gel normal ga?,perawatan_keluhan,perawatan_keluhan-07
+Q0761,Kuku jadi tipis abis remove gel normal ga kak?,perawatan_keluhan,perawatan_keluhan-07
+Q0762,min kuku jadi tipis abis remove gel normal ga dong kak,perawatan_keluhan,perawatan_keluhan-07
+Q0763,berapa lama nail art bisa tahan?,perawatan_keluhan,perawatan_keluhan-08
+Q0764,Berapa lama nail art bisa tahan kak?,perawatan_keluhan,perawatan_keluhan-08
+Q0765,berapa lama nail art bisa tahan ya kak,perawatan_keluhan,perawatan_keluhan-08
+Q0766,brp lma nail art bs tahan?,perawatan_keluhan,perawatan_keluhan-08
+Q0767,"halo kak, berapa lama nail art bisa tahan min",perawatan_keluhan,perawatan_keluhan-08
+Q0768,"halo kak, brp lama nail art bisa tahan?",perawatan_keluhan,perawatan_keluhan-08
+Q0769,"kak mau tanya, brp lma nail art bisa tahan??",perawatan_keluhan,perawatan_keluhan-08
+Q0770,"permisi kak, brp lama nail art bs tahan dong",perawatan_keluhan,perawatan_keluhan-08
+Q0771,charm nya copot satu,perawatan_keluhan,perawatan_keluhan-12
+Q0772,charm nya copot satu kak?,perawatan_keluhan,perawatan_keluhan-12
+Q0773,hai kak charm nya copot satu,perawatan_keluhan,perawatan_keluhan-12
+Q0774,hai kak kapan harus refill extension?,perawatan_keluhan,perawatan_keluhan-13
+Q0775,"kak numpang tanya, kapan harus refill extension?",perawatan_keluhan,perawatan_keluhan-13
+Q0776,kapan harus refill extension?,perawatan_keluhan,perawatan_keluhan-13
+Q0777,KAPAN HARUS REFILL EXTENSION DONG KAK,perawatan_keluhan,perawatan_keluhan-13
+Q0778,Kapan harus refill extension kak,perawatan_keluhan,perawatan_keluhan-13
+Q0779,kapan harus refill extension min,perawatan_keluhan,perawatan_keluhan-13
+Q0780,"maaf kak, kapan harus refill extension dong",perawatan_keluhan,perawatan_keluhan-13
+Q0781,hai kak kutek gel nya kusam setelah seminggu,perawatan_keluhan,perawatan_keluhan-14
+Q0782,"Halo kak, kutek gel nya kusam setelah seminggu",perawatan_keluhan,perawatan_keluhan-14
+Q0783,"kak numpang tanya, kutek gel nya kusam setelah seminggu",perawatan_keluhan,perawatan_keluhan-14
+Q0784,kutek gel nya kusam setelah seminggu,perawatan_keluhan,perawatan_keluhan-14
+Q0785,min kutek gel nya kusam setelah seminggu kak,perawatan_keluhan,perawatan_keluhan-14
+Q0786,hai kak mau komplain soal hasil kemarin,perawatan_keluhan,perawatan_keluhan-15
+Q0787,"halo kak, mau komplain soal hasil kemarin??",perawatan_keluhan,perawatan_keluhan-15
+Q0788,mau komplain soal hasil kemarin,perawatan_keluhan,perawatan_keluhan-15
+Q0789,Mau komplain soal hasil kemarin dong kak,perawatan_keluhan,perawatan_keluhan-15
+Q0790,min mau komplain soal hasil kemarin dong kak,perawatan_keluhan,perawatan_keluhan-15
+Q0791,halo ka,sapaan,sapaan-01
+Q0792,halo ka ya,sapaan,sapaan-01
+Q0793,halo kak,sapaan,sapaan-01
+Q0794,halo kak kak,sapaan,sapaan-01
+Q0795,permisi,sapaan,sapaan-02
+Q0796,permisi kak,sapaan,sapaan-02
+Q0797,permisi ya kak,sapaan,sapaan-02
+Q0798,selamat pagi,sapaan,sapaan-03
+Q0799,Selamat pagi min,sapaan,sapaan-03
+Q0800,terima kasih banyak ya,sapaan,sapaan-06
+Q0801,terima kasih banyak ya kak,sapaan,sapaan-06
+Q0802,Terima kasih banyak ya min,sapaan,sapaan-06
+Q0803,terima kasih banyak ya ya kak,sapaan,sapaan-06
+Q0804,trims banyak ya,sapaan,sapaan-06
+Q0805,SIP MAKASI INFONYA,sapaan,sapaan-08
+Q0806,sip makasi infonya kak,sapaan,sapaan-08
+Q0807,sip makasih infonya,sapaan,sapaan-08
+Q0808,sip mksh infonya,sapaan,sapaan-08
+Q0809,halo admin,sapaan,sapaan-09
+Q0810,halo admin min,sapaan,sapaan-09
+Q0811,halo admin ya,sapaan,sapaan-09
+Q0812,halo admin ya kak,sapaan,sapaan-09
+Q0813,pagi ka ya,sapaan,sapaan-10
+Q0814,pagi ka ya kak,sapaan,sapaan-10
+Q0815,pagi kak,sapaan,sapaan-10
+Q0816,pagi kakak,sapaan,sapaan-10
+Q0817,pagi kakak ya kak,sapaan,sapaan-10
+Q0818,siang min,sapaan,sapaan-11
+Q0819,Siang min kak,sapaan,sapaan-11
+Q0820,oke ditunggu ya,sapaan,sapaan-13
+Q0821,oke ditunggu ya kak,sapaan,sapaan-13
+Q0822,oke ditunggu ya ya,sapaan,sapaan-13
+Q0823,oke ditunggu ya ya kak,sapaan,sapaan-13
+Q0824,baik ka,sapaan,sapaan-14
+Q0825,baik kak,sapaan,sapaan-14
+Q0826,baik kak ya,sapaan,sapaan-14
+Q0827,baik kakak min,sapaan,sapaan-14
+Q0828,baik kakak ya kak,sapaan,sapaan-14
+Q0829,selamat sore ka,sapaan,sapaan-15
+Q0830,selamat sore kak,sapaan,sapaan-15
+Q0831,selamat sore kakak,sapaan,sapaan-15
+Q0832,selamat sore kakak min,sapaan,sapaan-15
+Q0833,selamat malam ka ya kak,sapaan,sapaan-16
+Q0834,selamat malam kak,sapaan,sapaan-16
+Q0835,selamat malam kak ya kak,sapaan,sapaan-16
+Q0836,selamat malam kakak,sapaan,sapaan-16
+Q0837,waalaikumsalam ka,sapaan,sapaan-19
+Q0838,waalaikumsalam kak,sapaan,sapaan-19
+Q0839,Waalaikumsalam kak min,sapaan,sapaan-19
+Q0840,waalaikumsalam kak ya,sapaan,sapaan-19
+Q0841,makasi banyak min,sapaan,sapaan-20
+Q0842,Makasi banyak min kak,sapaan,sapaan-20
+Q0843,makasih banyak min,sapaan,sapaan-20
+Q0844,makasih banyak min ya kak,sapaan,sapaan-20
+Q0845,Mksh banyak min,sapaan,sapaan-20
+Q0846,MKSH BNAYAK MIN,sapaan,sapaan-20
+Q0847,tahnk you kak,sapaan,sapaan-21
+Q0848,thank you ka,sapaan,sapaan-21
+Q0849,thank you kak,sapaan,sapaan-21
+Q0850,thank you kak ya,sapaan,sapaan-21
+Q0851,thank you kak ya kak,sapaan,sapaan-21
+Q0852,thank you kakak,sapaan,sapaan-21
+Q0853,Oke noted ka ya,sapaan,sapaan-22
+Q0854,oke noted kak,sapaan,sapaan-22
+Q0855,oke noted kak ya,sapaan,sapaan-22
+Q0856,oke noted kakak,sapaan,sapaan-22
+Q0857,siap ka termia kasih,sapaan,sapaan-23
+Q0858,siap kak terima kasih,sapaan,sapaan-23
+Q0859,siap kak thx kak,sapaan,sapaan-23
+Q0860,siap kak trims ya,sapaan,sapaan-23
+Q0861,siap kakak trims ya kak,sapaan,sapaan-23
+Q0862,makasi ya udah dibantu ya,sapaan,sapaan-25
+Q0863,makasih ya udah dbiantu kak,sapaan,sapaan-25
+Q0864,makasih ya udah dibantu,sapaan,sapaan-25
+Q0865,mksh ya udah dibantu,sapaan,sapaan-25
+Q0866,wah lucu banget kukunya makasi,sapaan,sapaan-28
+Q0867,wah lucu banget kukunya makasih,sapaan,sapaan-28
+Q0868,wah lucu banget kukunya makasih ya,sapaan,sapaan-28
+Q0869,wah lucu banget kukunya makasih ya kak,sapaan,sapaan-28
+Q0870,wah lucu banget kukunya mksh,sapaan,sapaan-28
+Q0871,ok ka,sapaan,sapaan-29
+Q0872,ok ka kak,sapaan,sapaan-29
+Q0873,ok kak,sapaan,sapaan-29
+Q0874,ok kak kak,sapaan,sapaan-29
+Q0875,ok kakak ya kak,sapaan,sapaan-29

@@ -1,0 +1,72 @@
+[
+  {
+    "hari": "Senin",
+    "buka": true,
+    "jam_buka": "10:00",
+    "jam_tutup": "19:00",
+    "istirahat_mulai": "12:00",
+    "istirahat_selesai": "13:00",
+    "menit_efektif": 480,
+    "keterangan": null
+  },
+  {
+    "hari": "Selasa",
+    "buka": true,
+    "jam_buka": "10:00",
+    "jam_tutup": "19:00",
+    "istirahat_mulai": "12:00",
+    "istirahat_selesai": "13:00",
+    "menit_efektif": 480,
+    "keterangan": null
+  },
+  {
+    "hari": "Rabu",
+    "buka": true,
+    "jam_buka": "10:00",
+    "jam_tutup": "19:00",
+    "istirahat_mulai": "12:00",
+    "istirahat_selesai": "13:00",
+    "menit_efektif": 480,
+    "keterangan": null
+  },
+  {
+    "hari": "Kamis",
+    "buka": true,
+    "jam_buka": "10:00",
+    "jam_tutup": "19:00",
+    "istirahat_mulai": "12:00",
+    "istirahat_selesai": "13:00",
+    "menit_efektif": 480,
+    "keterangan": null
+  },
+  {
+    "hari": "Jumat",
+    "buka": true,
+    "jam_buka": "10:00",
+    "jam_tutup": "19:00",
+    "istirahat_mulai": "11:30",
+    "istirahat_selesai": "13:00",
+    "menit_efektif": 450,
+    "keterangan": "istirahat lebih lama utk ibadah"
+  },
+  {
+    "hari": "Sabtu",
+    "buka": true,
+    "jam_buka": "10:00",
+    "jam_tutup": "19:00",
+    "istirahat_mulai": "12:00",
+    "istirahat_selesai": "13:00",
+    "menit_efektif": 480,
+    "keterangan": "paling ramai, sebaiknya booking H-3"
+  },
+  {
+    "hari": "Minggu",
+    "buka": false,
+    "jam_buka": null,
+    "jam_tutup": null,
+    "istirahat_mulai": null,
+    "istirahat_selesai": null,
+    "menit_efektif": 0,
+    "keterangan": "tutup (kecuali request khusus, via WA)"
+  }
+]

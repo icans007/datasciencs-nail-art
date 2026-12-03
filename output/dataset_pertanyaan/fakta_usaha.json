@@ -1,0 +1,296 @@
+{
+  "_catatan": "Fakta yang BOLEH disampaikan asisten (sumber: katalog & jam operasional yang dikonfirmasi owner, interview 9 Okt 2026, aturan backend). Nilai PERLU_DIISI_OWNER belum diketahui; asisten harus mengarahkan ke kontak studio. Ketersediaan slot TIDAK boleh dijawab model: selalu dari GET /availability.",
+  "harga": [
+    {
+      "layanan": "Manicure Basic",
+      "harga_mulai": "Rp60.000",
+      "keterangan": null
+    },
+    {
+      "layanan": "Pedicure Basic",
+      "harga_mulai": "Rp80.000",
+      "keterangan": null
+    },
+    {
+      "layanan": "Manicure + Pedicure",
+      "harga_mulai": "Rp130.000",
+      "keterangan": null
+    },
+    {
+      "layanan": "Gel Polish Polos",
+      "harga_mulai": "Rp100.000",
+      "keterangan": null
+    },
+    {
+      "layanan": "Gel Polish + Nail Art Simple",
+      "harga_mulai": "Rp150.000",
+      "keterangan": "Kisaran harga Rp150.000–Rp175.000. Tergantung tingkat kerumitan."
+    },
+    {
+      "layanan": "Gel Polish + Nail Art Full",
+      "harga_mulai": "Rp200.000",
+      "keterangan": "Kisaran harga Rp200.000–Rp260.000. Harga naik jika pakai charm atau 3D."
+    },
+    {
+      "layanan": "French Tip / Ombre",
+      "harga_mulai": "Rp140.000",
+      "keterangan": "Kisaran harga Rp140.000–Rp170.000."
+    },
+    {
+      "layanan": "Nail Extension (Soft Gel)",
+      "harga_mulai": "Rp250.000",
+      "keterangan": "Kisaran harga Rp250.000–Rp290.000. Harga per set, panjang kuku memengaruhi."
+    },
+    {
+      "layanan": "Nail Extension + Art",
+      "harga_mulai": "Rp320.000",
+      "keterangan": "Kisaran harga Rp320.000–Rp400.000."
+    },
+    {
+      "layanan": "Refill Extension",
+      "harga_mulai": "Rp180.000",
+      "keterangan": "Kisaran harga Rp180.000–Rp220.000. Maksimal 4 minggu dari extension terakhir."
+    },
+    {
+      "layanan": "Cat Eye / Chrome",
+      "harga_mulai": "Rp170.000",
+      "keterangan": "Kisaran harga Rp170.000–Rp200.000."
+    },
+    {
+      "layanan": "Remove Gel",
+      "harga_mulai": "Rp40.000",
+      "keterangan": null
+    },
+    {
+      "layanan": "Remove Extension",
+      "harga_mulai": "Rp60.000",
+      "keterangan": "Gratis jika extension dikerjakan di sini."
+    },
+    {
+      "layanan": "Nail Repair (per kuku)",
+      "harga_mulai": "Rp15.000",
+      "keterangan": "Harga per kuku."
+    },
+    {
+      "layanan": "Paket Wisuda / Bridal",
+      "harga_mulai": "Rp400.000",
+      "keterangan": "Kisaran harga Rp400.000–Rp550.000. Sudah termasuk remove gel."
+    }
+  ],
+  "layanan_desain": {
+    "layanan": [
+      "Manicure Basic",
+      "Pedicure Basic",
+      "Manicure + Pedicure",
+      "Gel Polish Polos",
+      "Gel Polish + Nail Art Simple",
+      "Gel Polish + Nail Art Full",
+      "French Tip / Ombre",
+      "Nail Extension (Soft Gel)",
+      "Nail Extension + Art",
+      "Refill Extension",
+      "Cat Eye / Chrome",
+      "Remove Gel",
+      "Remove Extension",
+      "Nail Repair (per kuku)",
+      "Paket Wisuda / Bridal"
+    ],
+    "kategori": [
+      "extension",
+      "gel_polish",
+      "manicure",
+      "nail_art",
+      "paket",
+      "pedicure",
+      "tambahan"
+    ],
+    "desain_custom": "Bisa membawa foto referensi desain (fitur unggah referensi saat reservasi).",
+    "layanan_tidak_tersedia": "Studio khusus kuku (manicure, pedicure, gel, nail art, extension)."
+  },
+  "durasi": [
+    {
+      "layanan": "Manicure Basic",
+      "durasi_menit": 60
+    },
+    {
+      "layanan": "Pedicure Basic",
+      "durasi_menit": 60
+    },
+    {
+      "layanan": "Manicure + Pedicure",
+      "durasi_menit": 120
+    },
+    {
+      "layanan": "Gel Polish Polos",
+      "durasi_menit": 60
+    },
+    {
+      "layanan": "Gel Polish + Nail Art Simple",
+      "durasi_menit": 90
+    },
+    {
+      "layanan": "Gel Polish + Nail Art Full",
+      "durasi_menit": 120
+    },
+    {
+      "layanan": "French Tip / Ombre",
+      "durasi_menit": 90
+    },
+    {
+      "layanan": "Nail Extension (Soft Gel)",
+      "durasi_menit": 150
+    },
+    {
+      "layanan": "Nail Extension + Art",
+      "durasi_menit": 180
+    },
+    {
+      "layanan": "Refill Extension",
+      "durasi_menit": 120
+    },
+    {
+      "layanan": "Cat Eye / Chrome",
+      "durasi_menit": 90
+    },
+    {
+      "layanan": "Remove Gel",
+      "durasi_menit": 30
+    },
+    {
+      "layanan": "Remove Extension",
+      "durasi_menit": 45
+    },
+    {
+      "layanan": "Nail Repair (per kuku)",
+      "durasi_menit": 15
+    },
+    {
+      "layanan": "Paket Wisuda / Bridal",
+      "durasi_menit": 180
+    }
+  ],
+  "jam_operasional": [
+    {
+      "hari": "Minggu",
+      "buka": false,
+      "jam": null,
+      "istirahat": null
+    },
+    {
+      "hari": "Senin",
+      "buka": true,
+      "jam": "10:00–19:00",
+      "istirahat": "12:00–13:00"
+    },
+    {
+      "hari": "Selasa",
+      "buka": true,
+      "jam": "10:00–19:00",
+      "istirahat": "12:00–13:00"
+    },
+    {
+      "hari": "Rabu",
+      "buka": true,
+      "jam": "10:00–19:00",
+      "istirahat": "12:00–13:00"
+    },
+    {
+      "hari": "Kamis",
+      "buka": true,
+      "jam": "10:00–19:00",
+      "istirahat": "12:00–13:00"
+    },
+    {
+      "hari": "Jumat",
+      "buka": true,
+      "jam": "10:00–19:00",
+      "istirahat": "11:30–13:00"
+    },
+    {
+      "hari": "Sabtu",
+      "buka": true,
+      "jam": "10:00–19:00",
+      "istirahat": "12:00–13:00"
+    }
+  ],
+  "hari_libur_tercatat": [
+    {
+      "tanggal": "2026-04-14",
+      "keterangan": "Tutup (keperluan pribadi)"
+    },
+    {
+      "tanggal": "2026-04-15",
+      "keterangan": "Tutup (keperluan pribadi)"
+    },
+    {
+      "tanggal": "2026-05-14",
+      "keterangan": "Kenaikan Isa Almasih"
+    },
+    {
+      "tanggal": "2026-05-27",
+      "keterangan": "Idul Adha"
+    },
+    {
+      "tanggal": "2026-06-16",
+      "keterangan": "1 Muharram"
+    },
+    {
+      "tanggal": "2026-07-20",
+      "keterangan": "Tutup (keperluan pribadi)"
+    },
+    {
+      "tanggal": "2026-08-17",
+      "keterangan": "HUT RI"
+    },
+    {
+      "tanggal": "2026-08-25",
+      "keterangan": "Maulid Nabi"
+    },
+    {
+      "tanggal": "2026-09-08",
+      "keterangan": "Tutup (keperluan pribadi)"
+    },
+    {
+      "tanggal": "2026-09-09",
+      "keterangan": "Tutup (keperluan pribadi)"
+    }
+  ],
+  "lokasi": {
+    "kota": "Kota Jambi",
+    "alamat": "PERLU_DIISI_OWNER",
+    "patokan_parkir": "PERLU_DIISI_OWNER",
+    "instagram": "https://www.instagram.com/thenailpalace____/"
+  },
+  "cara_reservasi": [
+    "Pilih layanan di website",
+    "Pilih tanggal & jam dari slot yang masih kosong",
+    "Isi nama, nomor HP, catatan/foto referensi",
+    "Kirim; status awal 'menunggu konfirmasi' sampai dikonfirmasi pemilik",
+    "Pemesanan paling jauh 60 hari ke depan; Sabtu paling ramai, disarankan memesan H-3"
+  ],
+  "cek_ubah_batal": [
+    "Cek status & batalkan lewat halaman cek reservasi dengan kode booking (NP-YYYYMMDD-XXXX) + nomor HP",
+    "Pembatalan oleh customer hanya sebelum jadwal mulai",
+    "Jadwal ulang dilakukan pemilik: hubungi studio"
+  ],
+  "pembayaran": {
+    "metode": [
+      "tunai",
+      "transfer",
+      "QRIS"
+    ],
+    "waktu": "Dibayar di studio setelah layanan",
+    "dp_atau_bayar_online": "Tidak ada DP / pembayaran online lewat website",
+    "rekening": "PERLU_DIISI_OWNER"
+  },
+  "perawatan_keluhan": {
+    "keluhan": "Hubungi studio lewat WhatsApp (nomor: PERLU_DIISI_OWNER)",
+    "garansi": "PERLU_DIISI_OWNER",
+    "catatan_katalog": [
+      "Refill Extension: Kisaran harga Rp180.000–Rp220.000. Maksimal 4 minggu dari extension terakhir.",
+      "Remove Extension: Gratis jika extension dikerjakan di sini."
+    ]
+  },
+  "sapaan": "Balas sapaan lalu tawarkan bantuan (layanan, harga, jam buka, reservasi).",
+  "di_luar_konteks": "Arahkan ke kontak studio (WhatsApp/Instagram); jangan mengarang jawaban."
+}

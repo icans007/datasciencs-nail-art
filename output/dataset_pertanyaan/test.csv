@@ -1,0 +1,165 @@
+id,teks,label,group_id
+Q1048,gimana cara booking?,cara_reservasi,cara_reservasi-01
+Q1049,gimn cara book min,cara_reservasi,cara_reservasi-01
+Q1050,gmn cara booking dong,cara_reservasi,cara_reservasi-01
+Q1051,"kak mau tanya, gimana cara bokingan",cara_reservasi,cara_reservasi-01
+Q1052,"kak mau tanya, gimana cara booking kak?",cara_reservasi,cara_reservasi-01
+Q1053,"kak numpang tanya, gimana cara booking?",cara_reservasi,cara_reservasi-01
+Q1054,hai kak selasa pagi masih ada slot,cara_reservasi,cara_reservasi-03
+Q1055,"Kak numpang tanya, kamis jam 7 malam masih ada slot dong",cara_reservasi,cara_reservasi-03
+Q1056,kamis jam 4 masih ada slot?,cara_reservasi,cara_reservasi-03
+Q1057,min minggu jam 5 sore masih ada slot,cara_reservasi,cara_reservasi-03
+Q1058,min weekend jam 1 siang masih ada slot,cara_reservasi,cara_reservasi-03
+Q1059,rabu jam 4 masih ada slot?,cara_reservasi,cara_reservasi-03
+Q1060,selasa sore masih ada slot?,cara_reservasi,cara_reservasi-03
+Q1061,weekend jam 7 malam masih ada slot??,cara_reservasi,cara_reservasi-03
+Q1062,booking atas nama saya ada g?,cek_ubah_batal,cek_ubah_batal-11
+Q1063,booking atas nama saya ada ga?,cek_ubah_batal,cek_ubah_batal-11
+Q1064,BOOKING ATAS NAMA SAYA ADA NGGAK?,cek_ubah_batal,cek_ubah_batal-11
+Q1065,Hai kak bokingan atas nama saya ada ga?,cek_ubah_batal,cek_ubah_batal-11
+Q1066,Min book atas nama saya ada ga?,cek_ubah_batal,cek_ubah_batal-11
+Q1067,"permisi kak, bokingan atas nama saya ada g",cek_ubah_batal,cek_ubah_batal-11
+Q1068,batal bokingan caranya gimana,cek_ubah_batal,cek_ubah_batal-15
+Q1069,batal bokingan caranya gimn min,cek_ubah_batal,cek_ubah_batal-15
+Q1070,batal book caranya gimana,cek_ubah_batal,cek_ubah_batal-15
+Q1071,batal booking caranya gimana,cek_ubah_batal,cek_ubah_batal-15
+Q1072,BATAL BOOKING CARANYA GIMN,cek_ubah_batal,cek_ubah_batal-15
+Q1073,"halo kak, batal booking caranya gimana",cek_ubah_batal,cek_ubah_batal-15
+Q1074,"maaf kak, batal book caranya gimana min",cek_ubah_batal,cek_ubah_batal-15
+Q1075,jual kutek buat dipake sendiri?,di_luar_konteks,di_luar_konteks-08
+Q1076,jual kutek buat dipake sendiri kak,di_luar_konteks,di_luar_konteks-08
+Q1077,Jual kutek buat dipake sendiri min,di_luar_konteks,di_luar_konteks-08
+Q1078,jual kutek buat dpiake sendiri min,di_luar_konteks,di_luar_konteks-08
+Q1079,bisa jadi reselelr produk kutek,di_luar_konteks,di_luar_konteks-20
+Q1080,bisa jadi reseller produk kutek?,di_luar_konteks,di_luar_konteks-20
+Q1081,Bisa jadi reseller produk kutek ya kak,di_luar_konteks,di_luar_konteks-20
+Q1082,bisa jadi reseller proudk kutek ya,di_luar_konteks,di_luar_konteks-20
+Q1083,bs jadi reseller produk kutek?,di_luar_konteks,di_luar_konteks-20
+Q1084,bisa titip paket di studio?,di_luar_konteks,di_luar_konteks-25
+Q1085,Bisa titip paket di studio ya,di_luar_konteks,di_luar_konteks-25
+Q1086,bs titip paket di studio?,di_luar_konteks,di_luar_konteks-25
+Q1087,bs titip paket di studio ya kak,di_luar_konteks,di_luar_konteks-25
+Q1088,boleh minta foto studio buat tugas kuliah?,di_luar_konteks,di_luar_konteks-29
+Q1089,boleh minta foto studio buat tugas kuliah min,di_luar_konteks,di_luar_konteks-29
+Q1090,boleh minta foto studio buat tugas kuliah ya,di_luar_konteks,di_luar_konteks-29
+Q1091,halo?? ada orang?,di_luar_konteks,di_luar_konteks-31
+Q1092,halo?? ada orang min,di_luar_konteks,di_luar_konteks-31
+Q1093,Halo?? ada orang ya kak,di_luar_konteks,di_luar_konteks-31
+Q1094,ext + art sama nail art full berapa lama totalnya??,durasi,durasi-06
+Q1095,"halo kak, nail art simple sama nail art full berapa lama totalnya dong",durasi,durasi-06
+Q1096,"kak mau tanya, full art sama nail art full brapa lama totalnya?",durasi,durasi-06
+Q1097,nail art simple sama nail art full berapa lma totalnya 🙏,durasi,durasi-06
+Q1098,nail art simple sama nail art full brapa lma totalnya,durasi,durasi-06
+Q1099,paket bridal sama nail art full berapa lama totalnya?,durasi,durasi-06
+Q1100,paket wisuda sama nail art full brapa lama totalnya kak,durasi,durasi-06
+Q1101,"permisi kak, magnet sama nail art full berapa lama totalnya?",durasi,durasi-06
+Q1102,hai kak copot extension bs cepet ga soalnya ada acara kak?,durasi,durasi-10
+Q1103,kak gelpolish bisa cepet nggak soalnya ada acara,durasi,durasi-10
+Q1104,"maaf kak, manicure pedicure bs cepet ga soalnya ada acara",durasi,durasi-10
+Q1105,magnet bs cepet ga soalnya ada acara,durasi,durasi-10
+Q1106,manicure pedicure bisa cepet nggak soalnya ada acara ya,durasi,durasi-10
+Q1107,ombre bisa cepet ga soalnya ada acara,durasi,durasi-10
+Q1108,paket mani pedi bisa cepet gak soalnya ada acara,durasi,durasi-10
+Q1109,PEDI BISA CEPET GA SOALNYA ADA ACARA,durasi,durasi-10
+Q1110,"halo kak, pricelist dong ka",harga,harga-05
+Q1111,"kak numpang tanya, pricelist donk ka",harga,harga-05
+Q1112,"permisi kak, pricelist dong ka dong",harga,harga-05
+Q1113,pricelist dong kak,harga,harga-05
+Q1114,Pricelist dong kakak,harga,harga-05
+Q1115,Pricelist donk kakak,harga,harga-05
+Q1116,biaya gel + art simple utk kuku panjang beda ga kak?,harga,harga-11
+Q1117,biaya isi ulang ext buat kuku panjang beda nggak?,harga,harga-11
+Q1118,biaya lepas ext untuk kuku panjang beda ga?,harga,harga-11
+Q1119,biaya nail art simple untuk kuku panjang beda ga?,harga,harga-11
+Q1120,Biaya ombre untuk kuku panjang beda nggak?,harga,harga-11
+Q1121,"kak mau tanya, biaya copot gel untuk kuku panjang beda ga",harga,harga-11
+Q1122,"kak mau tanya, biaya repair kuku untuk kuku panjang beda ga?",harga,harga-11
+Q1123,"kak numpang tanya, biaya french tip untuk kuku panjang beda nggak",harga,harga-11
+Q1124,hai kak minta list harga semua layanan,harga,harga-14
+Q1125,"kak mau tanya, minta list hrg semua layanan",harga,harga-14
+Q1126,kak minta list hrg semua layanan,harga,harga-14
+Q1127,"Kak numpang tanya, minta list hrg semua layanan",harga,harga-14
+Q1128,minta list harga semua layanan,harga,harga-14
+Q1129,minta list harga semua laynaan 🙏,harga,harga-14
+Q1130,MINTA LIST HRG SEMUA LAYANAN YA,harga,harga-14
+Q1131,"permisi kak, minta list hrg semua layanan",harga,harga-14
+Q1132,"maaf kak, tutup jam berapa?",jam_operasional,jam_operasional-02
+Q1133,tutup jam berapa?,jam_operasional,jam_operasional-02
+Q1134,Tutup jam berapa dong,jam_operasional,jam_operasional-02
+Q1135,tutup jam berapa kak?,jam_operasional,jam_operasional-02
+Q1136,tutup jam brapa 🙏,jam_operasional,jam_operasional-02
+Q1137,tutup jam brp?,jam_operasional,jam_operasional-02
+Q1138,hai kak malam masih buka ga kak,jam_operasional,jam_operasional-11
+Q1139,"kak numpang tanya, malam masih buka nggak??",jam_operasional,jam_operasional-11
+Q1140,"maaf kak, malam masih buka g dong",jam_operasional,jam_operasional-11
+Q1141,malam masih buka ga?,jam_operasional,jam_operasional-11
+Q1142,malam masih buka gak?,jam_operasional,jam_operasional-11
+Q1143,bisa request desain sesuai foto pinterest?,layanan_desain,layanan_desain-05
+Q1144,bisa request desain sesuai foto pinterest min,layanan_desain,layanan_desain-05
+Q1145,hai kak bisa request desain sesuai foto pinterest?,layanan_desain,layanan_desain-05
+Q1146,"kak mau tanya, bisa request desain sesuai foto pinterest?",layanan_desain,layanan_desain-05
+Q1147,"kak numpang tanya, bs request desain sesuai foto pinterest?",layanan_desain,layanan_desain-05
+Q1148,"Maaf kak, bisa request desain sesuai foto pinterest?",layanan_desain,layanan_desain-05
+Q1149,min bs request desain sesuai foto pinterest?,layanan_desain,layanan_desain-05
+Q1150,bisa nail art 3D pake charm?,layanan_desain,layanan_desain-07
+Q1151,hai kak bs nail art 3D pake charm?,layanan_desain,layanan_desain-07
+Q1152,"halo kak, bisa nail art 3D pake charm",layanan_desain,layanan_desain-07
+Q1153,"kak mau tanya, bisa nail art 3D pake charm",layanan_desain,layanan_desain-07
+Q1154,hai kak terima refill extension untuk kuku pendek kak?,layanan_desain,layanan_desain-08
+Q1155,"Kak numpang tanya, terima manicure+pedicure buat kuku pendek",layanan_desain,layanan_desain-08
+Q1156,Kak terima refill extension untuk kuku pendek,layanan_desain,layanan_desain-08
+Q1157,TERIMA GEL ART SIMPLE BUAT KUKU PENDEK 🙏,layanan_desain,layanan_desain-08
+Q1158,terima ombre pink untuk kuku pendek?,layanan_desain,layanan_desain-08
+Q1159,Terima pedicure biasa utk kuku pendek ya,layanan_desain,layanan_desain-08
+Q1160,terima refill untuk kuku pendek?,layanan_desain,layanan_desain-08
+Q1161,kak lokasi studio di mana,lokasi,lokasi-02
+Q1162,lokasi studio di mana?,lokasi,lokasi-02
+Q1163,lokasi studio di mana ya,lokasi,lokasi-02
+Q1164,min lokasi studio di mana?,lokasi,lokasi-02
+Q1165,"Kak mau tanya, minta link google maps dong kak",lokasi,lokasi-04
+Q1166,"maaf kak, minta link google maps min",lokasi,lokasi-04
+Q1167,min minta link gogole maps,lokasi,lokasi-04
+Q1168,min minta link google maps,lokasi,lokasi-04
+Q1169,minta link google maps,lokasi,lokasi-04
+Q1170,minta link google maps kak,lokasi,lokasi-04
+Q1171,bayar nya di tempat atau transfer?,pembayaran,pembayaran-04
+Q1172,Bayar nya di tempat atau transfer dong,pembayaran,pembayaran-04
+Q1173,bayar nya di tempat atau transfer ya,pembayaran,pembayaran-04
+Q1174,hai kak bayar nya di tempat atau transfer?,pembayaran,pembayaran-04
+Q1175,"HALO KAK, BAYAR NYA DI TEMPAT ATAU TRANSFER?",pembayaran,pembayaran-04
+Q1176,"permisi kak, bayar nya di tempat atau transfer ya",pembayaran,pembayaran-04
+Q1177,bisa split bill?,pembayaran,pembayaran-09
+Q1178,bisa split bill ya,pembayaran,pembayaran-09
+Q1179,HAI KAK BS SPLIT BILL?,pembayaran,pembayaran-09
+Q1180,"kak mau tanya, bisa split bill dong kak",pembayaran,pembayaran-09
+Q1181,"kak mau tanya, bisa split bill ya",pembayaran,pembayaran-09
+Q1182,"kak numpang tanya, bisa split bill?",pembayaran,pembayaran-09
+Q1183,hasil nya kurang rapi ka,perawatan_keluhan,perawatan_keluhan-10
+Q1184,Hasil nya kurang rapi ka min,perawatan_keluhan,perawatan_keluhan-10
+Q1185,hasil nya kurang rapi kak,perawatan_keluhan,perawatan_keluhan-10
+Q1186,hasil nya kurang rapi kak ya kak,perawatan_keluhan,perawatan_keluhan-10
+Q1187,hasil nya kurang rapi kakak ya kak,perawatan_keluhan,perawatan_keluhan-10
+Q1188,kak hasil nya kurang rapi kak??,perawatan_keluhan,perawatan_keluhan-10
+Q1189,boleh cuci piring abis extension?,perawatan_keluhan,perawatan_keluhan-11
+Q1190,boleh cuci piring abis extension dong,perawatan_keluhan,perawatan_keluhan-11
+Q1191,kak boleh cuci piring abis extension 🙏,perawatan_keluhan,perawatan_keluhan-11
+Q1192,"kak mau tanya, boleh cuci piring abis extension?",perawatan_keluhan,perawatan_keluhan-11
+Q1193,min boleh cuci piring abis extension?,perawatan_keluhan,perawatan_keluhan-11
+Q1194,ASSALAMAULAIKUM,sapaan,sapaan-04
+Q1195,assalamualaikum,sapaan,sapaan-04
+Q1196,Assalamualaikum ya kak,sapaan,sapaan-04
+Q1197,assalamualiakum,sapaan,sapaan-04
+Q1198,hai,sapaan,sapaan-17
+Q1199,hai kak,sapaan,sapaan-17
+Q1200,halo selamat siang,sapaan,sapaan-18
+Q1201,halo selamat siang kak,sapaan,sapaan-18
+Q1202,halo selamat siang min,sapaan,sapaan-18
+Q1203,halo selamat siang ya,sapaan,sapaan-18
+Q1204,hehe iya ka,sapaan,sapaan-26
+Q1205,hehe iya kak,sapaan,sapaan-26
+Q1206,hehe iya kak kak,sapaan,sapaan-26
+Q1207,hehe iya kak ya,sapaan,sapaan-26
+Q1208,hehe iya kak ya kak,sapaan,sapaan-26
+Q1209,mantap kak,sapaan,sapaan-27
+Q1210,Mantap kak kak,sapaan,sapaan-27
+Q1211,mantap kakak,sapaan,sapaan-27

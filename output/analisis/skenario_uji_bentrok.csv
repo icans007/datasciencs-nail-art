@@ -1,0 +1,16 @@
+id_skenario,jenis,booking_a,booking_b,tanggal,a_mulai,a_selesai,b_mulai,b_selesai,service_a,service_b,jarak_menit,hasil_diharapkan,tanggal_hari
+UJI-BENTROK-01,input_dobel,BK-0015,BK-0016,2026-04-20,13:00,14:30,13:00,14:30,S07,S07,-90.0,"Booking A berhasil (201); booking B pada slot itu ditolak 409 SLOT_UNAVAILABLE, termasuk saat dikirim serentak",Senin
+UJI-BENTROK-02,input_dobel,BK-0063,BK-0064,2026-06-04,14:30,15:30,14:30,15:30,S13,S13,-60.0,"Booking A berhasil (201); booking B pada slot itu ditolak 409 SLOT_UNAVAILABLE, termasuk saat dikirim serentak",Kamis
+UJI-BENTROK-03,input_dobel,BK-0096,BK-0097,2026-06-20,10:30,12:00,10:30,12:00,S05,S05,-90.0,"Booking A berhasil (201); booking B pada slot itu ditolak 409 SLOT_UNAVAILABLE, termasuk saat dikirim serentak",Sabtu
+UJI-BENTROK-04,input_dobel,BK-0152,BK-0153,2026-07-27,10:00,,10:00,,,,,"Booking A berhasil (201); booking B pada slot itu ditolak 409 SLOT_UNAVAILABLE, termasuk saat dikirim serentak",Senin
+UJI-BENTROK-05,input_dobel,BK-0179,BK-0180,2026-08-03,10:00,11:00,10:00,11:00,S04,S04,-60.0,"Booking A berhasil (201); booking B pada slot itu ditolak 409 SLOT_UNAVAILABLE, termasuk saat dikirim serentak",Senin
+UJI-BENTROK-06,input_dobel,BK-0184,BK-0185,2026-08-04,10:30,11:30,10:30,11:30,S04,S04,-60.0,"Booking A berhasil (201); booking B pada slot itu ditolak 409 SLOT_UNAVAILABLE, termasuk saat dikirim serentak",Selasa
+UJI-BENTROK-07,input_dobel,BK-0255,BK-0256,2026-09-29,17:30,19:30,17:30,19:30,S05,S05,-120.0,"Booking A berhasil (201); booking B pada slot itu ditolak 409 SLOT_UNAVAILABLE, termasuk saat dikirim serentak",Selasa
+UJI-BENTROK-08,input_dobel,BK-0268,BK-0269,2026-10-07,14:00,16:30,14:00,16:30,S06,S06,-150.0,"Booking A berhasil (201); booking B pada slot itu ditolak 409 SLOT_UNAVAILABLE, termasuk saat dikirim serentak",Rabu
+UJI-BENTROK-09,tumpang_tindih,BK-0015,BK-0017,2026-04-20,13:00,14:30,13:30,16:00,S07,S08,-60.0,"Booking A berhasil (201); booking B pada slot itu ditolak 409 SLOT_UNAVAILABLE, termasuk saat dikirim serentak",Senin
+UJI-BENTROK-10,jeda_kurang_15,BK-0135,BK-0143,2026-07-11,14:30,15:00,15:00,16:00,S12,S02,0.0,"Booking A berhasil (201); booking B pada slot itu ditolak 409 SLOT_UNAVAILABLE, termasuk saat dikirim serentak",Sabtu
+UJI-BENTROK-11,tumpang_tindih,BK-0147,BK-0164,2026-07-25,13:00,14:00,13:30,15:00,S04,S05,-30.0,"Booking A berhasil (201); booking B pada slot itu ditolak 409 SLOT_UNAVAILABLE, termasuk saat dikirim serentak",Sabtu
+UJI-BENTROK-12,jeda_kurang_15,BK-0167,BK-0171,2026-08-01,13:00,14:00,14:00,15:30,S12,S02,0.0,"Booking A berhasil (201); booking B pada slot itu ditolak 409 SLOT_UNAVAILABLE, termasuk saat dikirim serentak",Sabtu
+UJI-BENTROK-13,jeda_kurang_15,BK-0171,BK-0155,2026-08-01,14:00,15:30,15:30,16:45,S02,S01,0.0,"Booking A berhasil (201); booking B pada slot itu ditolak 409 SLOT_UNAVAILABLE, termasuk saat dikirim serentak",Sabtu
+UJI-BENTROK-14,jeda_kurang_15,BK-0211,BK-0213,2026-08-21,13:00,15:30,15:30,18:00,S03,S08,0.0,"Booking A berhasil (201); booking B pada slot itu ditolak 409 SLOT_UNAVAILABLE, termasuk saat dikirim serentak",Jumat
+UJI-BENTROK-15,jeda_kurang_15,BK-0283,BK-0296,2026-10-31,16:00,17:30,17:30,19:00,S04,S05,0.0,"Booking A berhasil (201); booking B pada slot itu ditolak 409 SLOT_UNAVAILABLE, termasuk saat dikirim serentak",Sabtu

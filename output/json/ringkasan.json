@@ -1,0 +1,360 @@
+{
+  "dibuat": "2026-11-21",
+  "jenis_data": "dummy_disetujui_owner",
+  "catatan_data": "Data booking & pengeluaran disusun tim dan disetujui langsung oleh owner untuk merepresentasikan flow bisnis The Nail Palace (data asli tidak tersedia). Katalog layanan, harga, dan jam operasional adalah fakta usaha.",
+  "angka_utama": {
+    "total_booking": 292,
+    "per_status": {
+      "selesai": 252,
+      "batal": 16,
+      "tidak_hadir": 14,
+      "dijadwalkan_ulang": 10
+    },
+    "pendapatan_selesai": 40905000,
+    "rata_rata_per_booking_selesai": 162321,
+    "pelanggan_unik": 166,
+    "booking_tanpa_customer_id": 8,
+    "rating_rata_rata": 4.28,
+    "jumlah_rating": 118,
+    "total_pengeluaran": 19000130
+  },
+  "dibanding_v2": {
+    "total_booking_v2": 300,
+    "pendapatan_v2": 41800000,
+    "selisih_booking": -8,
+    "selisih_pendapatan": -895000
+  },
+  "kualitas_data": {
+    "booking_tanpa_flag": 140,
+    "per_status_tanggal": {
+      "asli": 273,
+      "saran_v2": 13,
+      "saran_otomatis": 4,
+      "perlu_dicek": 2
+    },
+    "per_status_harga": {
+      "estimasi_katalog_kosong": 41,
+      "asli": 241,
+      "estimasi_katalog_anomali": 9,
+      "kosong_layanan_tidak_diketahui": 1
+    },
+    "per_flag": {
+      "harga_kosong": 42,
+      "harga_di_atas_katalog": 24,
+      "tanggal_saran_v2": 23,
+      "pembayaran_kosong_status_selesai": 20,
+      "harga_di_bawah_katalog": 16,
+      "no_hp_kosong": 13,
+      "tanggal_saran_otomatis": 10,
+      "customer_id_kosong": 8,
+      "harga_skala_mencurigakan_kurang_1000": 6,
+      "nama_kosong": 6,
+      "customer_id_dari_nama_perlu_cek": 5,
+      "jadwal_bentrok": 4,
+      "durasi_kosong": 4,
+      "layanan_kosong": 4,
+      "melewati_jam_istirahat": 3,
+      "id_kosong_diisi": 3,
+      "rating_dari_format_tanggal": 3,
+      "harga_nol": 3,
+      "harga_skala_mencurigakan_lebih_5x_katalog": 3,
+      "rating_di_luar_1_5": 3,
+      "nama_beda_untuk_no_hp_sama": 2,
+      "selesai_lewat_jam_tutup": 2,
+      "tanggal_catat_setelah_tanggal_layanan": 2,
+      "tanggal_perlu_dicek": 2,
+      "booking_hari_tutup": 1,
+      "layanan_pemetaan_perlu_cek": 1,
+      "layanan_ambigu": 1
+    }
+  },
+  "per_hari": {
+    "Senin": {
+      "total": 32,
+      "selesai": 29,
+      "batal_tidak_hadir": 3,
+      "pendapatan": 4960000
+    },
+    "Selasa": {
+      "total": 46,
+      "selesai": 40,
+      "batal_tidak_hadir": 5,
+      "pendapatan": 6895000
+    },
+    "Rabu": {
+      "total": 40,
+      "selesai": 33,
+      "batal_tidak_hadir": 5,
+      "pendapatan": 5305000
+    },
+    "Kamis": {
+      "total": 45,
+      "selesai": 39,
+      "batal_tidak_hadir": 4,
+      "pendapatan": 6240000
+    },
+    "Jumat": {
+      "total": 45,
+      "selesai": 38,
+      "batal_tidak_hadir": 7,
+      "pendapatan": 6925000
+    },
+    "Sabtu": {
+      "total": 83,
+      "selesai": 72,
+      "batal_tidak_hadir": 6,
+      "pendapatan": 10355000
+    },
+    "Minggu": {
+      "total": 1,
+      "selesai": 1,
+      "batal_tidak_hadir": 0,
+      "pendapatan": 225000
+    }
+  },
+  "per_jam_mulai": {
+    "10": {
+      "total": 46,
+      "selesai": 39
+    },
+    "11": {
+      "total": 8,
+      "selesai": 7
+    },
+    "13": {
+      "total": 72,
+      "selesai": 64
+    },
+    "14": {
+      "total": 39,
+      "selesai": 30
+    },
+    "15": {
+      "total": 52,
+      "selesai": 46
+    },
+    "16": {
+      "total": 39,
+      "selesai": 35
+    },
+    "17": {
+      "total": 32,
+      "selesai": 28
+    },
+    "18": {
+      "total": 4,
+      "selesai": 3
+    }
+  },
+  "per_kanal": {
+    "instagram": {
+      "total": 83,
+      "selesai": 64,
+      "batal_tidak_hadir": 15,
+      "pendapatan": 10675000
+    },
+    "walk_in": {
+      "total": 44,
+      "selesai": 44,
+      "batal_tidak_hadir": 0,
+      "pendapatan": 7535000
+    },
+    "whatsapp": {
+      "total": 165,
+      "selesai": 144,
+      "batal_tidak_hadir": 15,
+      "pendapatan": 22695000
+    }
+  },
+  "per_layanan": {
+    "S01": {
+      "total": 18,
+      "selesai": 15,
+      "batal_tidak_hadir": 3,
+      "pendapatan": 960000,
+      "nama_layanan": "Manicure Basic"
+    },
+    "S02": {
+      "total": 9,
+      "selesai": 9,
+      "batal_tidak_hadir": 0,
+      "pendapatan": 735000,
+      "nama_layanan": "Pedicure Basic"
+    },
+    "S03": {
+      "total": 11,
+      "selesai": 10,
+      "batal_tidak_hadir": 1,
+      "pendapatan": 1330000,
+      "nama_layanan": "Manicure + Pedicure"
+    },
+    "S04": {
+      "total": 41,
+      "selesai": 33,
+      "batal_tidak_hadir": 6,
+      "pendapatan": 3330000,
+      "nama_layanan": "Gel Polish Polos"
+    },
+    "S05": {
+      "total": 49,
+      "selesai": 42,
+      "batal_tidak_hadir": 6,
+      "pendapatan": 6960000,
+      "nama_layanan": "Gel Polish + Nail Art Simple"
+    },
+    "S06": {
+      "total": 47,
+      "selesai": 45,
+      "batal_tidak_hadir": 1,
+      "pendapatan": 9640000,
+      "nama_layanan": "Gel Polish + Nail Art Full"
+    },
+    "S07": {
+      "total": 20,
+      "selesai": 15,
+      "batal_tidak_hadir": 3,
+      "pendapatan": 2460000,
+      "nama_layanan": "French Tip / Ombre"
+    },
+    "S08": {
+      "total": 17,
+      "selesai": 11,
+      "batal_tidak_hadir": 5,
+      "pendapatan": 2920000,
+      "nama_layanan": "Nail Extension (Soft Gel)"
+    },
+    "S09": {
+      "total": 11,
+      "selesai": 9,
+      "batal_tidak_hadir": 2,
+      "pendapatan": 3080000,
+      "nama_layanan": "Nail Extension + Art"
+    },
+    "S10": {
+      "total": 19,
+      "selesai": 18,
+      "batal_tidak_hadir": 1,
+      "pendapatan": 3585000,
+      "nama_layanan": "Refill Extension"
+    },
+    "S11": {
+      "total": 11,
+      "selesai": 10,
+      "batal_tidak_hadir": 0,
+      "pendapatan": 1605000,
+      "nama_layanan": "Cat Eye / Chrome"
+    },
+    "S12": {
+      "total": 14,
+      "selesai": 13,
+      "batal_tidak_hadir": 0,
+      "pendapatan": 520000,
+      "nama_layanan": "Remove Gel"
+    },
+    "S13": {
+      "total": 10,
+      "selesai": 9,
+      "batal_tidak_hadir": 1,
+      "pendapatan": 540000,
+      "nama_layanan": "Remove Extension"
+    },
+    "S14": {
+      "total": 2,
+      "selesai": 2,
+      "batal_tidak_hadir": 0,
+      "pendapatan": 20000,
+      "nama_layanan": "Nail Repair (per kuku)"
+    },
+    "S15": {
+      "total": 8,
+      "selesai": 7,
+      "batal_tidak_hadir": 0,
+      "pendapatan": 2850000,
+      "nama_layanan": "Paket Wisuda / Bridal"
+    }
+  },
+  "per_bulan": {
+    "2026-03": {
+      "pendapatan": 130000,
+      "pengeluaran": 0,
+      "laba_kotor": 130000,
+      "booking": 1
+    },
+    "2026-04": {
+      "pendapatan": 3400000,
+      "pengeluaran": 2631000,
+      "laba_kotor": 769000,
+      "booking": 26
+    },
+    "2026-05": {
+      "pendapatan": 5570000,
+      "pengeluaran": 2680000,
+      "laba_kotor": 2890000,
+      "booking": 39
+    },
+    "2026-06": {
+      "pendapatan": 8175000,
+      "pengeluaran": 2589000,
+      "laba_kotor": 5586000,
+      "booking": 52
+    },
+    "2026-07": {
+      "pendapatan": 6185000,
+      "pengeluaran": 2624130,
+      "laba_kotor": 3560870,
+      "booking": 49
+    },
+    "2026-08": {
+      "pendapatan": 6720000,
+      "pengeluaran": 2466000,
+      "laba_kotor": 4254000,
+      "booking": 49
+    },
+    "2026-09": {
+      "pendapatan": 3775000,
+      "pengeluaran": 3467000,
+      "laba_kotor": 308000,
+      "booking": 33
+    },
+    "2026-10": {
+      "pendapatan": 6950000,
+      "pengeluaran": 2543000,
+      "laba_kotor": 4407000,
+      "booking": 43
+    }
+  },
+  "pengeluaran_per_kategori": {
+    "alat": {
+      "transaksi": 2,
+      "total": 535000
+    },
+    "bahan": {
+      "transaksi": 15,
+      "total": 4420130
+    },
+    "belum_dikategorikan": {
+      "transaksi": 1,
+      "total": 50000
+    },
+    "iklan": {
+      "transaksi": 3,
+      "total": 400000
+    },
+    "pelatihan": {
+      "transaksi": 1,
+      "total": 750000
+    },
+    "sewa": {
+      "transaksi": 7,
+      "total": 10500000
+    },
+    "transport": {
+      "transaksi": 1,
+      "total": 20000
+    },
+    "utilitas": {
+      "transaksi": 7,
+      "total": 2325000
+    }
+  }
+}

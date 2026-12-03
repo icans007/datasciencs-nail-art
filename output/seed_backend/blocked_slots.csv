@@ -1,0 +1,11 @@
+artist_id,start_at,end_at,reason,jenis,status_tanggal
+,2026-04-14T00:00:00+07:00,2026-04-15T00:00:00+07:00,Tutup (keperluan pribadi),pribadi,pasti
+,2026-04-15T00:00:00+07:00,2026-04-16T00:00:00+07:00,Tutup (keperluan pribadi),pribadi,pasti
+,2026-05-14T00:00:00+07:00,2026-05-15T00:00:00+07:00,Kenaikan Isa Almasih,libur_nasional,perkiraan
+,2026-05-27T00:00:00+07:00,2026-05-28T00:00:00+07:00,Idul Adha,libur_nasional,perkiraan
+,2026-06-16T00:00:00+07:00,2026-06-17T00:00:00+07:00,1 Muharram,libur_nasional,perkiraan
+,2026-07-20T00:00:00+07:00,2026-07-21T00:00:00+07:00,Tutup (keperluan pribadi),pribadi,pasti
+,2026-08-17T00:00:00+07:00,2026-08-18T00:00:00+07:00,HUT RI,libur_nasional,pasti
+,2026-08-25T00:00:00+07:00,2026-08-26T00:00:00+07:00,Maulid Nabi,libur_nasional,perkiraan
+,2026-09-08T00:00:00+07:00,2026-09-09T00:00:00+07:00,Tutup (keperluan pribadi),pribadi,pasti
+,2026-09-09T00:00:00+07:00,2026-09-10T00:00:00+07:00,Tutup (keperluan pribadi),pribadi,pasti

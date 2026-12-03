@@ -1,0 +1,9 @@
+booking_id,alasan,duplikat_dari,customer_id,tanggal_layanan,jam_mulai,service_id,status,pendapatan
+BK-0016,duplikat,BK-0015,C014,2026-04-20,13:00,S07,selesai,140000
+BK-0064,duplikat,BK-0063,C050,2026-06-04,14:30,S13,selesai,60000
+BK-0097,duplikat,BK-0096,C075,2026-06-20,10:30,S05,selesai,175000
+BK-0153,duplikat,BK-0152,C109,2026-07-27,10:00,,tidak_hadir,0
+BK-0180,duplikat,BK-0179,C048,2026-08-03,10:00,S04,tidak_hadir,0
+BK-0185,duplikat,BK-0184,C027,2026-08-04,10:30,S04,selesai,100000
+BK-0256,duplikat,BK-0255,C110,2026-09-29,17:30,S05,selesai,195000
+BK-0269,duplikat,BK-0268,C008,2026-10-07,14:00,S06,selesai,225000

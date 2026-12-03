@@ -1,0 +1,1212 @@
+id,teks,label,split,group_id,split_group,sumber,layanan_ref,jenis_data
+Q0001,bisa reservasi online?,cara_reservasi,train,cara_reservasi-04,cara_reservasi-04,manual,,sintetis
+Q0002,Bisa resevrasi online ya,cara_reservasi,train,cara_reservasi-04,cara_reservasi-04,template_variasi,,sintetis
+Q0003,kak bisa reservasi online min,cara_reservasi,train,cara_reservasi-04,cara_reservasi-04,template_variasi,,sintetis
+Q0004,"KAK NUMPANG TANYA, BISA RESERVASI ONLINE?",cara_reservasi,train,cara_reservasi-04,cara_reservasi-04,template_variasi,,sintetis
+Q0005,"maaf kak, bisa reservasi online?",cara_reservasi,train,cara_reservasi-04,cara_reservasi-04,template_variasi,,sintetis
+Q0006,min bisa reservasi online??,cara_reservasi,train,cara_reservasi-04,cara_reservasi-04,template_variasi,,sintetis
+Q0007,hai kak mau pesan jadwal buat rabu dong kak,cara_reservasi,train,cara_reservasi-06,cara_reservasi-06,template_variasi,,sintetis
+Q0008,"halo kak, mau pesan jdwl buat weekend kak",cara_reservasi,train,cara_reservasi-06,cara_reservasi-06,template_variasi,,sintetis
+Q0009,"KAK NUMPANG TANYA, MAU PESAN JADWAL BUAT WEEKEND",cara_reservasi,train,cara_reservasi-06,cara_reservasi-06,template_variasi,,sintetis
+Q0010,mau pesan jadwal buat selasa,cara_reservasi,train,cara_reservasi-06,cara_reservasi-06,template_variasi,,sintetis
+Q0011,mau pesan jadwal buat senin,cara_reservasi,train,cara_reservasi-06,cara_reservasi-06,manual,,sintetis
+Q0012,mau pesan jdwl buat minggu,cara_reservasi,train,cara_reservasi-06,cara_reservasi-06,template_variasi,,sintetis
+Q0013,Min mau pesan jadwal buat sabtu min,cara_reservasi,train,cara_reservasi-06,cara_reservasi-06,template_variasi,,sintetis
+Q0014,min mau pesan jdwl buat mgg,cara_reservasi,train,cara_reservasi-06,cara_reservasi-06,template_variasi,,sintetis
+Q0015,Hai kak slot kosong kapan aja mgg ini kak?,cara_reservasi,train,cara_reservasi-07,cara_reservasi-07,template_variasi,,sintetis
+Q0016,hai kak slot kosong kapan aja minggu ini?,cara_reservasi,train,cara_reservasi-07,cara_reservasi-07,template_variasi,,sintetis
+Q0017,kak slot kosong kapan aja minggu ini,cara_reservasi,train,cara_reservasi-07,cara_reservasi-07,template_variasi,,sintetis
+Q0018,slot kosong kapan aja mgg ini??,cara_reservasi,train,cara_reservasi-07,cara_reservasi-07,template_variasi,,sintetis
+Q0019,slot kosong kapan aja minggu ini?,cara_reservasi,train,cara_reservasi-07,cara_reservasi-07,manual,,sintetis
+Q0020,Boking nya lewat mana kak?,cara_reservasi,train,cara_reservasi-08,cara_reservasi-08,template_variasi,,sintetis
+Q0021,Bokingan nya lewat mana kak?,cara_reservasi,train,cara_reservasi-08,cara_reservasi-08,template_variasi,,sintetis
+Q0022,booking nya lewat mana kak?,cara_reservasi,train,cara_reservasi-08,cara_reservasi-08,manual,,sintetis
+Q0023,booking nya lewat mana kak ya,cara_reservasi,train,cara_reservasi-08,cara_reservasi-08,template_variasi,,sintetis
+Q0024,kak bokingan nya lewat mana kak?,cara_reservasi,train,cara_reservasi-08,cara_reservasi-08,template_variasi,,sintetis
+Q0025,"kak mau tanya, booking nya lewat mana kak?",cara_reservasi,train,cara_reservasi-08,cara_reservasi-08,template_variasi,,sintetis
+Q0026,min book nya lewat mana kak kak,cara_reservasi,train,cara_reservasi-08,cara_reservasi-08,template_variasi,,sintetis
+Q0027,bisa bokingan buat 2 orang sekaligus?,cara_reservasi,train,cara_reservasi-09,cara_reservasi-09,template_variasi,,sintetis
+Q0028,bisa booking buat 2 orang sekaligus?,cara_reservasi,train,cara_reservasi-09,cara_reservasi-09,manual,,sintetis
+Q0029,BISA BOOKING BUAT 2 ORANG SEKALIGUS YA KAK,cara_reservasi,train,cara_reservasi-09,cara_reservasi-09,template_variasi,,sintetis
+Q0030,min bisa booking buat 2 orang sekaligus?,cara_reservasi,train,cara_reservasi-09,cara_reservasi-09,template_variasi,,sintetis
+Q0031,min bs booking buat 2 orang sekaligus,cara_reservasi,train,cara_reservasi-09,cara_reservasi-09,template_variasi,,sintetis
+Q0032,"permisi kak, bisa bokingan buat 2 orang sekaligus?",cara_reservasi,train,cara_reservasi-09,cara_reservasi-09,template_variasi,,sintetis
+Q0033,hai kak mau daftar ombre jumat sore kak?,cara_reservasi,train,cara_reservasi-10,cara_reservasi-10,template_variasi,S07,sintetis
+Q0034,mau daftar copot extension jumat jam 7 malam,cara_reservasi,train,cara_reservasi-10,cara_reservasi-10,manual,S13,sintetis
+Q0035,Mau daftar french tip senin pagi ya,cara_reservasi,train,cara_reservasi-10,cara_reservasi-10,template_variasi,S07,sintetis
+Q0036,mau daftar gel art simple weekend sore kak?,cara_reservasi,train,cara_reservasi-10,cara_reservasi-10,template_variasi,S05,sintetis
+Q0037,mau daftar gel polish polos jumat jam 5 sore kak?,cara_reservasi,train,cara_reservasi-10,cara_reservasi-10,template_variasi,S04,sintetis
+Q0038,mau daftar kutek gel selasa jam 10,cara_reservasi,train,cara_reservasi-10,cara_reservasi-10,template_variasi,S04,sintetis
+Q0039,mau daftar paket wisuda sabtu sore,cara_reservasi,train,cara_reservasi-10,cara_reservasi-10,template_variasi,S15,sintetis
+Q0040,"permisi kak, mau daftar extension + art besok jam 10",cara_reservasi,train,cara_reservasi-10,cara_reservasi-10,template_variasi,S09,sintetis
+Q0041,"halo kak, masih bs bokingan buat hari ini min",cara_reservasi,train,cara_reservasi-11,cara_reservasi-11,template_variasi,,sintetis
+Q0042,"kak numpang tanya, masih bs booking buat hari ini?",cara_reservasi,train,cara_reservasi-11,cara_reservasi-11,template_variasi,,sintetis
+Q0043,masih bisa booking buat hari ini?,cara_reservasi,train,cara_reservasi-11,cara_reservasi-11,manual,,sintetis
+Q0044,Masih bisa booking buat hari ini ya,cara_reservasi,train,cara_reservasi-11,cara_reservasi-11,template_variasi,,sintetis
+Q0045,masih bs bokingan buat hari ini min,cara_reservasi,train,cara_reservasi-11,cara_reservasi-11,template_variasi,,sintetis
+Q0046,"Permisi kak, masih bs booking buat hari ini?",cara_reservasi,train,cara_reservasi-11,cara_reservasi-11,template_variasi,,sintetis
+Q0047,Boking h-brp sebaiknya?,cara_reservasi,train,cara_reservasi-12,cara_reservasi-12,template_variasi,,sintetis
+Q0048,bokingan h-brp sebaiknya,cara_reservasi,train,cara_reservasi-12,cara_reservasi-12,template_variasi,,sintetis
+Q0049,Book h-brapa sebaiknya kak?,cara_reservasi,train,cara_reservasi-12,cara_reservasi-12,template_variasi,,sintetis
+Q0050,book h-brp sebaiknya?,cara_reservasi,train,cara_reservasi-12,cara_reservasi-12,template_variasi,,sintetis
+Q0051,booking h-berapa sebaiknya?,cara_reservasi,train,cara_reservasi-12,cara_reservasi-12,manual,,sintetis
+Q0052,booking h-brp sebaiknya dong kak,cara_reservasi,train,cara_reservasi-12,cara_reservasi-12,template_variasi,,sintetis
+Q0053,hai kak kak mau book pedi,cara_reservasi,train,cara_reservasi-13,cara_reservasi-13,template_variasi,S02,sintetis
+Q0054,Hai kak kakak mau book french tip,cara_reservasi,train,cara_reservasi-13,cara_reservasi-13,template_variasi,S07,sintetis
+Q0055,ka mau book gel art dikit ya kak,cara_reservasi,train,cara_reservasi-13,cara_reservasi-13,template_variasi,S05,sintetis
+Q0056,ka mau book manicure ya,cara_reservasi,train,cara_reservasi-13,cara_reservasi-13,template_variasi,S01,sintetis
+Q0057,Kak mau book gel polos,cara_reservasi,train,cara_reservasi-13,cara_reservasi-13,template_variasi,S04,sintetis
+Q0058,KAK MAU BOOK PAKET PENGANITN,cara_reservasi,train,cara_reservasi-13,cara_reservasi-13,template_variasi,S15,sintetis
+Q0059,kak mau book soft gel extension,cara_reservasi,train,cara_reservasi-13,cara_reservasi-13,manual,S08,sintetis
+Q0060,"permisi kak, kak mau book perbaikan kuku",cara_reservasi,train,cara_reservasi-13,cara_reservasi-13,template_variasi,S14,sintetis
+Q0061,boleh walk in?,cara_reservasi,train,cara_reservasi-14,cara_reservasi-14,manual,,sintetis
+Q0062,boleh walk in ya kak,cara_reservasi,train,cara_reservasi-14,cara_reservasi-14,template_variasi,,sintetis
+Q0063,hai kak boleh walk in,cara_reservasi,train,cara_reservasi-14,cara_reservasi-14,template_variasi,,sintetis
+Q0064,"halo kak, boleh walk in?",cara_reservasi,train,cara_reservasi-14,cara_reservasi-14,template_variasi,,sintetis
+Q0065,"Kak mau tanya, boleh walk in?",cara_reservasi,train,cara_reservasi-14,cara_reservasi-14,template_variasi,,sintetis
+Q0066,"Maaf kak, boelh walk in?",cara_reservasi,train,cara_reservasi-14,cara_reservasi-14,template_variasi,,sintetis
+Q0067,"maaf kak, boleh walk in 🙏",cara_reservasi,train,cara_reservasi-14,cara_reservasi-14,template_variasi,,sintetis
+Q0068,bisa boking jauh hari buat wisuda bulan depan?,cara_reservasi,train,cara_reservasi-16,cara_reservasi-16,template_variasi,,sintetis
+Q0069,bisa bokingan jauh hari buat wisuda bulan depan?,cara_reservasi,train,cara_reservasi-16,cara_reservasi-16,template_variasi,,sintetis
+Q0070,bisa book jauh hari buat wisuda bulan depan?,cara_reservasi,train,cara_reservasi-16,cara_reservasi-16,template_variasi,,sintetis
+Q0071,bisa booking jauh hari buat wisuda bulan depan?,cara_reservasi,train,cara_reservasi-16,cara_reservasi-16,manual,,sintetis
+Q0072,hai kak bisa book jauh hari buat wisuda bulan depan min,cara_reservasi,train,cara_reservasi-16,cara_reservasi-16,template_variasi,,sintetis
+Q0073,hai kak bisa booking jauh hari buat wisuda bulan depan?,cara_reservasi,train,cara_reservasi-16,cara_reservasi-16,template_variasi,,sintetis
+Q0074,"maaf kak, bisa booking jauh hari buat wisuda bulan depan ya kak",cara_reservasi,train,cara_reservasi-16,cara_reservasi-16,template_variasi,,sintetis
+Q0075,"HALO KAK, SELASA PENUH GA KAK?",cara_reservasi,train,cara_reservasi-17,cara_reservasi-17,template_variasi,,sintetis
+Q0076,kak weekend penuh g kak kak?,cara_reservasi,train,cara_reservasi-17,cara_reservasi-17,template_variasi,,sintetis
+Q0077,kamis penuh gak ka?,cara_reservasi,train,cara_reservasi-17,cara_reservasi-17,template_variasi,,sintetis
+Q0078,kamis penuh gak kak dong,cara_reservasi,train,cara_reservasi-17,cara_reservasi-17,template_variasi,,sintetis
+Q0079,minggu penuh ga kak?,cara_reservasi,train,cara_reservasi-17,cara_reservasi-17,manual,,sintetis
+Q0080,rabu penuh gak ka dong kak,cara_reservasi,train,cara_reservasi-17,cara_reservasi-17,template_variasi,,sintetis
+Q0081,selasa penuh ga ka dong,cara_reservasi,train,cara_reservasi-17,cara_reservasi-17,template_variasi,,sintetis
+Q0082,senin penuh ga ka?,cara_reservasi,train,cara_reservasi-17,cara_reservasi-17,template_variasi,,sintetis
+Q0083,"halo kak, pesan slot jam 1 siang bisa??",cara_reservasi,train,cara_reservasi-18,cara_reservasi-18,template_variasi,,sintetis
+Q0084,min pesan slot jam 5 sore bisa min,cara_reservasi,train,cara_reservasi-18,cara_reservasi-18,template_variasi,,sintetis
+Q0085,pesan slot jam 10 bisa?,cara_reservasi,train,cara_reservasi-18,cara_reservasi-18,manual,,sintetis
+Q0086,pesan slot jam 3 sore bisa?,cara_reservasi,train,cara_reservasi-18,cara_reservasi-18,template_variasi,,sintetis
+Q0087,pesan slot pagi bisa?,cara_reservasi,train,cara_reservasi-18,cara_reservasi-18,template_variasi,,sintetis
+Q0088,Pesan slot sore bisa?,cara_reservasi,train,cara_reservasi-18,cara_reservasi-18,template_variasi,,sintetis
+Q0089,hai kak mau batalin booking,cek_ubah_batal,train,cek_ubah_batal-01,cek_ubah_batal-01,template_variasi,,sintetis
+Q0090,"kak mau tanya, mau batalin book",cek_ubah_batal,train,cek_ubah_batal-01,cek_ubah_batal-01,template_variasi,,sintetis
+Q0091,mau batalin boking,cek_ubah_batal,train,cek_ubah_batal-01,cek_ubah_batal-01,template_variasi,,sintetis
+Q0092,mau batalin booking,cek_ubah_batal,train,cek_ubah_batal-01,cek_ubah_batal-01,manual,,sintetis
+Q0093,"permisi kak, mau batalin booking dong kak",cek_ubah_batal,train,cek_ubah_batal-01,cek_ubah_batal-01,template_variasi,,sintetis
+Q0094,BISA RESCHEDULE G KAK?,cek_ubah_batal,train,cek_ubah_batal-02,cek_ubah_batal-02,template_variasi,,sintetis
+Q0095,bisa reschedule ga ka ya kak,cek_ubah_batal,train,cek_ubah_batal-02,cek_ubah_batal-02,template_variasi,,sintetis
+Q0096,bisa reschedule ga kak?,cek_ubah_batal,train,cek_ubah_batal-02,cek_ubah_batal-02,manual,,sintetis
+Q0097,bisa reschedule nggak kakak?,cek_ubah_batal,train,cek_ubah_batal-02,cek_ubah_batal-02,template_variasi,,sintetis
+Q0098,Bs reschedule ga kakak,cek_ubah_batal,train,cek_ubah_batal-02,cek_ubah_batal-02,template_variasi,,sintetis
+Q0099,min bisa reschedule gak kak,cek_ubah_batal,train,cek_ubah_batal-02,cek_ubah_batal-02,template_variasi,,sintetis
+Q0100,"permisi kak, bisa reschedule ga kak",cek_ubah_batal,train,cek_ubah_batal-02,cek_ubah_batal-02,template_variasi,,sintetis
+Q0101,"Permisi kak, bisa reschedule nggak kak",cek_ubah_batal,train,cek_ubah_batal-02,cek_ubah_batal-02,template_variasi,,sintetis
+Q0102,"kak mau tanya, mau ganti jdwl ke minggu kak?",cek_ubah_batal,train,cek_ubah_batal-03,cek_ubah_batal-03,template_variasi,,sintetis
+Q0103,"kak numpang tanya, mau ganti jdwl ke senin kak?",cek_ubah_batal,train,cek_ubah_batal-03,cek_ubah_batal-03,template_variasi,,sintetis
+Q0104,mau ganti jadwal ke hari ini??,cek_ubah_batal,train,cek_ubah_batal-03,cek_ubah_batal-03,template_variasi,,sintetis
+Q0105,mau ganti jadwal ke hari ini kak,cek_ubah_batal,train,cek_ubah_batal-03,cek_ubah_batal-03,template_variasi,,sintetis
+Q0106,mau ganti jadwal ke kamis,cek_ubah_batal,train,cek_ubah_batal-03,cek_ubah_batal-03,manual,,sintetis
+Q0107,mau ganti jadwal ke seinn ya kak,cek_ubah_batal,train,cek_ubah_batal-03,cek_ubah_batal-03,template_variasi,,sintetis
+Q0108,mau ganti jdwl ke jumat dong,cek_ubah_batal,train,cek_ubah_batal-03,cek_ubah_batal-03,template_variasi,,sintetis
+Q0109,mau ganti jdwl ke mgg min,cek_ubah_batal,train,cek_ubah_batal-03,cek_ubah_batal-03,template_variasi,,sintetis
+Q0110,cek status boking saya,cek_ubah_batal,train,cek_ubah_batal-04,cek_ubah_batal-04,template_variasi,,sintetis
+Q0111,cek status bokingan saya,cek_ubah_batal,train,cek_ubah_batal-04,cek_ubah_batal-04,template_variasi,,sintetis
+Q0112,cek status book saya kak,cek_ubah_batal,train,cek_ubah_batal-04,cek_ubah_batal-04,template_variasi,,sintetis
+Q0113,cek status booking saya,cek_ubah_batal,train,cek_ubah_batal-04,cek_ubah_batal-04,manual,,sintetis
+Q0114,cek stauts book saya ya kak,cek_ubah_batal,train,cek_ubah_batal-04,cek_ubah_batal-04,template_variasi,,sintetis
+Q0115,Kak cek status boking saya,cek_ubah_batal,train,cek_ubah_batal-04,cek_ubah_batal-04,template_variasi,,sintetis
+Q0116,"permisi kak, cek status booking saya ya kak",cek_ubah_batal,train,cek_ubah_batal-04,cek_ubah_batal-04,template_variasi,,sintetis
+Q0117,"halo kak, kode booking saya hilang gimana?",cek_ubah_batal,train,cek_ubah_batal-06,cek_ubah_batal-06,template_variasi,,sintetis
+Q0118,kode bokingan saya hilang gimn?,cek_ubah_batal,train,cek_ubah_batal-06,cek_ubah_batal-06,template_variasi,,sintetis
+Q0119,kode booking saya hilang gimana?,cek_ubah_batal,train,cek_ubah_batal-06,cek_ubah_batal-06,manual,,sintetis
+Q0120,kode booking saya hilang gmn?,cek_ubah_batal,train,cek_ubah_batal-06,cek_ubah_batal-06,template_variasi,,sintetis
+Q0121,"halo kak, mau ganti layanan jadi mani basic",cek_ubah_batal,train,cek_ubah_batal-07,cek_ubah_batal-07,template_variasi,S01,sintetis
+Q0122,"Kak mau tanya, mau ganti layanan jadi refill extension",cek_ubah_batal,train,cek_ubah_batal-07,cek_ubah_batal-07,template_variasi,S10,sintetis
+Q0123,"maaf kak, mau ganti layanan jadi cat eye",cek_ubah_batal,train,cek_ubah_batal-07,cek_ubah_batal-07,template_variasi,S11,sintetis
+Q0124,MAU GANTI LAYANAN JADI EXTENSION NAIL ART??,cek_ubah_batal,train,cek_ubah_batal-07,cek_ubah_batal-07,template_variasi,S09,sintetis
+Q0125,mau ganti layanan jadi kutek gel,cek_ubah_batal,train,cek_ubah_batal-07,cek_ubah_batal-07,template_variasi,S04,sintetis
+Q0126,mau ganti layanan jadi manicure pedicure,cek_ubah_batal,train,cek_ubah_batal-07,cek_ubah_batal-07,template_variasi,S03,sintetis
+Q0127,mau ganti layanan jadi soft gel extension,cek_ubah_batal,train,cek_ubah_batal-07,cek_ubah_batal-07,manual,S08,sintetis
+Q0128,min mau ganti layanan jadi gel + art simple,cek_ubah_batal,train,cek_ubah_batal-07,cek_ubah_batal-07,template_variasi,S05,sintetis
+Q0129,"halo kak, saya telat 15 menit masih bisa?",cek_ubah_batal,train,cek_ubah_batal-08,cek_ubah_batal-08,template_variasi,,sintetis
+Q0130,"maaf kak, saya telat 15 menit masih bisa",cek_ubah_batal,train,cek_ubah_batal-08,cek_ubah_batal-08,template_variasi,,sintetis
+Q0131,"permisi kak, saya telat 15 menit masih bisa?",cek_ubah_batal,train,cek_ubah_batal-08,cek_ubah_batal-08,template_variasi,,sintetis
+Q0132,saya telat 15 menit masih bisa?,cek_ubah_batal,train,cek_ubah_batal-08,cek_ubah_batal-08,manual,,sintetis
+Q0133,saya telat 15 menit masih bisa dong kak,cek_ubah_batal,train,cek_ubah_batal-08,cek_ubah_batal-08,template_variasi,,sintetis
+Q0134,SAYA TELAT 15 MENIT MASIH BS?,cek_ubah_batal,train,cek_ubah_batal-08,cek_ubah_batal-08,template_variasi,,sintetis
+Q0135,saya tleat 15 menit masih bisa?,cek_ubah_batal,train,cek_ubah_batal-08,cek_ubah_batal-08,template_variasi,,sintetis
+Q0136,kak maaf kak hari ini ga jadi datang ya kak,cek_ubah_batal,train,cek_ubah_batal-09,cek_ubah_batal-09,template_variasi,,sintetis
+Q0137,"kak numpang tanya, maaf kak hari ini gak jadi datang",cek_ubah_batal,train,cek_ubah_batal-09,cek_ubah_batal-09,template_variasi,,sintetis
+Q0138,"kak numpang tanya, maaf kak hari ini gak jadi datang ya kak",cek_ubah_batal,train,cek_ubah_batal-09,cek_ubah_batal-09,template_variasi,,sintetis
+Q0139,maaf kak hari ini ga jadi datang,cek_ubah_batal,train,cek_ubah_batal-09,cek_ubah_batal-09,manual,,sintetis
+Q0140,maaf kak hari ini ga jadi datang ya,cek_ubah_batal,train,cek_ubah_batal-09,cek_ubah_batal-09,template_variasi,,sintetis
+Q0141,maaf kak hari ini nggak jadi datang 🙏,cek_ubah_batal,train,cek_ubah_batal-09,cek_ubah_batal-09,template_variasi,,sintetis
+Q0142,maaf kakak hari ini ga jadi datang kak?,cek_ubah_batal,train,cek_ubah_batal-09,cek_ubah_batal-09,template_variasi,,sintetis
+Q0143,cacnel h-1 kena biaya ga,cek_ubah_batal,train,cek_ubah_batal-12,cek_ubah_batal-12,template_variasi,,sintetis
+Q0144,cancel h-1 kena biaya ga?,cek_ubah_batal,train,cek_ubah_batal-12,cek_ubah_batal-12,manual,,sintetis
+Q0145,cancel h-1 kena biaya gak?,cek_ubah_batal,train,cek_ubah_batal-12,cek_ubah_batal-12,template_variasi,,sintetis
+Q0146,hai kak cancel h-1 kena biaya g?,cek_ubah_batal,train,cek_ubah_batal-12,cek_ubah_batal-12,template_variasi,,sintetis
+Q0147,"halo kak, cancel h-1 kena biaya ga?",cek_ubah_batal,train,cek_ubah_batal-12,cek_ubah_batal-12,template_variasi,,sintetis
+Q0148,hai kak mau undur jam booking,cek_ubah_batal,train,cek_ubah_batal-13,cek_ubah_batal-13,template_variasi,,sintetis
+Q0149,"halo kak, mau undur jam booking",cek_ubah_batal,train,cek_ubah_batal-13,cek_ubah_batal-13,template_variasi,,sintetis
+Q0150,kak mau undur jam book kak?,cek_ubah_batal,train,cek_ubah_batal-13,cek_ubah_batal-13,template_variasi,,sintetis
+Q0151,"kak numpang tanya, mau undur jam book ya kak",cek_ubah_batal,train,cek_ubah_batal-13,cek_ubah_batal-13,template_variasi,,sintetis
+Q0152,mau undur jam booking,cek_ubah_batal,train,cek_ubah_batal-13,cek_ubah_batal-13,manual,,sintetis
+Q0153,kak kenapa boking saya belum dikonfirmasi min,cek_ubah_batal,train,cek_ubah_batal-14,cek_ubah_batal-14,template_variasi,,sintetis
+Q0154,"kak mau tanya, kenapa booking saya belum dikonfirmasi",cek_ubah_batal,train,cek_ubah_batal-14,cek_ubah_batal-14,template_variasi,,sintetis
+Q0155,kenapa boking saya belum dikonfirmasi,cek_ubah_batal,train,cek_ubah_batal-14,cek_ubah_batal-14,template_variasi,,sintetis
+Q0156,kenapa booking saya belum dikonfirmasi,cek_ubah_batal,train,cek_ubah_batal-14,cek_ubah_batal-14,manual,,sintetis
+Q0157,kenapa booking saya belum dikonfirmasi min,cek_ubah_batal,train,cek_ubah_batal-14,cek_ubah_batal-14,template_variasi,,sintetis
+Q0158,"permisi kak, kenapa booking saya belum dikonfirmasi",cek_ubah_batal,train,cek_ubah_batal-14,cek_ubah_batal-14,template_variasi,,sintetis
+Q0159,"Permisi kak, kenapa booking saya belum dikonfirmasi kak?",cek_ubah_batal,train,cek_ubah_batal-14,cek_ubah_batal-14,template_variasi,,sintetis
+Q0160,"halo kak, mau pindah jadwal sore",cek_ubah_batal,train,cek_ubah_batal-16,cek_ubah_batal-16,template_variasi,,sintetis
+Q0161,"halo kak, mau pindah jdwl jam 1 siang kak",cek_ubah_batal,train,cek_ubah_batal-16,cek_ubah_batal-16,template_variasi,,sintetis
+Q0162,"kak mau tanya, mau pindah jdwl jam 7 malam",cek_ubah_batal,train,cek_ubah_batal-16,cek_ubah_batal-16,template_variasi,,sintetis
+Q0163,"kak numpang tanya, mau pindah jadwal jam 5 sore",cek_ubah_batal,train,cek_ubah_batal-16,cek_ubah_batal-16,template_variasi,,sintetis
+Q0164,"maaf kak, mau pindah jdwl jam 4",cek_ubah_batal,train,cek_ubah_batal-16,cek_ubah_batal-16,template_variasi,,sintetis
+Q0165,mau pindah jadwal jam 4,cek_ubah_batal,train,cek_ubah_batal-16,cek_ubah_batal-16,template_variasi,,sintetis
+Q0166,mau pindah jadwal jam 5 sore,cek_ubah_batal,train,cek_ubah_batal-16,cek_ubah_batal-16,manual,,sintetis
+Q0167,Mau pindah jdwl jam 3 sore,cek_ubah_batal,train,cek_ubah_batal-16,cek_ubah_batal-16,template_variasi,,sintetis
+Q0168,ada lowongan kerja?,di_luar_konteks,train,di_luar_konteks-01,di_luar_konteks-01,manual,,sintetis
+Q0169,ada lowongan kerja kak,di_luar_konteks,train,di_luar_konteks-01,di_luar_konteks-01,template_variasi,,sintetis
+Q0170,ada lowongan kerja ya,di_luar_konteks,train,di_luar_konteks-01,di_luar_konteks-01,template_variasi,,sintetis
+Q0171,bisa kerja sama endorse?,di_luar_konteks,train,di_luar_konteks-02,di_luar_konteks-02,manual,,sintetis
+Q0172,bisa kerja sama endorse kak,di_luar_konteks,train,di_luar_konteks-02,di_luar_konteks-02,template_variasi,,sintetis
+Q0173,bisa kerja sama endorse ya,di_luar_konteks,train,di_luar_konteks-02,di_luar_konteks-02,template_variasi,,sintetis
+Q0174,bisa kreja sama endorse?,di_luar_konteks,train,di_luar_konteks-02,di_luar_konteks-02,template_variasi,,sintetis
+Q0175,Bs kerja sama endorse?,di_luar_konteks,train,di_luar_konteks-02,di_luar_konteks-02,template_variasi,,sintetis
+Q0176,bs kerja sama endorse kak,di_luar_konteks,train,di_luar_konteks-02,di_luar_konteks-02,template_variasi,,sintetis
+Q0177,ka,di_luar_konteks,train,di_luar_konteks-03,di_luar_konteks-03,template_variasi,,sintetis
+Q0178,ka kak,di_luar_konteks,train,di_luar_konteks-03,di_luar_konteks-03,template_variasi,,sintetis
+Q0179,kak,di_luar_konteks,train,di_luar_konteks-03,di_luar_konteks-03,manual,,sintetis
+Q0180,mau tanya,di_luar_konteks,train,di_luar_konteks-06,di_luar_konteks-06,manual,,sintetis
+Q0181,Mau tanya min,di_luar_konteks,train,di_luar_konteks-06,di_luar_konteks-06,template_variasi,,sintetis
+Q0182,mau tnaya,di_luar_konteks,train,di_luar_konteks-06,di_luar_konteks-06,template_variasi,,sintetis
+Q0183,cuaca jambi hari ini gimana,di_luar_konteks,train,di_luar_konteks-09,di_luar_konteks-09,manual,,sintetis
+Q0184,cuaca jambi hari ini gimana kak,di_luar_konteks,train,di_luar_konteks-09,di_luar_konteks-09,template_variasi,,sintetis
+Q0185,cuaca jambi hari ini gimana min,di_luar_konteks,train,di_luar_konteks-09,di_luar_konteks-09,template_variasi,,sintetis
+Q0186,cuaca jambi hari ini gmn kak,di_luar_konteks,train,di_luar_konteks-09,di_luar_konteks-09,template_variasi,,sintetis
+Q0187,cuaca jambi hari ini gmn ya kak,di_luar_konteks,train,di_luar_konteks-09,di_luar_konteks-09,template_variasi,,sintetis
+Q0188,kak ownernya siapa namanya?,di_luar_konteks,train,di_luar_konteks-10,di_luar_konteks-10,manual,,sintetis
+Q0189,kak ownernya siapa namanya ya,di_luar_konteks,train,di_luar_konteks-10,di_luar_konteks-10,template_variasi,,sintetis
+Q0190,kak ownernya siapa namanya ya kak,di_luar_konteks,train,di_luar_konteks-10,di_luar_konteks-10,template_variasi,,sintetis
+Q0191,kak ownernya sipaa namanya min,di_luar_konteks,train,di_luar_konteks-10,di_luar_konteks-10,template_variasi,,sintetis
+Q0192,bisa pinjam uang?,di_luar_konteks,train,di_luar_konteks-11,di_luar_konteks-11,manual,,sintetis
+Q0193,bisa pinjam uang kak,di_luar_konteks,train,di_luar_konteks-11,di_luar_konteks-11,template_variasi,,sintetis
+Q0194,bs pinjam uang?,di_luar_konteks,train,di_luar_konteks-11,di_luar_konteks-11,template_variasi,,sintetis
+Q0195,Ada kelas bealjar nail art?,di_luar_konteks,train,di_luar_konteks-12,di_luar_konteks-12,template_variasi,,sintetis
+Q0196,ada kelas belajar nail art?,di_luar_konteks,train,di_luar_konteks-12,di_luar_konteks-12,manual,,sintetis
+Q0197,ada kelas belajar nail art min,di_luar_konteks,train,di_luar_konteks-12,di_luar_konteks-12,template_variasi,,sintetis
+Q0198,Ada kelas belajar nail art ya kak,di_luar_konteks,train,di_luar_konteks-12,di_luar_konteks-12,template_variasi,,sintetis
+Q0199,Ada kleas belajar nail art?,di_luar_konteks,train,di_luar_konteks-12,di_luar_konteks-12,template_variasi,,sintetis
+Q0200,nomor wa pribadi admin berapa,di_luar_konteks,train,di_luar_konteks-13,di_luar_konteks-13,manual,,sintetis
+Q0201,nomor wa pribadi admin berapa min,di_luar_konteks,train,di_luar_konteks-13,di_luar_konteks-13,template_variasi,,sintetis
+Q0202,nomor wa pribadi admin brapa,di_luar_konteks,train,di_luar_konteks-13,di_luar_konteks-13,template_variasi,,sintetis
+Q0203,nomor wa pribadi admin brapa kak,di_luar_konteks,train,di_luar_konteks-13,di_luar_konteks-13,template_variasi,,sintetis
+Q0204,nomor wa pribadi admin brp,di_luar_konteks,train,di_luar_konteks-13,di_luar_konteks-13,template_variasi,,sintetis
+Q0205,kamu robot ya?,di_luar_konteks,train,di_luar_konteks-14,di_luar_konteks-14,manual,,sintetis
+Q0206,kamu robot ya kak,di_luar_konteks,train,di_luar_konteks-14,di_luar_konteks-14,template_variasi,,sintetis
+Q0207,kamu robot ya min,di_luar_konteks,train,di_luar_konteks-14,di_luar_konteks-14,template_variasi,,sintetis
+Q0208,kamu roobt ya min,di_luar_konteks,train,di_luar_konteks-14,di_luar_konteks-14,template_variasi,,sintetis
+Q0209,rekomendasi salon rambut dong,di_luar_konteks,train,di_luar_konteks-15,di_luar_konteks-15,manual,,sintetis
+Q0210,rekomendasi salon rambut dong kak,di_luar_konteks,train,di_luar_konteks-15,di_luar_konteks-15,template_variasi,,sintetis
+Q0211,rekomendasi salon rambut dong min,di_luar_konteks,train,di_luar_konteks-15,di_luar_konteks-15,template_variasi,,sintetis
+Q0212,rekomendasi salon rambut dong ya kak,di_luar_konteks,train,di_luar_konteks-15,di_luar_konteks-15,template_variasi,,sintetis
+Q0213,REKOMENDASI SALON RAMBUT DONK,di_luar_konteks,train,di_luar_konteks-15,di_luar_konteks-15,template_variasi,,sintetis
+Q0214,tes,di_luar_konteks,train,di_luar_konteks-16,di_luar_konteks-16,manual,,sintetis
+Q0215,tes min,di_luar_konteks,train,di_luar_konteks-16,di_luar_konteks-16,template_variasi,,sintetis
+Q0216,tes ya,di_luar_konteks,train,di_luar_konteks-16,di_luar_konteks-16,template_variasi,,sintetis
+Q0217,tes ya kak,di_luar_konteks,train,di_luar_konteks-16,di_luar_konteks-16,template_variasi,,sintetis
+Q0218,p,di_luar_konteks,train,di_luar_konteks-17,di_luar_konteks-17,manual,,sintetis
+Q0219,P MIN,di_luar_konteks,train,di_luar_konteks-17,di_luar_konteks-17,template_variasi,,sintetis
+Q0220,P ya kak,di_luar_konteks,train,di_luar_konteks-17,di_luar_konteks-17,template_variasi,,sintetis
+Q0221,mau tanya dong ka penting,di_luar_konteks,train,di_luar_konteks-18,di_luar_konteks-18,template_variasi,,sintetis
+Q0222,mau tanya dong ka penting ya,di_luar_konteks,train,di_luar_konteks-18,di_luar_konteks-18,template_variasi,,sintetis
+Q0223,mau tanya dong ka penting ya kak,di_luar_konteks,train,di_luar_konteks-18,di_luar_konteks-18,template_variasi,,sintetis
+Q0224,mau tanya dong kak penting,di_luar_konteks,train,di_luar_konteks-18,di_luar_konteks-18,manual,,sintetis
+Q0225,mau tanya donk kak penting,di_luar_konteks,train,di_luar_konteks-18,di_luar_konteks-18,template_variasi,,sintetis
+Q0226,Mau tayna donk kak penting,di_luar_konteks,train,di_luar_konteks-18,di_luar_konteks-18,template_variasi,,sintetis
+Q0227,ini nomor siapa ya?,di_luar_konteks,train,di_luar_konteks-21,di_luar_konteks-21,manual,,sintetis
+Q0228,ini nomor siapa ya min,di_luar_konteks,train,di_luar_konteks-21,di_luar_konteks-21,template_variasi,,sintetis
+Q0229,ini nomor siapa ya ya,di_luar_konteks,train,di_luar_konteks-21,di_luar_konteks-21,template_variasi,,sintetis
+Q0230,ini nomor siapa ya ya kak,di_luar_konteks,train,di_luar_konteks-21,di_luar_konteks-21,template_variasi,,sintetis
+Q0231,kak tau tempat makan enak deket situ?,di_luar_konteks,train,di_luar_konteks-22,di_luar_konteks-22,manual,,sintetis
+Q0232,Kak tau tempat makan enak deket situ ya kak,di_luar_konteks,train,di_luar_konteks-22,di_luar_konteks-22,template_variasi,,sintetis
+Q0233,kakak tau tempat makan enak deket situ?,di_luar_konteks,train,di_luar_konteks-22,di_luar_konteks-22,template_variasi,,sintetis
+Q0234,Ada giveaway g ka?,di_luar_konteks,train,di_luar_konteks-24,di_luar_konteks-24,template_variasi,,sintetis
+Q0235,Ada giveaway ga ka?,di_luar_konteks,train,di_luar_konteks-24,di_luar_konteks-24,template_variasi,,sintetis
+Q0236,ada giveaway ga kak?,di_luar_konteks,train,di_luar_konteks-24,di_luar_konteks-24,manual,,sintetis
+Q0237,ada giveaway ga kak kak,di_luar_konteks,train,di_luar_konteks-24,di_luar_konteks-24,template_variasi,,sintetis
+Q0238,ada giveaway ga kak ya kak,di_luar_konteks,train,di_luar_konteks-24,di_luar_konteks-24,template_variasi,,sintetis
+Q0239,ka aku mau curhat,di_luar_konteks,train,di_luar_konteks-26,di_luar_konteks-26,template_variasi,,sintetis
+Q0240,ka aku mau curhat min,di_luar_konteks,train,di_luar_konteks-26,di_luar_konteks-26,template_variasi,,sintetis
+Q0241,kak aku mau curhat,di_luar_konteks,train,di_luar_konteks-26,di_luar_konteks-26,manual,,sintetis
+Q0242,Kakak aku mau curhat,di_luar_konteks,train,di_luar_konteks-26,di_luar_konteks-26,template_variasi,,sintetis
+Q0243,harga bensin naik ya,di_luar_konteks,train,di_luar_konteks-27,di_luar_konteks-27,manual,,sintetis
+Q0244,Harga bensin naik ya kak,di_luar_konteks,train,di_luar_konteks-27,di_luar_konteks-27,template_variasi,,sintetis
+Q0245,hrg bensin naik ya,di_luar_konteks,train,di_luar_konteks-27,di_luar_konteks-27,template_variasi,,sintetis
+Q0246,HRG BENSIN NAIK YA YA,di_luar_konteks,train,di_luar_konteks-27,di_luar_konteks-27,template_variasi,,sintetis
+Q0247,hrg bnesin naik ya,di_luar_konteks,train,di_luar_konteks-27,di_luar_konteks-27,template_variasi,,sintetis
+Q0248,kakak orang mana?,di_luar_konteks,train,di_luar_konteks-28,di_luar_konteks-28,manual,,sintetis
+Q0249,kakak orang mana kak,di_luar_konteks,train,di_luar_konteks-28,di_luar_konteks-28,template_variasi,,sintetis
+Q0250,kakak orang mana ya,di_luar_konteks,train,di_luar_konteks-28,di_luar_konteks-28,template_variasi,,sintetis
+Q0251,ada yang jual kuku palsu tempel?,di_luar_konteks,train,di_luar_konteks-30,di_luar_konteks-30,manual,,sintetis
+Q0252,ada yg jual kuku palsu tempel?,di_luar_konteks,train,di_luar_konteks-30,di_luar_konteks-30,template_variasi,,sintetis
+Q0253,ada yg jual kuku palsu tempel min,di_luar_konteks,train,di_luar_konteks-30,di_luar_konteks-30,template_variasi,,sintetis
+Q0254,Berapa lama nail repair,durasi,train,durasi-01,durasi-01,template_variasi,S14,sintetis
+Q0255,berapa lama pedicure?,durasi,train,durasi-01,durasi-01,template_variasi,S02,sintetis
+Q0256,berapa lama repair kuku?,durasi,train,durasi-01,durasi-01,manual,S14,sintetis
+Q0257,berapa lma sambung kuku + art min,durasi,train,durasi-01,durasi-01,template_variasi,S09,sintetis
+Q0258,"Halo kak, berapa lama chrome 🙏",durasi,train,durasi-01,durasi-01,template_variasi,S11,sintetis
+Q0259,Min brapa lma mani pedi ya,durasi,train,durasi-01,durasi-01,template_variasi,S03,sintetis
+Q0260,"permisi kak, berapa lama nail art full min",durasi,train,durasi-01,durasi-01,template_variasi,S06,sintetis
+Q0261,"Permisi kak, brp lama pedi?",durasi,train,durasi-01,durasi-01,template_variasi,S02,sintetis
+Q0262,COPOT GEL LMA GA KAK KAK,durasi,train,durasi-02,durasi-02,template_variasi,S12,sintetis
+Q0263,french lama ga kak kak?,durasi,train,durasi-02,durasi-02,template_variasi,S07,sintetis
+Q0264,Gel + art simple lama ga kak,durasi,train,durasi-02,durasi-02,template_variasi,S05,sintetis
+Q0265,"halo kak, lepas ext lma ga kakak dong",durasi,train,durasi-02,durasi-02,template_variasi,S13,sintetis
+Q0266,Paket pengantin lma nggak kak,durasi,train,durasi-02,durasi-02,template_variasi,S15,sintetis
+Q0267,Remove gel lama ga kakak?,durasi,train,durasi-02,durasi-02,template_variasi,S12,sintetis
+Q0268,repair kuku lama ga ka,durasi,train,durasi-02,durasi-02,template_variasi,S14,sintetis
+Q0269,sambung kuku + art lama ga kak?,durasi,train,durasi-02,durasi-02,manual,S09,sintetis
+Q0270,benerin kuku patah kira2 berapa jam,durasi,train,durasi-03,durasi-03,template_variasi,S14,sintetis
+Q0271,extension kira2 brp jam?,durasi,train,durasi-03,durasi-03,template_variasi,S08,sintetis
+Q0272,gel art dikit kira2 berapa jam,durasi,train,durasi-03,durasi-03,template_variasi,S05,sintetis
+Q0273,gel art simple kira2 brapa jam?,durasi,train,durasi-03,durasi-03,template_variasi,S05,sintetis
+Q0274,gel polish polos kira2 berapa jam?,durasi,train,durasi-03,durasi-03,manual,S04,sintetis
+Q0275,"halo kak, french kira2 berapa jam",durasi,train,durasi-03,durasi-03,template_variasi,S07,sintetis
+Q0276,"Kak mau tanya, copot extension kira2 berapa jam min",durasi,train,durasi-03,durasi-03,template_variasi,S13,sintetis
+Q0277,MIN OMBRE PINK KIRA2 BRAPA JAM?,durasi,train,durasi-03,durasi-03,template_variasi,S07,sintetis
+Q0278,pengerjaan french makan waktu brp lama?,durasi,train,durasi-04,durasi-04,template_variasi,S07,sintetis
+Q0279,pengerjaan gel art simple makan waktu brapa lma?,durasi,train,durasi-04,durasi-04,template_variasi,S05,sintetis
+Q0280,Pengerjaan lepas ext makan waktu brapa lama,durasi,train,durasi-04,durasi-04,template_variasi,S13,sintetis
+Q0281,pengerjaan nail extension makan waktu berapa lama?,durasi,train,durasi-04,durasi-04,manual,S08,sintetis
+Q0282,pengerjaan refill extension makan waktu berapa lama,durasi,train,durasi-04,durasi-04,template_variasi,S10,sintetis
+Q0283,pengerjaan refill makan waktu berapa lma?,durasi,train,durasi-04,durasi-04,template_variasi,S10,sintetis
+Q0284,pengerjaan sambung kuku + art makan waktu berapa lama 🙏,durasi,train,durasi-04,durasi-04,template_variasi,S09,sintetis
+Q0285,"permisi kak, pengerjaan repair kuku makan waktu berapa lama",durasi,train,durasi-04,durasi-04,template_variasi,S14,sintetis
+Q0286,1 jam cukup g buat soft gel extension 🙏,durasi,train,durasi-07,durasi-07,template_variasi,S08,sintetis
+Q0287,1 jam cukup ga buat lepas ext?,durasi,train,durasi-07,durasi-07,manual,S13,sintetis
+Q0288,1 jam cukup ga buat lepas gel?,durasi,train,durasi-07,durasi-07,template_variasi,S12,sintetis
+Q0289,1 jam cukup ga buat nail extension?,durasi,train,durasi-07,durasi-07,template_variasi,S08,sintetis
+Q0290,1 jam cukup gak buat paket bridal?,durasi,train,durasi-07,durasi-07,template_variasi,S15,sintetis
+Q0291,"kak mau tanya, 1 jam cukup ga buat remove gel?",durasi,train,durasi-07,durasi-07,template_variasi,S12,sintetis
+Q0292,"kak numpang tanya, 1 jam cukup ga buat ombre 🙏",durasi,train,durasi-07,durasi-07,template_variasi,S07,sintetis
+Q0293,"Maaf kak, 1 jam cukup ga buat sambung kuku + art min",durasi,train,durasi-07,durasi-07,template_variasi,S09,sintetis
+Q0294,estiamsi waktu gel polish berapa menit?,durasi,train,durasi-08,durasi-08,template_variasi,S04,sintetis
+Q0295,estimasi waktu benerin kuku patah brp menit dong,durasi,train,durasi-08,durasi-08,template_variasi,S14,sintetis
+Q0296,estimasi waktu copot gel berapa menit dong kak,durasi,train,durasi-08,durasi-08,template_variasi,S12,sintetis
+Q0297,estimasi waktu full art brapa menit ya kak,durasi,train,durasi-08,durasi-08,template_variasi,S06,sintetis
+Q0298,estimasi waktu paket bridal brp menit kak,durasi,train,durasi-08,durasi-08,template_variasi,S15,sintetis
+Q0299,estimasi waktu paket pengantin berapa menit?,durasi,train,durasi-08,durasi-08,manual,S15,sintetis
+Q0300,kak estimasi waktu full art berapa menit,durasi,train,durasi-08,durasi-08,template_variasi,S06,sintetis
+Q0301,"kak numpang tanya, estimasi waktu ombre pink brp menit",durasi,train,durasi-08,durasi-08,template_variasi,S07,sintetis
+Q0302,"hai kak saya cuma punya waktu 1 jam, keburu ext",durasi,train,durasi-09,durasi-09,template_variasi,S08,sintetis
+Q0303,"hai kak saya cuma punya waktu 1 jam, keburu manicure?",durasi,train,durasi-09,durasi-09,template_variasi,S01,sintetis
+Q0304,"maaf kak, saya cuma punya waktu 1 jam, keburu nail art simple?",durasi,train,durasi-09,durasi-09,template_variasi,S05,sintetis
+Q0305,"min saya cuma punya waktu 1 jam, keburu gelpolish",durasi,train,durasi-09,durasi-09,template_variasi,S04,sintetis
+Q0306,"min saya cuma punya waktu 1 jam, keburu paket bridal?",durasi,train,durasi-09,durasi-09,template_variasi,S15,sintetis
+Q0307,"saya cuma punya waktu 1 jam, keburu pedicure basic?",durasi,train,durasi-09,durasi-09,manual,S02,sintetis
+Q0308,"Saya cuma punya waktu 1 jam, keburu refill ext dong kak",durasi,train,durasi-09,durasi-09,template_variasi,S10,sintetis
+Q0309,"saya cuma punya waktu 1 jam, keburu sambung kuku + art ya kak",durasi,train,durasi-09,durasi-09,template_variasi,S09,sintetis
+Q0310,kak lma pengerjaan remove gel berapa menit,durasi,train,durasi-11,durasi-11,template_variasi,,sintetis
+Q0311,"kak mau tanya, lma pengerjaan remove gel berapa menit",durasi,train,durasi-11,durasi-11,template_variasi,,sintetis
+Q0312,lama pengerjaan remove gel berapa menit,durasi,train,durasi-11,durasi-11,manual,,sintetis
+Q0313,lama pengerjaan remove gel berapa menit dong,durasi,train,durasi-11,durasi-11,template_variasi,,sintetis
+Q0314,lma pengerjaan remove gel berapa menit,durasi,train,durasi-11,durasi-11,template_variasi,,sintetis
+Q0315,lma pengerjaan remove gel brapa menit,durasi,train,durasi-11,durasi-11,template_variasi,,sintetis
+Q0316,"halo kak, kalau desain rumit jadi lebih lma ga",durasi,train,durasi-12,durasi-12,template_variasi,,sintetis
+Q0317,kalau desain rumit jadi lebih lama ga?,durasi,train,durasi-12,durasi-12,manual,,sintetis
+Q0318,kalau desain rumit jadi lebih lma ga,durasi,train,durasi-12,durasi-12,template_variasi,,sintetis
+Q0319,kalo desain rumit jadi lebih lama g?,durasi,train,durasi-12,durasi-12,template_variasi,,sintetis
+Q0320,"maaf kak, kalau desain rumit jadi lebih lama g ya",durasi,train,durasi-12,durasi-12,template_variasi,,sintetis
+Q0321,"maaf kak, kalo desain rumit jadi lebih lama ga?",durasi,train,durasi-12,durasi-12,template_variasi,,sintetis
+Q0322,min kalau desain rumit jadi lebih lma ga?,durasi,train,durasi-12,durasi-12,template_variasi,,sintetis
+Q0323,benerin kuku patah sejam selesai dong,durasi,train,durasi-13,durasi-13,template_variasi,S14,sintetis
+Q0324,cateye sejam selesai?,durasi,train,durasi-13,durasi-13,template_variasi,S11,sintetis
+Q0325,gelpolish sejam selesai dong,durasi,train,durasi-13,durasi-13,template_variasi,S04,sintetis
+Q0326,"kak numpang tanya, kuku buat wisuda sejam selesai 🙏",durasi,train,durasi-13,durasi-13,template_variasi,S15,sintetis
+Q0327,"kak numpang tanya, magnet sejam selesai dong",durasi,train,durasi-13,durasi-13,template_variasi,S11,sintetis
+Q0328,nail extension sejam selesai ya,durasi,train,durasi-13,durasi-13,template_variasi,S08,sintetis
+Q0329,ombre sejam selesai?,durasi,train,durasi-13,durasi-13,manual,S07,sintetis
+Q0330,remove extension sejam selesai?,durasi,train,durasi-13,durasi-13,template_variasi,S13,sintetis
+Q0331,berapa menit sih chrome,durasi,train,durasi-14,durasi-14,template_variasi,S11,sintetis
+Q0332,berapa menit sih french,durasi,train,durasi-14,durasi-14,template_variasi,S07,sintetis
+Q0333,berapa menit sih lepas gel,durasi,train,durasi-14,durasi-14,manual,S12,sintetis
+Q0334,BERAPA MENIT SIH LEPAS GEL DONG KAK,durasi,train,durasi-14,durasi-14,template_variasi,S12,sintetis
+Q0335,berapa menit sih manicure pedicure dong kak,durasi,train,durasi-14,durasi-14,template_variasi,S03,sintetis
+Q0336,hai kak brp menit sih extension nail art kak?,durasi,train,durasi-14,durasi-14,template_variasi,S09,sintetis
+Q0337,"kak mau tanya, berapa menit sih sambung kuku + art",durasi,train,durasi-14,durasi-14,template_variasi,S09,sintetis
+Q0338,"maaf kak, berapa menit sih remove gel kak",durasi,train,durasi-14,durasi-14,template_variasi,S12,sintetis
+Q0339,berapa harga manicure basic?,harga,train,harga-01,harga-01,template_variasi,S01,sintetis
+Q0340,berapa harga pedi?,harga,train,harga-01,harga-01,manual,S02,sintetis
+Q0341,berapa harga sambung kuku + art?,harga,train,harga-01,harga-01,template_variasi,S09,sintetis
+Q0342,berapa hrg copot gel?,harga,train,harga-01,harga-01,template_variasi,S12,sintetis
+Q0343,berapa hrg sambung kuku + art?,harga,train,harga-01,harga-01,template_variasi,S09,sintetis
+Q0344,brapa harga mani basic?,harga,train,harga-01,harga-01,template_variasi,S01,sintetis
+Q0345,BRP HRG KUKU BUAT WISUDA?,harga,train,harga-01,harga-01,template_variasi,S15,sintetis
+Q0346,min berapa harga gel + art simple,harga,train,harga-01,harga-01,template_variasi,S05,sintetis
+Q0347,harga cat eye berapa ya?,harga,train,harga-02,harga-02,manual,S11,sintetis
+Q0348,harga cateye berapa ya?,harga,train,harga-02,harga-02,template_variasi,S11,sintetis
+Q0349,hrg paket wisuda berapa ya dong,harga,train,harga-02,harga-02,template_variasi,S15,sintetis
+Q0350,hrg remove extension bearpa ya?,harga,train,harga-02,harga-02,template_variasi,S13,sintetis
+Q0351,Hrg soft gel extension berapa ya kak?,harga,train,harga-02,harga-02,template_variasi,S08,sintetis
+Q0352,kak harga extension nail art brp ya 🙏,harga,train,harga-02,harga-02,template_variasi,S09,sintetis
+Q0353,"maaf kak, harga ext berapa ya",harga,train,harga-02,harga-02,template_variasi,S08,sintetis
+Q0354,"permisi kak, harga gelpolish brapa ya kak",harga,train,harga-02,harga-02,template_variasi,S04,sintetis
+Q0355,kiasran hrg manicure biasa brp 🙏,harga,train,harga-04,harga-04,template_variasi,S01,sintetis
+Q0356,kisaran harga paket pengantin berapa?,harga,train,harga-04,harga-04,manual,S15,sintetis
+Q0357,kisaran hrg cateye berapa?,harga,train,harga-04,harga-04,template_variasi,S11,sintetis
+Q0358,kisaran hrg gel art simple berapa?,harga,train,harga-04,harga-04,template_variasi,S05,sintetis
+Q0359,kisaran hrg kuku buat wisuda berapa,harga,train,harga-04,harga-04,template_variasi,S15,sintetis
+Q0360,Kisaran hrg pedi berapa?,harga,train,harga-04,harga-04,template_variasi,S02,sintetis
+Q0361,"maaf kak, kisaran hrg copot gel berapa ya",harga,train,harga-04,harga-04,template_variasi,S12,sintetis
+Q0362,"Permisi kak, kisaran harga pedicure basic brp",harga,train,harga-04,harga-04,template_variasi,S02,sintetis
+Q0363,boleh minta daftar harga?,harga,train,harga-06,harga-06,manual,,sintetis
+Q0364,boleh minta daftar hrg?,harga,train,harga-06,harga-06,template_variasi,,sintetis
+Q0365,"halo kak, boleh minta daftar harga??",harga,train,harga-06,harga-06,template_variasi,,sintetis
+Q0366,"kak mau tanya, boleh minta daftar harga",harga,train,harga-06,harga-06,template_variasi,,sintetis
+Q0367,min boleh minta dafatr hrg?,harga,train,harga-06,harga-06,template_variasi,,sintetis
+Q0368,"permisi kak, boleh minta daftar harga?",harga,train,harga-06,harga-06,template_variasi,,sintetis
+Q0369,benerin kuku patah mulai dari berapa,harga,train,harga-07,harga-07,template_variasi,S14,sintetis
+Q0370,gel art full mulai dari berapa?,harga,train,harga-07,harga-07,manual,S06,sintetis
+Q0371,gel art simple mulai dari berapa?,harga,train,harga-07,harga-07,template_variasi,S05,sintetis
+Q0372,"Kak mau tanya, mani pedi mulai dari brapa?",harga,train,harga-07,harga-07,template_variasi,S03,sintetis
+Q0373,"kak numpang tanya, ext mulai dari brapa dong",harga,train,harga-07,harga-07,template_variasi,S08,sintetis
+Q0374,mani pedi mulai dari berapa?,harga,train,harga-07,harga-07,template_variasi,S03,sintetis
+Q0375,soft gel extension mulai dari brapa,harga,train,harga-07,harga-07,template_variasi,S08,sintetis
+Q0376,"halo kak, kalo remove gel plus remove gel jadi berapa?",harga,train,harga-08,harga-08,template_variasi,S12,sintetis
+Q0377,kalau manicure biasa plus remove gel jadi berapa?,harga,train,harga-08,harga-08,template_variasi,S01,sintetis
+Q0378,Kalau paket pengantin plus remove gel jadi brp?,harga,train,harga-08,harga-08,template_variasi,S15,sintetis
+Q0379,kalau paket wisuda plus remove gel jadi berapa?,harga,train,harga-08,harga-08,manual,S15,sintetis
+Q0380,kalau pedicure plus remove gel jadi berapa dong,harga,train,harga-08,harga-08,template_variasi,S02,sintetis
+Q0381,Kalau refill extension plus remove gel jadi berapa?,harga,train,harga-08,harga-08,template_variasi,S10,sintetis
+Q0382,klo ext + art plus remove gel jadi brp,harga,train,harga-08,harga-08,template_variasi,S09,sintetis
+Q0383,Klo refill extension plus reomve gel jadi berapa?,harga,train,harga-08,harga-08,template_variasi,S10,sintetis
+Q0384,ada harga promo buat extension?,harga,train,harga-09,harga-09,template_variasi,S08,sintetis
+Q0385,ada harga promo buat pedicure biasa?,harga,train,harga-09,harga-09,manual,S02,sintetis
+Q0386,Ada harga promo buat repair kuku?,harga,train,harga-09,harga-09,template_variasi,S14,sintetis
+Q0387,ada hrg promo buat sambung kuku + art?,harga,train,harga-09,harga-09,template_variasi,S09,sintetis
+Q0388,"Halo kak, ada harga promo buat mani basic ya",harga,train,harga-09,harga-09,template_variasi,S01,sintetis
+Q0389,"halo kak, ada harga promo buat repair kuku?",harga,train,harga-09,harga-09,template_variasi,S14,sintetis
+Q0390,kak ada harga promo buat ext + art kak,harga,train,harga-09,harga-09,template_variasi,S09,sintetis
+Q0391,kak ada harga promo buat extension?,harga,train,harga-09,harga-09,template_variasi,S08,sintetis
+Q0392,"halo kak, harga paling murah layanan apa ya kak?",harga,train,harga-10,harga-10,template_variasi,,sintetis
+Q0393,harga paling murah layanan apa ya?,harga,train,harga-10,harga-10,manual,,sintetis
+Q0394,Harga paling murah layanan apa ya ya,harga,train,harga-10,harga-10,template_variasi,,sintetis
+Q0395,harga paling murah layanan apa ya ya kak,harga,train,harga-10,harga-10,template_variasi,,sintetis
+Q0396,kak harga paling murah layanan apa ya?,harga,train,harga-10,harga-10,template_variasi,,sintetis
+Q0397,"kak mau tanya, harga paling murah layanan apa ya kak?",harga,train,harga-10,harga-10,template_variasi,,sintetis
+Q0398,"maaf kak, hrg paling murah layanan apa ya kak?",harga,train,harga-10,harga-10,template_variasi,,sintetis
+Q0399,hai kak tarif extension nail art skrg brapa kak??,harga,train,harga-13,harga-13,template_variasi,S09,sintetis
+Q0400,"kak numpang tanya, tarif refill ext skrg berapa kak",harga,train,harga-13,harga-13,template_variasi,S10,sintetis
+Q0401,kak tarif full art sekarang berapa kakak,harga,train,harga-13,harga-13,template_variasi,S06,sintetis
+Q0402,Min tarif mani basic sekarang berapa ka,harga,train,harga-13,harga-13,template_variasi,S01,sintetis
+Q0403,"permisi kak, tarif ombre sekarang berapa kak",harga,train,harga-13,harga-13,template_variasi,S07,sintetis
+Q0404,"permisi kak, tarif remove extension sekarang brapa kak dong kak",harga,train,harga-13,harga-13,template_variasi,S13,sintetis
+Q0405,tarif mani basic sekarang berapa kak,harga,train,harga-13,harga-13,manual,S01,sintetis
+Q0406,tarif paket wisuda sekarang berapa kak,harga,train,harga-13,harga-13,template_variasi,S15,sintetis
+Q0407,art full set di sini mahal ga kak?,harga,train,harga-15,harga-15,manual,S06,sintetis
+Q0408,cat eye di sini mahal ga ka dong kak,harga,train,harga-15,harga-15,template_variasi,S11,sintetis
+Q0409,extension di sini mahal ga kak?,harga,train,harga-15,harga-15,template_variasi,S08,sintetis
+Q0410,HAI KAK CHROME DI SINI MAHAL NGGAK KAKAK?,harga,train,harga-15,harga-15,template_variasi,S11,sintetis
+Q0411,"Halo kak, extension nail art di sini mahal ga kak?",harga,train,harga-15,harga-15,template_variasi,S09,sintetis
+Q0412,"kak numpang tanya, gelpolish di sini mahal ga kak?",harga,train,harga-15,harga-15,template_variasi,S04,sintetis
+Q0413,kuku buat wisuda di sini mahal ga kakak?,harga,train,harga-15,harga-15,template_variasi,S15,sintetis
+Q0414,Remove gel di sini mahal gak kak?,harga,train,harga-15,harga-15,template_variasi,S12,sintetis
+Q0415,hai kak ttoal sambung kuku sama nail art full berapa ya,harga,train,harga-16,harga-16,template_variasi,S08,sintetis
+Q0416,"kak mau tanya, total perbaikan kuku sama nail art full berapa",harga,train,harga-16,harga-16,template_variasi,S14,sintetis
+Q0417,"kak numpang tanya, total pedicure biasa sama nail art full berapa kak",harga,train,harga-16,harga-16,template_variasi,S02,sintetis
+Q0418,kak total manicure basic sama nail art full berapa,harga,train,harga-16,harga-16,template_variasi,S01,sintetis
+Q0419,"permisi kak, total gel polish sama nail art full berapa",harga,train,harga-16,harga-16,template_variasi,S04,sintetis
+Q0420,total cateye sama nail art full berapa,harga,train,harga-16,harga-16,manual,S11,sintetis
+Q0421,total ext sama nail art full brapa,harga,train,harga-16,harga-16,template_variasi,S08,sintetis
+Q0422,total nail extension sama nail art full berapa??,harga,train,harga-16,harga-16,template_variasi,S08,sintetis
+Q0423,berapa ongkos copot extension,harga,train,harga-17,harga-17,manual,S13,sintetis
+Q0424,berapa ongkos paket pengantin,harga,train,harga-17,harga-17,template_variasi,S15,sintetis
+Q0425,brapa onkgos magnet,harga,train,harga-17,harga-17,template_variasi,S11,sintetis
+Q0426,brp ongkos ext + art,harga,train,harga-17,harga-17,template_variasi,S09,sintetis
+Q0427,brp ongkos repair kuku kak,harga,train,harga-17,harga-17,template_variasi,S14,sintetis
+Q0428,"halo kak, berapa ongkos cat eye",harga,train,harga-17,harga-17,template_variasi,S11,sintetis
+Q0429,kak berapa ongkos ombre,harga,train,harga-17,harga-17,template_variasi,S07,sintetis
+Q0430,"Permisi kak, brp ongkos manicure pedicure",harga,train,harga-17,harga-17,template_variasi,S03,sintetis
+Q0431,hai kak hrg charm 3D tambah brapa?,harga,train,harga-18,harga-18,template_variasi,,sintetis
+Q0432,"halo kak, hrg charm 3D tambah berapa min",harga,train,harga-18,harga-18,template_variasi,,sintetis
+Q0433,harga charm 3D tambah berapa?,harga,train,harga-18,harga-18,manual,,sintetis
+Q0434,hrg charm 3D tambah brp,harga,train,harga-18,harga-18,template_variasi,,sintetis
+Q0435,"Maaf kak, harga charm 3D tambah brp ya",harga,train,harga-18,harga-18,template_variasi,,sintetis
+Q0436,"Permisi kak, harga charm 3D tambah brapa?",harga,train,harga-18,harga-18,template_variasi,,sintetis
+Q0437,budget 150 ribu dapet apa aja?,harga,train,harga-20,harga-20,manual,,sintetis
+Q0438,budget 150 ribu dapet apa aja kak?,harga,train,harga-20,harga-20,template_variasi,,sintetis
+Q0439,HAI KAK BUDGET 150 RIBU DAPET APA AJA,harga,train,harga-20,harga-20,template_variasi,,sintetis
+Q0440,kak budget 150 ribu dapet apa aja?,harga,train,harga-20,harga-20,template_variasi,,sintetis
+Q0441,buka jam berapa ka??,jam_operasional,train,jam_operasional-01,jam_operasional-01,template_variasi,,sintetis
+Q0442,buka jam berapa kak?,jam_operasional,train,jam_operasional-01,jam_operasional-01,manual,,sintetis
+Q0443,buka jam berapa kak ya,jam_operasional,train,jam_operasional-01,jam_operasional-01,template_variasi,,sintetis
+Q0444,buka jam brp kakak?,jam_operasional,train,jam_operasional-01,jam_operasional-01,template_variasi,,sintetis
+Q0445,kak buka jam brapa kak??,jam_operasional,train,jam_operasional-01,jam_operasional-01,template_variasi,,sintetis
+Q0446,"kak mau tanya, buka jam brapa ka?",jam_operasional,train,jam_operasional-01,jam_operasional-01,template_variasi,,sintetis
+Q0447,"halo kak, rabu buka ga??",jam_operasional,train,jam_operasional-03,jam_operasional-03,template_variasi,,sintetis
+Q0448,jumat buka ga 🙏,jam_operasional,train,jam_operasional-03,jam_operasional-03,template_variasi,,sintetis
+Q0449,"kak numpang tanya, sabtu buka ga?",jam_operasional,train,jam_operasional-03,jam_operasional-03,template_variasi,,sintetis
+Q0450,migngu buka g?,jam_operasional,train,jam_operasional-03,jam_operasional-03,template_variasi,,sintetis
+Q0451,Selasa buka g?,jam_operasional,train,jam_operasional-03,jam_operasional-03,template_variasi,,sintetis
+Q0452,selasa buka ga?,jam_operasional,train,jam_operasional-03,jam_operasional-03,manual,,sintetis
+Q0453,senin buka ga?,jam_operasional,train,jam_operasional-03,jam_operasional-03,template_variasi,,sintetis
+Q0454,jam operasional nya kapan aja?,jam_operasional,train,jam_operasional-05,jam_operasional-05,manual,,sintetis
+Q0455,jam operasional nya kapan aja min,jam_operasional,train,jam_operasional-05,jam_operasional-05,template_variasi,,sintetis
+Q0456,Kak jam operasional nya kapan aja kak?,jam_operasional,train,jam_operasional-05,jam_operasional-05,template_variasi,,sintetis
+Q0457,min jam operasional nya kapan aja?,jam_operasional,train,jam_operasional-05,jam_operasional-05,template_variasi,,sintetis
+Q0458,hai kak istirahat jam berapa kak?,jam_operasional,train,jam_operasional-08,jam_operasional-08,template_variasi,,sintetis
+Q0459,"halo kak, istirahat jam berapa kak?",jam_operasional,train,jam_operasional-08,jam_operasional-08,template_variasi,,sintetis
+Q0460,istirahat jam berapa kak?,jam_operasional,train,jam_operasional-08,jam_operasional-08,manual,,sintetis
+Q0461,istirahat jam brapa kak?,jam_operasional,train,jam_operasional-08,jam_operasional-08,template_variasi,,sintetis
+Q0462,istirahat jam brapa kak min,jam_operasional,train,jam_operasional-08,jam_operasional-08,template_variasi,,sintetis
+Q0463,kak istirahat jam brapa ka?,jam_operasional,train,jam_operasional-08,jam_operasional-08,template_variasi,,sintetis
+Q0464,"permisi kak, istirahat jam berapa kak?",jam_operasional,train,jam_operasional-08,jam_operasional-08,template_variasi,,sintetis
+Q0465,"Kak numpang tanya, pas tanggal merah buka ga",jam_operasional,train,jam_operasional-09,jam_operasional-09,template_variasi,,sintetis
+Q0466,pas tanggal merah buka ga?,jam_operasional,train,jam_operasional-09,jam_operasional-09,manual,,sintetis
+Q0467,pas tanggal merah buka ga ya kak,jam_operasional,train,jam_operasional-09,jam_operasional-09,template_variasi,,sintetis
+Q0468,pas tanggal merah buka gak dong,jam_operasional,train,jam_operasional-09,jam_operasional-09,template_variasi,,sintetis
+Q0469,Pas tanggal merah buka nggak?,jam_operasional,train,jam_operasional-09,jam_operasional-09,template_variasi,,sintetis
+Q0470,min natal sama tahun baru buka 🙏,jam_operasional,train,jam_operasional-10,jam_operasional-10,template_variasi,,sintetis
+Q0471,natal sama tahun baru buka?,jam_operasional,train,jam_operasional-10,jam_operasional-10,manual,,sintetis
+Q0472,natal sama tahun baru buka dong,jam_operasional,train,jam_operasional-10,jam_operasional-10,template_variasi,,sintetis
+Q0473,ntaal sama tahun baru buka?,jam_operasional,train,jam_operasional-10,jam_operasional-10,template_variasi,,sintetis
+Q0474,HAI KAK SABTU BUKA SAMPAI JAM BERAPA KAK,jam_operasional,train,jam_operasional-12,jam_operasional-12,template_variasi,,sintetis
+Q0475,Kak kmais buka sampai jam brp?,jam_operasional,train,jam_operasional-12,jam_operasional-12,template_variasi,,sintetis
+Q0476,"kak numpang tanya, selasa buka sampai jam brp 🙏",jam_operasional,train,jam_operasional-12,jam_operasional-12,template_variasi,,sintetis
+Q0477,kamis buka sampai jam brapa min,jam_operasional,train,jam_operasional-12,jam_operasional-12,template_variasi,,sintetis
+Q0478,"maaf kak, jumat buka sampai jam berapa min",jam_operasional,train,jam_operasional-12,jam_operasional-12,template_variasi,,sintetis
+Q0479,min kamis buka samapi jam berapa ya kak,jam_operasional,train,jam_operasional-12,jam_operasional-12,template_variasi,,sintetis
+Q0480,rabu buka sampai jam berapa?,jam_operasional,train,jam_operasional-12,jam_operasional-12,manual,,sintetis
+Q0481,weekend buka sampai jam berapa?,jam_operasional,train,jam_operasional-12,jam_operasional-12,template_variasi,,sintetis
+Q0482,"kak mau tanya, sekarang lagi buka?",jam_operasional,train,jam_operasional-13,jam_operasional-13,template_variasi,,sintetis
+Q0483,"Kak numpang tanya, sekarang lagi buka?",jam_operasional,train,jam_operasional-13,jam_operasional-13,template_variasi,,sintetis
+Q0484,"maaf kak, sekarang lagi buka 🙏",jam_operasional,train,jam_operasional-13,jam_operasional-13,template_variasi,,sintetis
+Q0485,sekarang lagi buka?,jam_operasional,train,jam_operasional-13,jam_operasional-13,manual,,sintetis
+Q0486,sekarang lagi buka dong kak,jam_operasional,train,jam_operasional-13,jam_operasional-13,template_variasi,,sintetis
+Q0487,skrg lagi buka 🙏,jam_operasional,train,jam_operasional-13,jam_operasional-13,template_variasi,,sintetis
+Q0488,"kak numpang tanya, lebaran tutup brp hari ya kak",jam_operasional,train,jam_operasional-14,jam_operasional-14,template_variasi,,sintetis
+Q0489,lebaarn tutup brapa hari?,jam_operasional,train,jam_operasional-14,jam_operasional-14,template_variasi,,sintetis
+Q0490,lebaran tutup berapa hari?,jam_operasional,train,jam_operasional-14,jam_operasional-14,manual,,sintetis
+Q0491,lebaran tutup berapa hari dong,jam_operasional,train,jam_operasional-14,jam_operasional-14,template_variasi,,sintetis
+Q0492,"maaf kak, lebaran tutup berapa hari?",jam_operasional,train,jam_operasional-14,jam_operasional-14,template_variasi,,sintetis
+Q0493,"permisi kak, lebaran tutup brp hari?",jam_operasional,train,jam_operasional-14,jam_operasional-14,template_variasi,,sintetis
+Q0494,"halo kak, jam 7 malam masih buka min",jam_operasional,train,jam_operasional-15,jam_operasional-15,template_variasi,,sintetis
+Q0495,jam 7 malam masih buka?,jam_operasional,train,jam_operasional-15,jam_operasional-15,manual,,sintetis
+Q0496,jam 7 malam masih buka ya,jam_operasional,train,jam_operasional-15,jam_operasional-15,template_variasi,,sintetis
+Q0497,"kak mau tanya, jam 7 malam masih buka?",jam_operasional,train,jam_operasional-15,jam_operasional-15,template_variasi,,sintetis
+Q0498,"kak numpang tanya, jam 7 malam masih buka?",jam_operasional,train,jam_operasional-15,jam_operasional-15,template_variasi,,sintetis
+Q0499,min jam 7 malam masih buka??,jam_operasional,train,jam_operasional-15,jam_operasional-15,template_variasi,,sintetis
+Q0500,Min jam 7 malam masih buka ya kak,jam_operasional,train,jam_operasional-15,jam_operasional-15,template_variasi,,sintetis
+Q0501,"halo kak, sabtu tutup jam berapa dong",jam_operasional,train,jam_operasional-16,jam_operasional-16,template_variasi,,sintetis
+Q0502,"maaf kak, sabtu tutup jam brapa",jam_operasional,train,jam_operasional-16,jam_operasional-16,template_variasi,,sintetis
+Q0503,sabtu tutup jam berapa,jam_operasional,train,jam_operasional-16,jam_operasional-16,manual,,sintetis
+Q0504,sabtu tutup jam brapa dong kak,jam_operasional,train,jam_operasional-16,jam_operasional-16,template_variasi,,sintetis
+Q0505,sabtu tutup jam brp,jam_operasional,train,jam_operasional-16,jam_operasional-16,template_variasi,,sintetis
+Q0506,sabtu tutup jam brp dong,jam_operasional,train,jam_operasional-16,jam_operasional-16,template_variasi,,sintetis
+Q0507,hai kak studio libur hari apa,jam_operasional,train,jam_operasional-17,jam_operasional-17,template_variasi,,sintetis
+Q0508,stduio libur hari apa?,jam_operasional,train,jam_operasional-17,jam_operasional-17,template_variasi,,sintetis
+Q0509,studio libur hari apa?,jam_operasional,train,jam_operasional-17,jam_operasional-17,manual,,sintetis
+Q0510,studio libur hari apa min,jam_operasional,train,jam_operasional-17,jam_operasional-17,template_variasi,,sintetis
+Q0511,hai kak layanan nya apa aja ka,layanan_desain,train,layanan_desain-01,layanan_desain-01,template_variasi,,sintetis
+Q0512,"kak mau tanya, layaann nya apa aja ka?",layanan_desain,train,layanan_desain-01,layanan_desain-01,template_variasi,,sintetis
+Q0513,"kak mau tanya, layanan nya apa aja kak?",layanan_desain,train,layanan_desain-01,layanan_desain-01,template_variasi,,sintetis
+Q0514,layanan nya apa aja ka?,layanan_desain,train,layanan_desain-01,layanan_desain-01,template_variasi,,sintetis
+Q0515,layanan nya apa aja kak?,layanan_desain,train,layanan_desain-01,layanan_desain-01,manual,,sintetis
+Q0516,layanan nya apa aja kakak?,layanan_desain,train,layanan_desain-01,layanan_desain-01,template_variasi,,sintetis
+Q0517,"maaf kak, layanan nya apa aja ka",layanan_desain,train,layanan_desain-01,layanan_desain-01,template_variasi,,sintetis
+Q0518,bisa full art nggak,layanan_desain,train,layanan_desain-02,layanan_desain-02,template_variasi,S06,sintetis
+Q0519,bisa gel art simple ga?,layanan_desain,train,layanan_desain-02,layanan_desain-02,template_variasi,S05,sintetis
+Q0520,bisa paket wisuda ga?,layanan_desain,train,layanan_desain-02,layanan_desain-02,manual,S15,sintetis
+Q0521,bisa pedicure basic ga?,layanan_desain,train,layanan_desain-02,layanan_desain-02,template_variasi,S02,sintetis
+Q0522,Bisa remove gel ga dong kak,layanan_desain,train,layanan_desain-02,layanan_desain-02,template_variasi,S12,sintetis
+Q0523,bs gel art simple nggak?,layanan_desain,train,layanan_desain-02,layanan_desain-02,template_variasi,S05,sintetis
+Q0524,bs pedi ga ya kak,layanan_desain,train,layanan_desain-02,layanan_desain-02,template_variasi,S02,sintetis
+Q0525,Hai kak bisa french tip g?,layanan_desain,train,layanan_desain-02,layanan_desain-02,template_variasi,S07,sintetis
+Q0526,bisa bikin desain karakter?,layanan_desain,train,layanan_desain-04,layanan_desain-04,manual,,sintetis
+Q0527,bs bikin desain karakter,layanan_desain,train,layanan_desain-04,layanan_desain-04,template_variasi,,sintetis
+Q0528,hai kak bisa bikin desain karakter?,layanan_desain,train,layanan_desain-04,layanan_desain-04,template_variasi,,sintetis
+Q0529,"Kak mau tanya, bisa bikin desain karakter min",layanan_desain,train,layanan_desain-04,layanan_desain-04,template_variasi,,sintetis
+Q0530,"kak numpang tanya, bisa bikin desain karakter??",layanan_desain,train,layanan_desain-04,layanan_desain-04,template_variasi,,sintetis
+Q0531,"maaf kak, bisa bikin desain karakter?",layanan_desain,train,layanan_desain-04,layanan_desain-04,template_variasi,,sintetis
+Q0532,"maaf kak, bisa bikin dseain karakter?",layanan_desain,train,layanan_desain-04,layanan_desain-04,template_variasi,,sintetis
+Q0533,ada katalog desain nail art?,layanan_desain,train,layanan_desain-06,layanan_desain-06,manual,,sintetis
+Q0534,"halo kak, ada katalog desain nail art kak?",layanan_desain,train,layanan_desain-06,layanan_desain-06,template_variasi,,sintetis
+Q0535,KAK ADA KATALOG DESAIN NAIL ART?,layanan_desain,train,layanan_desain-06,layanan_desain-06,template_variasi,,sintetis
+Q0536,"KAK MAU TANYA, ADA KATALOG DESAIN NAIL ART?",layanan_desain,train,layanan_desain-06,layanan_desain-06,template_variasi,,sintetis
+Q0537,"maaf kak, ada katalog desain nail art?",layanan_desain,train,layanan_desain-06,layanan_desain-06,template_variasi,,sintetis
+Q0538,"permisi kak, ada katalog desain nail art?",layanan_desain,train,layanan_desain-06,layanan_desain-06,template_variasi,,sintetis
+Q0539,ada warna nude atau maroon?,layanan_desain,train,layanan_desain-10,layanan_desain-10,manual,,sintetis
+Q0540,ada warna nude atau maroon dong,layanan_desain,train,layanan_desain-10,layanan_desain-10,template_variasi,,sintetis
+Q0541,ada warna nude atau maroon ya kak,layanan_desain,train,layanan_desain-10,layanan_desain-10,template_variasi,,sintetis
+Q0542,"kak numpang tanya, ada warna nude atau maroon",layanan_desain,train,layanan_desain-10,layanan_desain-10,template_variasi,,sintetis
+Q0543,"Permisi kak, ada warna nude atau maroon 🙏",layanan_desain,train,layanan_desain-10,layanan_desain-10,template_variasi,,sintetis
+Q0544,bisa custom desain buat wisuda?,layanan_desain,train,layanan_desain-11,layanan_desain-11,manual,,sintetis
+Q0545,BS CUSTOM DESAIN BUAT WISUDA 🙏,layanan_desain,train,layanan_desain-11,layanan_desain-11,template_variasi,,sintetis
+Q0546,Bs custom desain buat wisuda dong,layanan_desain,train,layanan_desain-11,layanan_desain-11,template_variasi,,sintetis
+Q0547,kak bisa custom desain buat wisuda?,layanan_desain,train,layanan_desain-11,layanan_desain-11,template_variasi,,sintetis
+Q0548,"Kak numpang tanya, bs custom desain buat wisuda?",layanan_desain,train,layanan_desain-11,layanan_desain-11,template_variasi,,sintetis
+Q0549,"permisi kak, bs custom desain buat wisuda min",layanan_desain,train,layanan_desain-11,layanan_desain-11,template_variasi,,sintetis
+Q0550,bisa sekalian pedicure juga?,layanan_desain,train,layanan_desain-12,layanan_desain-12,manual,,sintetis
+Q0551,bisa sekalian pedicure juga ya,layanan_desain,train,layanan_desain-12,layanan_desain-12,template_variasi,,sintetis
+Q0552,Bisa sekalian pedicure juga ya kak,layanan_desain,train,layanan_desain-12,layanan_desain-12,template_variasi,,sintetis
+Q0553,bisa sekalian pediucre juga?,layanan_desain,train,layanan_desain-12,layanan_desain-12,template_variasi,,sintetis
+Q0554,bs sekalian pedicure juga?,layanan_desain,train,layanan_desain-12,layanan_desain-12,template_variasi,,sintetis
+Q0555,"halo kak, bisa sekalian pedicure juga",layanan_desain,train,layanan_desain-12,layanan_desain-12,template_variasi,,sintetis
+Q0556,Kak bisa sekalian pedicure juga?,layanan_desain,train,layanan_desain-12,layanan_desain-12,template_variasi,,sintetis
+Q0557,bisa bawa referensi desain sendiri?,layanan_desain,train,layanan_desain-13,layanan_desain-13,manual,,sintetis
+Q0558,bs bawa referensi desain sendiri?,layanan_desain,train,layanan_desain-13,layanan_desain-13,template_variasi,,sintetis
+Q0559,"halo kak, bisa bawa referensi desain sendiri?",layanan_desain,train,layanan_desain-13,layanan_desain-13,template_variasi,,sintetis
+Q0560,kak bisa bawa referensi desain sendiri?,layanan_desain,train,layanan_desain-13,layanan_desain-13,template_variasi,,sintetis
+Q0561,ada glitter atau cat eye?,layanan_desain,train,layanan_desain-14,layanan_desain-14,manual,,sintetis
+Q0562,kak ada glitter atau cat eye ya kak,layanan_desain,train,layanan_desain-14,layanan_desain-14,template_variasi,,sintetis
+Q0563,"kak mau tanya, ada glitter atau cat eye",layanan_desain,train,layanan_desain-14,layanan_desain-14,template_variasi,,sintetis
+Q0564,"kak numpang tanya, ada glitter atau cat eye?",layanan_desain,train,layanan_desain-14,layanan_desain-14,template_variasi,,sintetis
+Q0565,Min ada glitter atau cat eye,layanan_desain,train,layanan_desain-14,layanan_desain-14,template_variasi,,sintetis
+Q0566,"permisi kak, ada glitter atau cat eye?",layanan_desain,train,layanan_desain-14,layanan_desain-14,template_variasi,,sintetis
+Q0567,"permisi kak, ada glitter atau cat eye kak",layanan_desain,train,layanan_desain-14,layanan_desain-14,template_variasi,,sintetis
+Q0568,boleh liat contoh hasil nail art full kak?,layanan_desain,train,layanan_desain-15,layanan_desain-15,template_variasi,S06,sintetis
+Q0569,boleh liat contoh hasil nail art full min,layanan_desain,train,layanan_desain-15,layanan_desain-15,template_variasi,S06,sintetis
+Q0570,boleh liat contoh hasil paket bridal dong kak,layanan_desain,train,layanan_desain-15,layanan_desain-15,template_variasi,S15,sintetis
+Q0571,boleh liat contoh hasil remove extension?,layanan_desain,train,layanan_desain-15,layanan_desain-15,manual,S13,sintetis
+Q0572,"halo kak, boleh liat contoh hasil refill ext?",layanan_desain,train,layanan_desain-15,layanan_desain-15,template_variasi,S10,sintetis
+Q0573,"kak mau tanya, boleh liat contoh hasil gel polish polos kak",layanan_desain,train,layanan_desain-15,layanan_desain-15,template_variasi,S04,sintetis
+Q0574,min boleh liat contoh hasil manicure?,layanan_desain,train,layanan_desain-15,layanan_desain-15,template_variasi,S01,sintetis
+Q0575,"Permisi kak, boleh liat contoh hasil kutek gel?",layanan_desain,train,layanan_desain-15,layanan_desain-15,template_variasi,S04,sintetis
+Q0576,bedanya copot extension sama gel polish biasa apa?,layanan_desain,train,layanan_desain-16,layanan_desain-16,template_variasi,S13,sintetis
+Q0577,bedanya copot gel sama gel polish biasa apa?,layanan_desain,train,layanan_desain-16,layanan_desain-16,manual,S12,sintetis
+Q0578,bedanya full art sama gel polish biasa apa 🙏,layanan_desain,train,layanan_desain-16,layanan_desain-16,template_variasi,S06,sintetis
+Q0579,bedanya gel polish sama gel polish biasa apa??,layanan_desain,train,layanan_desain-16,layanan_desain-16,template_variasi,S04,sintetis
+Q0580,hai kak bedanya magnet sama gel polish biasa apa,layanan_desain,train,layanan_desain-16,layanan_desain-16,template_variasi,S11,sintetis
+Q0581,hai kak bedanya refill ext sama gel polish biasa apa?,layanan_desain,train,layanan_desain-16,layanan_desain-16,template_variasi,S10,sintetis
+Q0582,kak bedanya gel polish polos sama gel polish biasa apa?,layanan_desain,train,layanan_desain-16,layanan_desain-16,template_variasi,S04,sintetis
+Q0583,"permisi kak, bedanya art full set sama gel polish biasa apa?",layanan_desain,train,layanan_desain-16,layanan_desain-16,template_variasi,S06,sintetis
+Q0584,bisa lukis inisial nama di kuku?,layanan_desain,train,layanan_desain-17,layanan_desain-17,manual,,sintetis
+Q0585,bisa lukis inisial nama di kuku ya kak,layanan_desain,train,layanan_desain-17,layanan_desain-17,template_variasi,,sintetis
+Q0586,hai kak bisa lukis inisial nama di kuku dong kak,layanan_desain,train,layanan_desain-17,layanan_desain-17,template_variasi,,sintetis
+Q0587,kak bisa lukis inisial nama di kuku?,layanan_desain,train,layanan_desain-17,layanan_desain-17,template_variasi,,sintetis
+Q0588,"kak mau tanya, bisa lkuis inisial nama di kuku?",layanan_desain,train,layanan_desain-17,layanan_desain-17,template_variasi,,sintetis
+Q0589,"Kak numpang tanya, bisa lukis inisial nama di kuku?",layanan_desain,train,layanan_desain-17,layanan_desain-17,template_variasi,,sintetis
+Q0590,ada layanan eyelash juga g kak,layanan_desain,train,layanan_desain-18,layanan_desain-18,template_variasi,,sintetis
+Q0591,ada layanan eyelash juga ga?,layanan_desain,train,layanan_desain-18,layanan_desain-18,manual,,sintetis
+Q0592,"kak numpang tanya, ada layanan eyleash juga nggak ya",layanan_desain,train,layanan_desain-18,layanan_desain-18,template_variasi,,sintetis
+Q0593,Min ada layanan eyelash juga ga?,layanan_desain,train,layanan_desain-18,layanan_desain-18,template_variasi,,sintetis
+Q0594,min ada layanan eyelash juga gak ya,layanan_desain,train,layanan_desain-18,layanan_desain-18,template_variasi,,sintetis
+Q0595,kak kuku saya rusak bs tetap mani pedi?,layanan_desain,train,layanan_desain-20,layanan_desain-20,template_variasi,S03,sintetis
+Q0596,Kuku saya rusak bisa tetap gel art dikit min,layanan_desain,train,layanan_desain-20,layanan_desain-20,template_variasi,S05,sintetis
+Q0597,kuku saya rusak bisa tetap paekt pengantin?,layanan_desain,train,layanan_desain-20,layanan_desain-20,template_variasi,S15,sintetis
+Q0598,kuku saya rusak bisa tetap refill extension?,layanan_desain,train,layanan_desain-20,layanan_desain-20,manual,S10,sintetis
+Q0599,"maaf kak, kuku saya rusak bisa tetap lepas gel",layanan_desain,train,layanan_desain-20,layanan_desain-20,template_variasi,S12,sintetis
+Q0600,min kuku saya ruask bisa tetap pedicure?,layanan_desain,train,layanan_desain-20,layanan_desain-20,template_variasi,S02,sintetis
+Q0601,min kuku saya rusak bisa tetap gel polish?,layanan_desain,train,layanan_desain-20,layanan_desain-20,template_variasi,S04,sintetis
+Q0602,min kuku saya rusak bisa tetap manicure biasa?,layanan_desain,train,layanan_desain-20,layanan_desain-20,template_variasi,S01,sintetis
+Q0603,alamat nya dimana ka,lokasi,train,lokasi-01,lokasi-01,template_variasi,,sintetis
+Q0604,alamat nya dimana kak?,lokasi,train,lokasi-01,lokasi-01,manual,,sintetis
+Q0605,alamat nya dimana kak min,lokasi,train,lokasi-01,lokasi-01,template_variasi,,sintetis
+Q0606,alamat nya dimana kakak?,lokasi,train,lokasi-01,lokasi-01,template_variasi,,sintetis
+Q0607,"maaf kak, almaat nya dimana ka",lokasi,train,lokasi-01,lokasi-01,template_variasi,,sintetis
+Q0608,"halo kak, share loc donk",lokasi,train,lokasi-03,lokasi-03,template_variasi,,sintetis
+Q0609,min share loc dong min,lokasi,train,lokasi-03,lokasi-03,template_variasi,,sintetis
+Q0610,share loc dong,lokasi,train,lokasi-03,lokasi-03,manual,,sintetis
+Q0611,share loc dong dong kak,lokasi,train,lokasi-03,lokasi-03,template_variasi,,sintetis
+Q0612,share loc dong kak?,lokasi,train,lokasi-03,lokasi-03,template_variasi,,sintetis
+Q0613,share loc donk,lokasi,train,lokasi-03,lokasi-03,template_variasi,,sintetis
+Q0614,deket kampus mana?,lokasi,train,lokasi-05,lokasi-05,manual,,sintetis
+Q0615,kak deket kampus mana,lokasi,train,lokasi-05,lokasi-05,template_variasi,,sintetis
+Q0616,"kak mau tanya, deket kampus mana?",lokasi,train,lokasi-05,lokasi-05,template_variasi,,sintetis
+Q0617,min deket kampus mana?,lokasi,train,lokasi-05,lokasi-05,template_variasi,,sintetis
+Q0618,ada tempat parkir mobil?,lokasi,train,lokasi-06,lokasi-06,manual,,sintetis
+Q0619,ada tempat parkir mobil min,lokasi,train,lokasi-06,lokasi-06,template_variasi,,sintetis
+Q0620,"halo kak, ada tempat parkir mobil?",lokasi,train,lokasi-06,lokasi-06,template_variasi,,sintetis
+Q0621,"KAK NUMPANG TANYA, ADA TEMPAT PARKIR MOBIL MIN",lokasi,train,lokasi-06,lokasi-06,template_variasi,,sintetis
+Q0622,dari simpang kawat jauh ga?,lokasi,train,lokasi-07,lokasi-07,manual,,sintetis
+Q0623,dari simpang kawat jauh gak ya,lokasi,train,lokasi-07,lokasi-07,template_variasi,,sintetis
+Q0624,hai kak dari simpang kawat jauh ga?,lokasi,train,lokasi-07,lokasi-07,template_variasi,,sintetis
+Q0625,"halo kak, dari simpang kawat jauh g",lokasi,train,lokasi-07,lokasi-07,template_variasi,,sintetis
+Q0626,Kak dari simpang kawat jauh ga?,lokasi,train,lokasi-07,lokasi-07,template_variasi,,sintetis
+Q0627,"Kak mau tanya, dari simpang kawat jauh gak min",lokasi,train,lokasi-07,lokasi-07,template_variasi,,sintetis
+Q0628,"kak mau tanya, dari simpang kawat jauh nggak",lokasi,train,lokasi-07,lokasi-07,template_variasi,,sintetis
+Q0629,hai kak patokannya apa kak,lokasi,train,lokasi-08,lokasi-08,template_variasi,,sintetis
+Q0630,"halo kak, patokannya apa kak?",lokasi,train,lokasi-08,lokasi-08,template_variasi,,sintetis
+Q0631,"halo kak, patokannya apa kak kak?",lokasi,train,lokasi-08,lokasi-08,template_variasi,,sintetis
+Q0632,patokannya apa ka ya kak,lokasi,train,lokasi-08,lokasi-08,template_variasi,,sintetis
+Q0633,patokannya apa kak?,lokasi,train,lokasi-08,lokasi-08,manual,,sintetis
+Q0634,PATOKANNYA APA KAK KAK,lokasi,train,lokasi-08,lokasi-08,template_variasi,,sintetis
+Q0635,patokannya apa kakak ya,lokasi,train,lokasi-08,lokasi-08,template_variasi,,sintetis
+Q0636,bisa datang langsung ke temapt,lokasi,train,lokasi-10,lokasi-10,template_variasi,,sintetis
+Q0637,bisa datang langsung ke tempat?,lokasi,train,lokasi-10,lokasi-10,manual,,sintetis
+Q0638,bisa datang langsung ke tempat dong,lokasi,train,lokasi-10,lokasi-10,template_variasi,,sintetis
+Q0639,bisa datang langsung ke tempat dong kak,lokasi,train,lokasi-10,lokasi-10,template_variasi,,sintetis
+Q0640,BISA DATANG LANSGUNG KE TEMPAT?,lokasi,train,lokasi-10,lokasi-10,template_variasi,,sintetis
+Q0641,"kak numpang tanya, bisa datang langsung ke tempat?",lokasi,train,lokasi-10,lokasi-10,template_variasi,,sintetis
+Q0642,"maaf kak, bs datang langsung ke tempat?",lokasi,train,lokasi-10,lokasi-10,template_variasi,,sintetis
+Q0643,"halo kak, rumah nya di lantai berapa?",lokasi,train,lokasi-11,lokasi-11,template_variasi,,sintetis
+Q0644,kak rmuah nya di lantai berapa kak,lokasi,train,lokasi-11,lokasi-11,template_variasi,,sintetis
+Q0645,kak rumah nya di lantai berapa?,lokasi,train,lokasi-11,lokasi-11,template_variasi,,sintetis
+Q0646,rumah nya di lantai berapa?,lokasi,train,lokasi-11,lokasi-11,manual,,sintetis
+Q0647,rumah nya di lantai berapa kak,lokasi,train,lokasi-11,lokasi-11,template_variasi,,sintetis
+Q0648,rumah nya di lantai brapa?,lokasi,train,lokasi-11,lokasi-11,template_variasi,,sintetis
+Q0649,rumah nya di lantai brp ya kak,lokasi,train,lokasi-11,lokasi-11,template_variasi,,sintetis
+Q0650,"kak mau tanya, naik gojek turun di mana?",lokasi,train,lokasi-13,lokasi-13,template_variasi,,sintetis
+Q0651,"kak numpang tanya, naik gojek turun di mana?",lokasi,train,lokasi-13,lokasi-13,template_variasi,,sintetis
+Q0652,"maaf kak, naik gojek turun di mana kak?",lokasi,train,lokasi-13,lokasi-13,template_variasi,,sintetis
+Q0653,naik gojek turun di mana?,lokasi,train,lokasi-13,lokasi-13,manual,,sintetis
+Q0654,"permisi kak, naik gojek turun di mana?",lokasi,train,lokasi-13,lokasi-13,template_variasi,,sintetis
+Q0655,kak studio nya di ruko atau rumah ya,lokasi,train,lokasi-14,lokasi-14,template_variasi,,sintetis
+Q0656,"PERMISI KAK, STUDIO NYA DI RUKO ATAU RUMAH KAK",lokasi,train,lokasi-14,lokasi-14,template_variasi,,sintetis
+Q0657,studio nya di ruko atau rumah?,lokasi,train,lokasi-14,lokasi-14,manual,,sintetis
+Q0658,Studio nya di ruko atau rumah ya kak,lokasi,train,lokasi-14,lokasi-14,template_variasi,,sintetis
+Q0659,"halo kak, jauh ga dari pusat kota?",lokasi,train,lokasi-15,lokasi-15,template_variasi,,sintetis
+Q0660,jauh g dari pusat kota?,lokasi,train,lokasi-15,lokasi-15,template_variasi,,sintetis
+Q0661,jauh ga dari pusat kota?,lokasi,train,lokasi-15,lokasi-15,manual,,sintetis
+Q0662,jauh ga dari pusat kota kak,lokasi,train,lokasi-15,lokasi-15,template_variasi,,sintetis
+Q0663,"kak numpang tanya, jauh ga dari pusat kota?",lokasi,train,lokasi-15,lokasi-15,template_variasi,,sintetis
+Q0664,"maaf kak, jauh ga dari pusat kota ya",lokasi,train,lokasi-15,lokasi-15,template_variasi,,sintetis
+Q0665,bisa bayar pake debit?,pembayaran,train,pembayaran-01,pembayaran-01,template_variasi,,sintetis
+Q0666,bisa bayar pake gopay?,pembayaran,train,pembayaran-01,pembayaran-01,manual,,sintetis
+Q0667,bisa bayar pake shopeepay ya kak,pembayaran,train,pembayaran-01,pembayaran-01,template_variasi,,sintetis
+Q0668,bs bayar pake gopay kak?,pembayaran,train,pembayaran-01,pembayaran-01,template_variasi,,sintetis
+Q0669,bs bayar pake ovo?,pembayaran,train,pembayaran-01,pembayaran-01,template_variasi,,sintetis
+Q0670,bs bayar pake ovo kak?,pembayaran,train,pembayaran-01,pembayaran-01,template_variasi,,sintetis
+Q0671,min bisa baayr pake debit kak,pembayaran,train,pembayaran-01,pembayaran-01,template_variasi,,sintetis
+Q0672,min bisa bayar pake ovo ya,pembayaran,train,pembayaran-01,pembayaran-01,template_variasi,,sintetis
+Q0673,kak pembayaran nya gimana kak min,pembayaran,train,pembayaran-02,pembayaran-02,template_variasi,,sintetis
+Q0674,min pembayaran nya gimana kak ya,pembayaran,train,pembayaran-02,pembayaran-02,template_variasi,,sintetis
+Q0675,MIN PEMBAYARAN NYA GIMN KAKAK DONG,pembayaran,train,pembayaran-02,pembayaran-02,template_variasi,,sintetis
+Q0676,pembayaran nya gimana kak?,pembayaran,train,pembayaran-02,pembayaran-02,manual,,sintetis
+Q0677,Pembayaran nya gmn kak?,pembayaran,train,pembayaran-02,pembayaran-02,template_variasi,,sintetis
+Q0678,hai kak perlu dp dulu ga?,pembayaran,train,pembayaran-03,pembayaran-03,template_variasi,,sintetis
+Q0679,"maaf kak, prelu dp dulu nggak?",pembayaran,train,pembayaran-03,pembayaran-03,template_variasi,,sintetis
+Q0680,perlu dp dulu g?,pembayaran,train,pembayaran-03,pembayaran-03,template_variasi,,sintetis
+Q0681,perlu dp dulu ga?,pembayaran,train,pembayaran-03,pembayaran-03,manual,,sintetis
+Q0682,perlu dp dulu ga dong,pembayaran,train,pembayaran-03,pembayaran-03,template_variasi,,sintetis
+Q0683,perlu dp dulu ga kak?,pembayaran,train,pembayaran-03,pembayaran-03,template_variasi,,sintetis
+Q0684,"kak numpang tanya, terima shopeepay",pembayaran,train,pembayaran-05,pembayaran-05,template_variasi,,sintetis
+Q0685,"maaf kak, terima debit",pembayaran,train,pembayaran-05,pembayaran-05,template_variasi,,sintetis
+Q0686,"maaf kak, terima tf ya kak",pembayaran,train,pembayaran-05,pembayaran-05,template_variasi,,sintetis
+Q0687,"permisi kak, terima qris??",pembayaran,train,pembayaran-05,pembayaran-05,template_variasi,,sintetis
+Q0688,"permisi kak, terima shopeepay kak",pembayaran,train,pembayaran-05,pembayaran-05,template_variasi,,sintetis
+Q0689,terima qris?,pembayaran,train,pembayaran-05,pembayaran-05,manual,,sintetis
+Q0690,terima transfer?,pembayaran,train,pembayaran-05,pembayaran-05,template_variasi,,sintetis
+Q0691,terima tunai?,pembayaran,train,pembayaran-05,pembayaran-05,template_variasi,,sintetis
+Q0692,bisa bayar setelah selesai?,pembayaran,train,pembayaran-07,pembayaran-07,manual,,sintetis
+Q0693,Bs bayar setelah selesai dong kak,pembayaran,train,pembayaran-07,pembayaran-07,template_variasi,,sintetis
+Q0694,"kak numpang tanya, bisa bayar setelah selesai",pembayaran,train,pembayaran-07,pembayaran-07,template_variasi,,sintetis
+Q0695,dp berapa persen?,pembayaran,train,pembayaran-08,pembayaran-08,manual,,sintetis
+Q0696,dp berapa persen kak,pembayaran,train,pembayaran-08,pembayaran-08,template_variasi,,sintetis
+Q0697,Dp brp persen?,pembayaran,train,pembayaran-08,pembayaran-08,template_variasi,,sintetis
+Q0698,kak dp brapa persen,pembayaran,train,pembayaran-08,pembayaran-08,template_variasi,,sintetis
+Q0699,"maaf kak, dp brp persen?",pembayaran,train,pembayaran-08,pembayaran-08,template_variasi,,sintetis
+Q0700,"permisi kak, dp brapa persen kak?",pembayaran,train,pembayaran-08,pembayaran-08,template_variasi,,sintetis
+Q0701,bayar online lewat website bisa?,pembayaran,train,pembayaran-10,pembayaran-10,manual,,sintetis
+Q0702,bayar online lewat website bs ya,pembayaran,train,pembayaran-10,pembayaran-10,template_variasi,,sintetis
+Q0703,"kak mau tanya, bayar online lewat website bisa?",pembayaran,train,pembayaran-10,pembayaran-10,template_variasi,,sintetis
+Q0704,"kak numpang tanya, bayar online lewat website bs?",pembayaran,train,pembayaran-10,pembayaran-10,template_variasi,,sintetis
+Q0705,ada biaya admin kalau debit?,pembayaran,train,pembayaran-11,pembayaran-11,manual,,sintetis
+Q0706,ada biaya admin kalau qris?,pembayaran,train,pembayaran-11,pembayaran-11,template_variasi,,sintetis
+Q0707,ada biaya admin kalau tf?,pembayaran,train,pembayaran-11,pembayaran-11,template_variasi,,sintetis
+Q0708,Ada biaya admin klo ovo?,pembayaran,train,pembayaran-11,pembayaran-11,template_variasi,,sintetis
+Q0709,"kak mau tanya, ada biaya admin kalau tf?",pembayaran,train,pembayaran-11,pembayaran-11,template_variasi,,sintetis
+Q0710,"Kak mau tanya, ada biaya admin kalau tunai ya",pembayaran,train,pembayaran-11,pembayaran-11,template_variasi,,sintetis
+Q0711,"maaf kak, ada biaya admin kalau debit dong",pembayaran,train,pembayaran-11,pembayaran-11,template_variasi,,sintetis
+Q0712,"Permisi kak, ada biaya admin klo debit?",pembayaran,train,pembayaran-11,pembayaran-11,template_variasi,,sintetis
+Q0713,boleh bayar besok kak?,pembayaran,train,pembayaran-13,pembayaran-13,manual,,sintetis
+Q0714,boleh bayar besok kak ya,pembayaran,train,pembayaran-13,pembayaran-13,template_variasi,,sintetis
+Q0715,boleh bayar bsk ka kak?,pembayaran,train,pembayaran-13,pembayaran-13,template_variasi,,sintetis
+Q0716,boleh bayar bsk kak?,pembayaran,train,pembayaran-13,pembayaran-13,template_variasi,,sintetis
+Q0717,"halo kak, boleh bayar besok kak ya",pembayaran,train,pembayaran-13,pembayaran-13,template_variasi,,sintetis
+Q0718,"kak mau tanya, boleh bayar besok kak kak",pembayaran,train,pembayaran-13,pembayaran-13,template_variasi,,sintetis
+Q0719,"kak mau tanya, boleh bayar besok kak ya kak",pembayaran,train,pembayaran-13,pembayaran-13,template_variasi,,sintetis
+Q0720,"maaf kak, boleh bayar bsk kak",pembayaran,train,pembayaran-13,pembayaran-13,template_variasi,,sintetis
+Q0721,bisa cicil ga?,pembayaran,train,pembayaran-14,pembayaran-14,manual,,sintetis
+Q0722,bisa cicil ga ya,pembayaran,train,pembayaran-14,pembayaran-14,template_variasi,,sintetis
+Q0723,hai kak bisa cicil g 🙏,pembayaran,train,pembayaran-14,pembayaran-14,template_variasi,,sintetis
+Q0724,Kak bisa cicil g min,pembayaran,train,pembayaran-14,pembayaran-14,template_variasi,,sintetis
+Q0725,"permisi kak, bisa cicil ga?",pembayaran,train,pembayaran-14,pembayaran-14,template_variasi,,sintetis
+Q0726,"PERMISI KAK, BISA CICIL GAK?",pembayaran,train,pembayaran-14,pembayaran-14,template_variasi,,sintetis
+Q0727,gel nya ngelupas kak gimana?,perawatan_keluhan,train,perawatan_keluhan-02,perawatan_keluhan-02,manual,,sintetis
+Q0728,gel nya ngelupas kak gimana ya kak,perawatan_keluhan,train,perawatan_keluhan-02,perawatan_keluhan-02,template_variasi,,sintetis
+Q0729,hai kak gel nya ngelupas kak gimana 🙏,perawatan_keluhan,train,perawatan_keluhan-02,perawatan_keluhan-02,template_variasi,,sintetis
+Q0730,Hai kak gel nya ngelupas kakak gimana?,perawatan_keluhan,train,perawatan_keluhan-02,perawatan_keluhan-02,template_variasi,,sintetis
+Q0731,"kak mau tanya, gel nya ngelupas ka gimn?",perawatan_keluhan,train,perawatan_keluhan-02,perawatan_keluhan-02,template_variasi,,sintetis
+Q0732,"Kak mau tanya, gel nya ngelupas kakak gimana",perawatan_keluhan,train,perawatan_keluhan-02,perawatan_keluhan-02,template_variasi,,sintetis
+Q0733,Ada garansi g kalau lepas kak?,perawatan_keluhan,train,perawatan_keluhan-03,perawatan_keluhan-03,template_variasi,,sintetis
+Q0734,ada garansi ga kalau lepas?,perawatan_keluhan,train,perawatan_keluhan-03,perawatan_keluhan-03,manual,,sintetis
+Q0735,ada garansi gak kalau lepas?,perawatan_keluhan,train,perawatan_keluhan-03,perawatan_keluhan-03,template_variasi,,sintetis
+Q0736,"Halo kak, ada garansi ga kalo lepas?",perawatan_keluhan,train,perawatan_keluhan-03,perawatan_keluhan-03,template_variasi,,sintetis
+Q0737,"maaf kak, ada garansi g kalau lepas?",perawatan_keluhan,train,perawatan_keluhan-03,perawatan_keluhan-03,template_variasi,,sintetis
+Q0738,"permisi kak, ada garansi nggak kalau lepas??",perawatan_keluhan,train,perawatan_keluhan-03,perawatan_keluhan-03,template_variasi,,sintetis
+Q0739,extension saya patah bisa dibenerin gratis?,perawatan_keluhan,train,perawatan_keluhan-04,perawatan_keluhan-04,manual,,sintetis
+Q0740,"halo kak, extension saya patah bisa dibenerin gratis",perawatan_keluhan,train,perawatan_keluhan-04,perawatan_keluhan-04,template_variasi,,sintetis
+Q0741,kak extension saya patah bisa dibenerin gratis dong,perawatan_keluhan,train,perawatan_keluhan-04,perawatan_keluhan-04,template_variasi,,sintetis
+Q0742,"Kak numpang tanya, extension saya patah bisa dibenerin gratis?",perawatan_keluhan,train,perawatan_keluhan-04,perawatan_keluhan-04,template_variasi,,sintetis
+Q0743,cara rawat nail art biar awet?,perawatan_keluhan,train,perawatan_keluhan-05,perawatan_keluhan-05,manual,,sintetis
+Q0744,cara rawat nail art biar awet min,perawatan_keluhan,train,perawatan_keluhan-05,perawatan_keluhan-05,template_variasi,,sintetis
+Q0745,CARA RAWAT NAIL ART BIAR AWET YA,perawatan_keluhan,train,perawatan_keluhan-05,perawatan_keluhan-05,template_variasi,,sintetis
+Q0746,"halo kak, cara rawat nail art biar awet 🙏",perawatan_keluhan,train,perawatan_keluhan-05,perawatan_keluhan-05,template_variasi,,sintetis
+Q0747,"kak numpang tanya, cara rawat nail art biar awet?",perawatan_keluhan,train,perawatan_keluhan-05,perawatan_keluhan-05,template_variasi,,sintetis
+Q0748,"kak numpang tanya, cara rawat nail art biar awet ya kak",perawatan_keluhan,train,perawatan_keluhan-05,perawatan_keluhan-05,template_variasi,,sintetis
+Q0749,"maaf kak, cara rawat nail art biar awet",perawatan_keluhan,train,perawatan_keluhan-05,perawatan_keluhan-05,template_variasi,,sintetis
+Q0750,min cara rawat nail art biar awet ya,perawatan_keluhan,train,perawatan_keluhan-05,perawatan_keluhan-05,template_variasi,,sintetis
+Q0751,hai kak warnanya beda sama yang saya minta,perawatan_keluhan,train,perawatan_keluhan-06,perawatan_keluhan-06,template_variasi,,sintetis
+Q0752,min warnanya beda sama yang saya minta dong kak,perawatan_keluhan,train,perawatan_keluhan-06,perawatan_keluhan-06,template_variasi,,sintetis
+Q0753,Min warnanya beda sama yg saya minta,perawatan_keluhan,train,perawatan_keluhan-06,perawatan_keluhan-06,template_variasi,,sintetis
+Q0754,warnanya beda sama yang saya minta,perawatan_keluhan,train,perawatan_keluhan-06,perawatan_keluhan-06,manual,,sintetis
+Q0755,warnanya beda sama yang saya minta ya,perawatan_keluhan,train,perawatan_keluhan-06,perawatan_keluhan-06,template_variasi,,sintetis
+Q0756,Kak kuku jadi tipis abis remove gel normal ga,perawatan_keluhan,train,perawatan_keluhan-07,perawatan_keluhan-07,template_variasi,,sintetis
+Q0757,"Kak mau tanya, kuku jadi tipis abis remove gel normal ga",perawatan_keluhan,train,perawatan_keluhan-07,perawatan_keluhan-07,template_variasi,,sintetis
+Q0758,"kak numpang tanya, kuku jadi tipis abis remove gel normal ga?",perawatan_keluhan,train,perawatan_keluhan-07,perawatan_keluhan-07,template_variasi,,sintetis
+Q0759,"kak numpang tanya, kuku jadi tipis abis remove gel normal gak dong kak",perawatan_keluhan,train,perawatan_keluhan-07,perawatan_keluhan-07,template_variasi,,sintetis
+Q0760,kuku jadi tipis abis remove gel normal ga?,perawatan_keluhan,train,perawatan_keluhan-07,perawatan_keluhan-07,manual,,sintetis
+Q0761,Kuku jadi tipis abis remove gel normal ga kak?,perawatan_keluhan,train,perawatan_keluhan-07,perawatan_keluhan-07,template_variasi,,sintetis
+Q0762,min kuku jadi tipis abis remove gel normal ga dong kak,perawatan_keluhan,train,perawatan_keluhan-07,perawatan_keluhan-07,template_variasi,,sintetis
+Q0763,berapa lama nail art bisa tahan?,perawatan_keluhan,train,perawatan_keluhan-08,perawatan_keluhan-08,manual,,sintetis
+Q0764,Berapa lama nail art bisa tahan kak?,perawatan_keluhan,train,perawatan_keluhan-08,perawatan_keluhan-08,template_variasi,,sintetis
+Q0765,berapa lama nail art bisa tahan ya kak,perawatan_keluhan,train,perawatan_keluhan-08,perawatan_keluhan-08,template_variasi,,sintetis
+Q0766,brp lma nail art bs tahan?,perawatan_keluhan,train,perawatan_keluhan-08,perawatan_keluhan-08,template_variasi,,sintetis
+Q0767,"halo kak, berapa lama nail art bisa tahan min",perawatan_keluhan,train,perawatan_keluhan-08,perawatan_keluhan-08,template_variasi,,sintetis
+Q0768,"halo kak, brp lama nail art bisa tahan?",perawatan_keluhan,train,perawatan_keluhan-08,perawatan_keluhan-08,template_variasi,,sintetis
+Q0769,"kak mau tanya, brp lma nail art bisa tahan??",perawatan_keluhan,train,perawatan_keluhan-08,perawatan_keluhan-08,template_variasi,,sintetis
+Q0770,"permisi kak, brp lama nail art bs tahan dong",perawatan_keluhan,train,perawatan_keluhan-08,perawatan_keluhan-08,template_variasi,,sintetis
+Q0771,charm nya copot satu,perawatan_keluhan,train,perawatan_keluhan-12,perawatan_keluhan-12,manual,,sintetis
+Q0772,charm nya copot satu kak?,perawatan_keluhan,train,perawatan_keluhan-12,perawatan_keluhan-12,template_variasi,,sintetis
+Q0773,hai kak charm nya copot satu,perawatan_keluhan,train,perawatan_keluhan-12,perawatan_keluhan-12,template_variasi,,sintetis
+Q0774,hai kak kapan harus refill extension?,perawatan_keluhan,train,perawatan_keluhan-13,perawatan_keluhan-13,template_variasi,,sintetis
+Q0775,"kak numpang tanya, kapan harus refill extension?",perawatan_keluhan,train,perawatan_keluhan-13,perawatan_keluhan-13,template_variasi,,sintetis
+Q0776,kapan harus refill extension?,perawatan_keluhan,train,perawatan_keluhan-13,perawatan_keluhan-13,manual,,sintetis
+Q0777,KAPAN HARUS REFILL EXTENSION DONG KAK,perawatan_keluhan,train,perawatan_keluhan-13,perawatan_keluhan-13,template_variasi,,sintetis
+Q0778,Kapan harus refill extension kak,perawatan_keluhan,train,perawatan_keluhan-13,perawatan_keluhan-13,template_variasi,,sintetis
+Q0779,kapan harus refill extension min,perawatan_keluhan,train,perawatan_keluhan-13,perawatan_keluhan-13,template_variasi,,sintetis
+Q0780,"maaf kak, kapan harus refill extension dong",perawatan_keluhan,train,perawatan_keluhan-13,perawatan_keluhan-13,template_variasi,,sintetis
+Q0781,hai kak kutek gel nya kusam setelah seminggu,perawatan_keluhan,train,perawatan_keluhan-14,perawatan_keluhan-14,template_variasi,,sintetis
+Q0782,"Halo kak, kutek gel nya kusam setelah seminggu",perawatan_keluhan,train,perawatan_keluhan-14,perawatan_keluhan-14,template_variasi,,sintetis
+Q0783,"kak numpang tanya, kutek gel nya kusam setelah seminggu",perawatan_keluhan,train,perawatan_keluhan-14,perawatan_keluhan-14,template_variasi,,sintetis
+Q0784,kutek gel nya kusam setelah seminggu,perawatan_keluhan,train,perawatan_keluhan-14,perawatan_keluhan-14,manual,,sintetis
+Q0785,min kutek gel nya kusam setelah seminggu kak,perawatan_keluhan,train,perawatan_keluhan-14,perawatan_keluhan-14,template_variasi,,sintetis
+Q0786,hai kak mau komplain soal hasil kemarin,perawatan_keluhan,train,perawatan_keluhan-15,perawatan_keluhan-15,template_variasi,,sintetis
+Q0787,"halo kak, mau komplain soal hasil kemarin??",perawatan_keluhan,train,perawatan_keluhan-15,perawatan_keluhan-15,template_variasi,,sintetis
+Q0788,mau komplain soal hasil kemarin,perawatan_keluhan,train,perawatan_keluhan-15,perawatan_keluhan-15,manual,,sintetis
+Q0789,Mau komplain soal hasil kemarin dong kak,perawatan_keluhan,train,perawatan_keluhan-15,perawatan_keluhan-15,template_variasi,,sintetis
+Q0790,min mau komplain soal hasil kemarin dong kak,perawatan_keluhan,train,perawatan_keluhan-15,perawatan_keluhan-15,template_variasi,,sintetis
+Q0791,halo ka,sapaan,train,sapaan-01,sapaan-01,template_variasi,,sintetis
+Q0792,halo ka ya,sapaan,train,sapaan-01,sapaan-01,template_variasi,,sintetis
+Q0793,halo kak,sapaan,train,sapaan-01,sapaan-01,manual,,sintetis
+Q0794,halo kak kak,sapaan,train,sapaan-01,sapaan-01,template_variasi,,sintetis
+Q0795,permisi,sapaan,train,sapaan-02,sapaan-02,manual,,sintetis
+Q0796,permisi kak,sapaan,train,sapaan-02,sapaan-02,template_variasi,,sintetis
+Q0797,permisi ya kak,sapaan,train,sapaan-02,sapaan-02,template_variasi,,sintetis
+Q0798,selamat pagi,sapaan,train,sapaan-03,sapaan-03,manual,,sintetis
+Q0799,Selamat pagi min,sapaan,train,sapaan-03,sapaan-03,template_variasi,,sintetis
+Q0800,terima kasih banyak ya,sapaan,train,sapaan-06,sapaan-06,manual,,sintetis
+Q0801,terima kasih banyak ya kak,sapaan,train,sapaan-06,sapaan-06,template_variasi,,sintetis
+Q0802,Terima kasih banyak ya min,sapaan,train,sapaan-06,sapaan-06,template_variasi,,sintetis
+Q0803,terima kasih banyak ya ya kak,sapaan,train,sapaan-06,sapaan-06,template_variasi,,sintetis
+Q0804,trims banyak ya,sapaan,train,sapaan-06,sapaan-06,template_variasi,,sintetis
+Q0805,SIP MAKASI INFONYA,sapaan,train,sapaan-08,sapaan-08,template_variasi,,sintetis
+Q0806,sip makasi infonya kak,sapaan,train,sapaan-08,sapaan-08,template_variasi,,sintetis
+Q0807,sip makasih infonya,sapaan,train,sapaan-08,sapaan-08,manual,,sintetis
+Q0808,sip mksh infonya,sapaan,train,sapaan-08,sapaan-08,template_variasi,,sintetis
+Q0809,halo admin,sapaan,train,sapaan-09,sapaan-09,manual,,sintetis
+Q0810,halo admin min,sapaan,train,sapaan-09,sapaan-09,template_variasi,,sintetis
+Q0811,halo admin ya,sapaan,train,sapaan-09,sapaan-09,template_variasi,,sintetis
+Q0812,halo admin ya kak,sapaan,train,sapaan-09,sapaan-09,template_variasi,,sintetis
+Q0813,pagi ka ya,sapaan,train,sapaan-10,sapaan-10,template_variasi,,sintetis
+Q0814,pagi ka ya kak,sapaan,train,sapaan-10,sapaan-10,template_variasi,,sintetis
+Q0815,pagi kak,sapaan,train,sapaan-10,sapaan-10,manual,,sintetis
+Q0816,pagi kakak,sapaan,train,sapaan-10,sapaan-10,template_variasi,,sintetis
+Q0817,pagi kakak ya kak,sapaan,train,sapaan-10,sapaan-10,template_variasi,,sintetis
+Q0818,siang min,sapaan,train,sapaan-11,sapaan-11,manual,,sintetis
+Q0819,Siang min kak,sapaan,train,sapaan-11,sapaan-11,template_variasi,,sintetis
+Q0820,oke ditunggu ya,sapaan,train,sapaan-13,sapaan-13,manual,,sintetis
+Q0821,oke ditunggu ya kak,sapaan,train,sapaan-13,sapaan-13,template_variasi,,sintetis
+Q0822,oke ditunggu ya ya,sapaan,train,sapaan-13,sapaan-13,template_variasi,,sintetis
+Q0823,oke ditunggu ya ya kak,sapaan,train,sapaan-13,sapaan-13,template_variasi,,sintetis
+Q0824,baik ka,sapaan,train,sapaan-14,sapaan-14,template_variasi,,sintetis
+Q0825,baik kak,sapaan,train,sapaan-14,sapaan-14,manual,,sintetis
+Q0826,baik kak ya,sapaan,train,sapaan-14,sapaan-14,template_variasi,,sintetis
+Q0827,baik kakak min,sapaan,train,sapaan-14,sapaan-14,template_variasi,,sintetis
+Q0828,baik kakak ya kak,sapaan,train,sapaan-14,sapaan-14,template_variasi,,sintetis
+Q0829,selamat sore ka,sapaan,train,sapaan-15,sapaan-15,template_variasi,,sintetis
+Q0830,selamat sore kak,sapaan,train,sapaan-15,sapaan-15,manual,,sintetis
+Q0831,selamat sore kakak,sapaan,train,sapaan-15,sapaan-15,template_variasi,,sintetis
+Q0832,selamat sore kakak min,sapaan,train,sapaan-15,sapaan-15,template_variasi,,sintetis
+Q0833,selamat malam ka ya kak,sapaan,train,sapaan-16,sapaan-16,template_variasi,,sintetis
+Q0834,selamat malam kak,sapaan,train,sapaan-16,sapaan-16,manual,,sintetis
+Q0835,selamat malam kak ya kak,sapaan,train,sapaan-16,sapaan-16,template_variasi,,sintetis
+Q0836,selamat malam kakak,sapaan,train,sapaan-16,sapaan-16,template_variasi,,sintetis
+Q0837,waalaikumsalam ka,sapaan,train,sapaan-19,sapaan-19,template_variasi,,sintetis
+Q0838,waalaikumsalam kak,sapaan,train,sapaan-19,sapaan-19,manual,,sintetis
+Q0839,Waalaikumsalam kak min,sapaan,train,sapaan-19,sapaan-19,template_variasi,,sintetis
+Q0840,waalaikumsalam kak ya,sapaan,train,sapaan-19,sapaan-19,template_variasi,,sintetis
+Q0841,makasi banyak min,sapaan,train,sapaan-20,sapaan-20,template_variasi,,sintetis
+Q0842,Makasi banyak min kak,sapaan,train,sapaan-20,sapaan-20,template_variasi,,sintetis
+Q0843,makasih banyak min,sapaan,train,sapaan-20,sapaan-20,manual,,sintetis
+Q0844,makasih banyak min ya kak,sapaan,train,sapaan-20,sapaan-20,template_variasi,,sintetis
+Q0845,Mksh banyak min,sapaan,train,sapaan-20,sapaan-20,template_variasi,,sintetis
+Q0846,MKSH BNAYAK MIN,sapaan,train,sapaan-20,sapaan-20,template_variasi,,sintetis
+Q0847,tahnk you kak,sapaan,train,sapaan-21,sapaan-21,template_variasi,,sintetis
+Q0848,thank you ka,sapaan,train,sapaan-21,sapaan-21,template_variasi,,sintetis
+Q0849,thank you kak,sapaan,train,sapaan-21,sapaan-21,manual,,sintetis
+Q0850,thank you kak ya,sapaan,train,sapaan-21,sapaan-21,template_variasi,,sintetis
+Q0851,thank you kak ya kak,sapaan,train,sapaan-21,sapaan-21,template_variasi,,sintetis
+Q0852,thank you kakak,sapaan,train,sapaan-21,sapaan-21,template_variasi,,sintetis
+Q0853,Oke noted ka ya,sapaan,train,sapaan-22,sapaan-22,template_variasi,,sintetis
+Q0854,oke noted kak,sapaan,train,sapaan-22,sapaan-22,manual,,sintetis
+Q0855,oke noted kak ya,sapaan,train,sapaan-22,sapaan-22,template_variasi,,sintetis
+Q0856,oke noted kakak,sapaan,train,sapaan-22,sapaan-22,template_variasi,,sintetis
+Q0857,siap ka termia kasih,sapaan,train,sapaan-23,sapaan-23,template_variasi,,sintetis
+Q0858,siap kak terima kasih,sapaan,train,sapaan-23,sapaan-23,manual,,sintetis
+Q0859,siap kak thx kak,sapaan,train,sapaan-23,sapaan-23,template_variasi,,sintetis
+Q0860,siap kak trims ya,sapaan,train,sapaan-23,sapaan-23,template_variasi,,sintetis
+Q0861,siap kakak trims ya kak,sapaan,train,sapaan-23,sapaan-23,template_variasi,,sintetis
+Q0862,makasi ya udah dibantu ya,sapaan,train,sapaan-25,sapaan-25,template_variasi,,sintetis
+Q0863,makasih ya udah dbiantu kak,sapaan,train,sapaan-25,sapaan-25,template_variasi,,sintetis
+Q0864,makasih ya udah dibantu,sapaan,train,sapaan-25,sapaan-25,manual,,sintetis
+Q0865,mksh ya udah dibantu,sapaan,train,sapaan-25,sapaan-25,template_variasi,,sintetis
+Q0866,wah lucu banget kukunya makasi,sapaan,train,sapaan-28,sapaan-28,template_variasi,,sintetis
+Q0867,wah lucu banget kukunya makasih,sapaan,train,sapaan-28,sapaan-28,manual,,sintetis
+Q0868,wah lucu banget kukunya makasih ya,sapaan,train,sapaan-28,sapaan-28,template_variasi,,sintetis
+Q0869,wah lucu banget kukunya makasih ya kak,sapaan,train,sapaan-28,sapaan-28,template_variasi,,sintetis
+Q0870,wah lucu banget kukunya mksh,sapaan,train,sapaan-28,sapaan-28,template_variasi,,sintetis
+Q0871,ok ka,sapaan,train,sapaan-29,sapaan-29,template_variasi,,sintetis
+Q0872,ok ka kak,sapaan,train,sapaan-29,sapaan-29,template_variasi,,sintetis
+Q0873,ok kak,sapaan,train,sapaan-29,sapaan-29,manual,,sintetis
+Q0874,ok kak kak,sapaan,train,sapaan-29,sapaan-29,template_variasi,,sintetis
+Q0875,ok kakak ya kak,sapaan,train,sapaan-29,sapaan-29,template_variasi,,sintetis
+Q0876,"maaf kak, mau booking refill extension selasa bisa kak?",cara_reservasi,val,cara_reservasi-02,cara_reservasi-02,template_variasi,S10,sintetis
+Q0877,mau bokoing sambung kuku sabtu bisa?,cara_reservasi,val,cara_reservasi-02,cara_reservasi-02,template_variasi,S08,sintetis
+Q0878,mau book cateye minggu bisa ya kak,cara_reservasi,val,cara_reservasi-02,cara_reservasi-02,template_variasi,S11,sintetis
+Q0879,mau booking manicure+pedicure besok bisa?,cara_reservasi,val,cara_reservasi-02,cara_reservasi-02,manual,S03,sintetis
+Q0880,mau booking ombre pink rabu bisa?,cara_reservasi,val,cara_reservasi-02,cara_reservasi-02,template_variasi,S07,sintetis
+Q0881,MAU BOOKING PAKET MANI PEDI WEEKEND BISA YA,cara_reservasi,val,cara_reservasi-02,cara_reservasi-02,template_variasi,S03,sintetis
+Q0882,mau booking remove gel rabu bs?,cara_reservasi,val,cara_reservasi-02,cara_reservasi-02,template_variasi,S12,sintetis
+Q0883,min mau booking gel + art simple sabtu bisa ya,cara_reservasi,val,cara_reservasi-02,cara_reservasi-02,template_variasi,S05,sintetis
+Q0884,hai kak harus bokingan dulu atau bisa langsung datang?,cara_reservasi,val,cara_reservasi-05,cara_reservasi-05,template_variasi,,sintetis
+Q0885,Harus bokingan dulu atau bisa langsung datang ya,cara_reservasi,val,cara_reservasi-05,cara_reservasi-05,template_variasi,,sintetis
+Q0886,harus book dulu atau bisa langsung datang ya kak,cara_reservasi,val,cara_reservasi-05,cara_reservasi-05,template_variasi,,sintetis
+Q0887,harus booking dulu atau bisa langsung datang?,cara_reservasi,val,cara_reservasi-05,cara_reservasi-05,manual,,sintetis
+Q0888,kak harus booking dulu atau bisa langsung datang?,cara_reservasi,val,cara_reservasi-05,cara_reservasi-05,template_variasi,,sintetis
+Q0889,"maaf kak, harus booking dulu atau bisa langsung datang",cara_reservasi,val,cara_reservasi-05,cara_reservasi-05,template_variasi,,sintetis
+Q0890,cara pesan jadwal lewat website gimana,cara_reservasi,val,cara_reservasi-15,cara_reservasi-15,manual,,sintetis
+Q0891,cara pesan jadwal lewat website gimn ya kak,cara_reservasi,val,cara_reservasi-15,cara_reservasi-15,template_variasi,,sintetis
+Q0892,cara pesan jadwal lewat website gmn,cara_reservasi,val,cara_reservasi-15,cara_reservasi-15,template_variasi,,sintetis
+Q0893,cara pesan jdwl lewat website gimana ya kak,cara_reservasi,val,cara_reservasi-15,cara_reservasi-15,template_variasi,,sintetis
+Q0894,min cara pesan jdwl lewat website gimana,cara_reservasi,val,cara_reservasi-15,cara_reservasi-15,template_variasi,,sintetis
+Q0895,bokingan saya sudah dikonfirmasi belum?,cek_ubah_batal,val,cek_ubah_batal-05,cek_ubah_batal-05,template_variasi,,sintetis
+Q0896,Bokingan saya sudah dikonfirmasi belum min,cek_ubah_batal,val,cek_ubah_batal-05,cek_ubah_batal-05,template_variasi,,sintetis
+Q0897,book saya sudah dikonfirmasi belum ya kak,cek_ubah_batal,val,cek_ubah_batal-05,cek_ubah_batal-05,template_variasi,,sintetis
+Q0898,booking saya sudah dikonfirmasi belum?,cek_ubah_batal,val,cek_ubah_batal-05,cek_ubah_batal-05,manual,,sintetis
+Q0899,Booking saya udah dikonfirmasi belum,cek_ubah_batal,val,cek_ubah_batal-05,cek_ubah_batal-05,template_variasi,,sintetis
+Q0900,booking saya udh dikonfirmasi belum??,cek_ubah_batal,val,cek_ubah_batal-05,cek_ubah_batal-05,template_variasi,,sintetis
+Q0901,hai kak booking saya udh dikonfirmasi belum kak?,cek_ubah_batal,val,cek_ubah_batal-05,cek_ubah_batal-05,template_variasi,,sintetis
+Q0902,bisa majuin jadwal saya?,cek_ubah_batal,val,cek_ubah_batal-10,cek_ubah_batal-10,manual,,sintetis
+Q0903,bisa majuin jdwl saya?,cek_ubah_batal,val,cek_ubah_batal-10,cek_ubah_batal-10,template_variasi,,sintetis
+Q0904,bisa majuin jdwl saya dong kak,cek_ubah_batal,val,cek_ubah_batal-10,cek_ubah_batal-10,template_variasi,,sintetis
+Q0905,hai kak bisa majuin jadwal saya?,cek_ubah_batal,val,cek_ubah_batal-10,cek_ubah_batal-10,template_variasi,,sintetis
+Q0906,"kak mau tanya, bisa majuin jadwal saya??",cek_ubah_batal,val,cek_ubah_batal-10,cek_ubah_batal-10,template_variasi,,sintetis
+Q0907,"permisi kak, bisa majuin jadwal saya 🙏",cek_ubah_batal,val,cek_ubah_batal-10,cek_ubah_batal-10,template_variasi,,sintetis
+Q0908,info,di_luar_konteks,val,di_luar_konteks-05,di_luar_konteks-05,manual,,sintetis
+Q0909,info ya,di_luar_konteks,val,di_luar_konteks-05,di_luar_konteks-05,template_variasi,,sintetis
+Q0910,info ya kak,di_luar_konteks,val,di_luar_konteks-05,di_luar_konteks-05,template_variasi,,sintetis
+Q0911,bisa?,di_luar_konteks,val,di_luar_konteks-07,di_luar_konteks-07,manual,,sintetis
+Q0912,Bisa min,di_luar_konteks,val,di_luar_konteks-07,di_luar_konteks-07,template_variasi,,sintetis
+Q0913,Bisa ya,di_luar_konteks,val,di_luar_konteks-07,di_luar_konteks-07,template_variasi,,sintetis
+Q0914,BISA YA KAK,di_luar_konteks,val,di_luar_konteks-07,di_luar_konteks-07,template_variasi,,sintetis
+Q0915,Bs kak,di_luar_konteks,val,di_luar_konteks-07,di_luar_konteks-07,template_variasi,,sintetis
+Q0916,ka follow back ig aku dong,di_luar_konteks,val,di_luar_konteks-19,di_luar_konteks-19,template_variasi,,sintetis
+Q0917,ka follow back ig aku dong ya kak,di_luar_konteks,val,di_luar_konteks-19,di_luar_konteks-19,template_variasi,,sintetis
+Q0918,kak follow back ig aku dong,di_luar_konteks,val,di_luar_konteks-19,di_luar_konteks-19,manual,,sintetis
+Q0919,Kak follow back ig aku donk ya kak,di_luar_konteks,val,di_luar_konteks-19,di_luar_konteks-19,template_variasi,,sintetis
+Q0920,kakak follow back ig aku dong ya,di_luar_konteks,val,di_luar_konteks-19,di_luar_konteks-19,template_variasi,,sintetis
+Q0921,admin cewek atau cowok?,di_luar_konteks,val,di_luar_konteks-23,di_luar_konteks-23,manual,,sintetis
+Q0922,admin cewek atau cowok kak,di_luar_konteks,val,di_luar_konteks-23,di_luar_konteks-23,template_variasi,,sintetis
+Q0923,Admin cewek atau cowok min,di_luar_konteks,val,di_luar_konteks-23,di_luar_konteks-23,template_variasi,,sintetis
+Q0924,admin cewek atau cowok ya,di_luar_konteks,val,di_luar_konteks-23,di_luar_konteks-23,template_variasi,,sintetis
+Q0925,"Halo kak, kalau sambung kuku + art selesai jam brapa kalau mulai jam 4?",durasi,val,durasi-05,durasi-05,template_variasi,S09,sintetis
+Q0926,"kak numpang tanya, kalau nail art full selesai jam berapa kalau mulai jam 3 sore ya kak",durasi,val,durasi-05,durasi-05,template_variasi,S06,sintetis
+Q0927,"kak numpang tanya, kalau ombre selesai jam berapa kalau mulai jam 5 sore min",durasi,val,durasi-05,durasi-05,template_variasi,S07,sintetis
+Q0928,kalau art full set selesai jam berapa kalau mulai jam 3 sore?,durasi,val,durasi-05,durasi-05,manual,S06,sintetis
+Q0929,kalau french selesai jam berapa kalau mulai jam 4,durasi,val,durasi-05,durasi-05,template_variasi,S07,sintetis
+Q0930,kalau manicure basic selesai jam berapa kalau mulai sore?,durasi,val,durasi-05,durasi-05,template_variasi,S01,sintetis
+Q0931,kalo manicure pedicure selesai jam berapa kalau mulai jam 3 sore?,durasi,val,durasi-05,durasi-05,template_variasi,S03,sintetis
+Q0932,kalo paket wisuda selesai jam brapa kalau mulai jam 10 kak,durasi,val,durasi-05,durasi-05,template_variasi,S15,sintetis
+Q0933,durasi copot extension berapa lama ya,durasi,val,durasi-15,durasi-15,manual,S13,sintetis
+Q0934,durasi gel art full berapa lama ya,durasi,val,durasi-15,durasi-15,template_variasi,S06,sintetis
+Q0935,durasi manicure pedicure berapa lama ya,durasi,val,durasi-15,durasi-15,template_variasi,S03,sintetis
+Q0936,durasi pedi berapa lama ya,durasi,val,durasi-15,durasi-15,template_variasi,S02,sintetis
+Q0937,Durasi perbaikan kuku berapa lama ya dong kak,durasi,val,durasi-15,durasi-15,template_variasi,S14,sintetis
+Q0938,hai kak durasi pedicure basic berapa lma ya,durasi,val,durasi-15,durasi-15,template_variasi,S02,sintetis
+Q0939,kak durasi ombre brp lama ya ya,durasi,val,durasi-15,durasi-15,template_variasi,S07,sintetis
+Q0940,"kak mau tanya, durasi pedicure biasa berapa lma ya",durasi,val,durasi-15,durasi-15,template_variasi,S02,sintetis
+Q0941,french berapaan kak dong,harga,val,harga-03,harga-03,template_variasi,S07,sintetis
+Q0942,gel art dikit berapaan kak,harga,val,harga-03,harga-03,template_variasi,S05,sintetis
+Q0943,gel art dikit berapaan kakak?,harga,val,harga-03,harga-03,template_variasi,S05,sintetis
+Q0944,Kak kutek gel berapaan kakak,harga,val,harga-03,harga-03,template_variasi,S04,sintetis
+Q0945,"kak mau tanya, cat eye berapaan kak kak?",harga,val,harga-03,harga-03,template_variasi,S11,sintetis
+Q0946,paket bridal berapaan kak?,harga,val,harga-03,harga-03,manual,S15,sintetis
+Q0947,paket mani pedi berapaan kakak ya,harga,val,harga-03,harga-03,template_variasi,S03,sintetis
+Q0948,refill extension berapaan kak dong kak,harga,val,harga-03,harga-03,template_variasi,S10,sintetis
+Q0949,"halo kak, nail art per jari berapa?",harga,val,harga-12,harga-12,template_variasi,,sintetis
+Q0950,"halo kak, nail art per jari brp",harga,val,harga-12,harga-12,template_variasi,,sintetis
+Q0951,nail art per jari berapa?,harga,val,harga-12,harga-12,manual,,sintetis
+Q0952,nail art per jari berapa min,harga,val,harga-12,harga-12,template_variasi,,sintetis
+Q0953,nail art per jari brapa,harga,val,harga-12,harga-12,template_variasi,,sintetis
+Q0954,"permisi kak, nail art per jari berapa?",harga,val,harga-12,harga-12,template_variasi,,sintetis
+Q0955,HARGA NYA BERAPA KA BUAT PERBAIKAN KUKU,harga,val,harga-19,harga-19,template_variasi,S14,sintetis
+Q0956,harga nya berapa kak buat nail art full,harga,val,harga-19,harga-19,manual,S06,sintetis
+Q0957,harga nya berapa kak buat paket bridal,harga,val,harga-19,harga-19,template_variasi,S15,sintetis
+Q0958,harga nya brp kak buat copot extension ya kak,harga,val,harga-19,harga-19,template_variasi,S13,sintetis
+Q0959,hrg nya brapa ka buat ombre,harga,val,harga-19,harga-19,template_variasi,S07,sintetis
+Q0960,hrg nya brapa kak buat nail extension kak?,harga,val,harga-19,harga-19,template_variasi,S08,sintetis
+Q0961,kak hrg nya brapa kak buat ombre,harga,val,harga-19,harga-19,template_variasi,S07,sintetis
+Q0962,"permisi kak, hrg nya berapa kak buat paket bridal",harga,val,harga-19,harga-19,template_variasi,S15,sintetis
+Q0963,hai kak hari mgg buka?,jam_operasional,val,jam_operasional-04,jam_operasional-04,template_variasi,,sintetis
+Q0964,"halo kak, hari mgg buka?",jam_operasional,val,jam_operasional-04,jam_operasional-04,template_variasi,,sintetis
+Q0965,hari mgg buka kak,jam_operasional,val,jam_operasional-04,jam_operasional-04,template_variasi,,sintetis
+Q0966,hari minggu buka?,jam_operasional,val,jam_operasional-04,jam_operasional-04,manual,,sintetis
+Q0967,"kak numpang tanya, hari minggu buka?",jam_operasional,val,jam_operasional-04,jam_operasional-04,template_variasi,,sintetis
+Q0968,buka setiap hari?,jam_operasional,val,jam_operasional-06,jam_operasional-06,manual,,sintetis
+Q0969,hai kak buka setiap hari?,jam_operasional,val,jam_operasional-06,jam_operasional-06,template_variasi,,sintetis
+Q0970,"Halo kak, buka setiap hari dong",jam_operasional,val,jam_operasional-06,jam_operasional-06,template_variasi,,sintetis
+Q0971,"permisi kak, buka setiap hari?",jam_operasional,val,jam_operasional-06,jam_operasional-06,template_variasi,,sintetis
+Q0972,hai kak jumat buka jam berapa?,jam_operasional,val,jam_operasional-07,jam_operasional-07,template_variasi,,sintetis
+Q0973,jumat buka jam berapa?,jam_operasional,val,jam_operasional-07,jam_operasional-07,manual,,sintetis
+Q0974,jumat buka jam berapa min,jam_operasional,val,jam_operasional-07,jam_operasional-07,template_variasi,,sintetis
+Q0975,jumat buka jam brp dong kak,jam_operasional,val,jam_operasional-07,jam_operasional-07,template_variasi,,sintetis
+Q0976,"kak mau tanya, jumat buka jam berapa?",jam_operasional,val,jam_operasional-07,jam_operasional-07,template_variasi,,sintetis
+Q0977,"kak mau tanya, jumat buka jam brp dong",jam_operasional,val,jam_operasional-07,jam_operasional-07,template_variasi,,sintetis
+Q0978,Ada extension nail art 🙏,layanan_desain,val,layanan_desain-03,layanan_desain-03,template_variasi,S09,sintetis
+Q0979,ada gel art simple?,layanan_desain,val,layanan_desain-03,layanan_desain-03,manual,S05,sintetis
+Q0980,Ada pedicure biasa,layanan_desain,val,layanan_desain-03,layanan_desain-03,template_variasi,S02,sintetis
+Q0981,ada refill extension?,layanan_desain,val,layanan_desain-03,layanan_desain-03,template_variasi,S10,sintetis
+Q0982,ada repair kuku?,layanan_desain,val,layanan_desain-03,layanan_desain-03,template_variasi,S14,sintetis
+Q0983,ada soft gel extension,layanan_desain,val,layanan_desain-03,layanan_desain-03,template_variasi,S08,sintetis
+Q0984,kak ada sambung kuku + art?,layanan_desain,val,layanan_desain-03,layanan_desain-03,template_variasi,S09,sintetis
+Q0985,"permisi kak, ada perbaikan kuku dong",layanan_desain,val,layanan_desain-03,layanan_desain-03,template_variasi,S14,sintetis
+Q0986,bisa extension kotak atau almond?,layanan_desain,val,layanan_desain-09,layanan_desain-09,manual,,sintetis
+Q0987,bisa extension kotak atau almond dong,layanan_desain,val,layanan_desain-09,layanan_desain-09,template_variasi,,sintetis
+Q0988,bisa extension kotak atau almond kak?,layanan_desain,val,layanan_desain-09,layanan_desain-09,template_variasi,,sintetis
+Q0989,bs extension kotak atau almond dong kak,layanan_desain,val,layanan_desain-09,layanan_desain-09,template_variasi,,sintetis
+Q0990,Hai kak bisa extension kotak atau almond?,layanan_desain,val,layanan_desain-09,layanan_desain-09,template_variasi,,sintetis
+Q0991,bisa potong rambut juga?,layanan_desain,val,layanan_desain-19,layanan_desain-19,manual,,sintetis
+Q0992,bisa potong rambut juga kak,layanan_desain,val,layanan_desain-19,layanan_desain-19,template_variasi,,sintetis
+Q0993,bs potong rambut juga kak?,layanan_desain,val,layanan_desain-19,layanan_desain-19,template_variasi,,sintetis
+Q0994,hai kak bisa potong rambut juga 🙏,layanan_desain,val,layanan_desain-19,layanan_desain-19,template_variasi,,sintetis
+Q0995,"kak mau tanya, bisa potong rambut juga?",layanan_desain,val,layanan_desain-19,layanan_desain-19,template_variasi,,sintetis
+Q0996,"kak numpang tanya, bisa potong rambut juga 🙏",layanan_desain,val,layanan_desain-19,layanan_desain-19,template_variasi,,sintetis
+Q0997,Hai kak studio nya di jambi sebelah mana?,lokasi,val,lokasi-09,lokasi-09,template_variasi,,sintetis
+Q0998,"kak mau tanya, studio nya di jambi sebelah mana??",lokasi,val,lokasi-09,lokasi-09,template_variasi,,sintetis
+Q0999,studio nya di jambi sebelah mana?,lokasi,val,lokasi-09,lokasi-09,manual,,sintetis
+Q1000,Studio nya di jambi sebelah mana dong,lokasi,val,lokasi-09,lokasi-09,template_variasi,,sintetis
+Q1001,hai kak masuk gang ga ka?,lokasi,val,lokasi-12,lokasi-12,template_variasi,,sintetis
+Q1002,HAI KAK MASUK GANG GA KAK?,lokasi,val,lokasi-12,lokasi-12,template_variasi,,sintetis
+Q1003,"halo kak, masuk gang ga kak",lokasi,val,lokasi-12,lokasi-12,template_variasi,,sintetis
+Q1004,"Maaf kak, masuk gang ga kak??",lokasi,val,lokasi-12,lokasi-12,template_variasi,,sintetis
+Q1005,masuk gang ga kak?,lokasi,val,lokasi-12,lokasi-12,manual,,sintetis
+Q1006,"Permisi kak, masuk gang ga kak",lokasi,val,lokasi-12,lokasi-12,template_variasi,,sintetis
+Q1007,"kak mau tanya, nomor rekening nya berapa dong",pembayaran,val,pembayaran-06,pembayaran-06,template_variasi,,sintetis
+Q1008,"kak numpang tanya, nomor rekening nya brp?",pembayaran,val,pembayaran-06,pembayaran-06,template_variasi,,sintetis
+Q1009,Min nomor rekening nya berapa kak?,pembayaran,val,pembayaran-06,pembayaran-06,template_variasi,,sintetis
+Q1010,nomor rekening nya berapa?,pembayaran,val,pembayaran-06,pembayaran-06,manual,,sintetis
+Q1011,nomor rekening nya berapa kak,pembayaran,val,pembayaran-06,pembayaran-06,template_variasi,,sintetis
+Q1012,nomor rekening nya brapa??,pembayaran,val,pembayaran-06,pembayaran-06,template_variasi,,sintetis
+Q1013,Nomor rekening nya brp?,pembayaran,val,pembayaran-06,pembayaran-06,template_variasi,,sintetis
+Q1014,bukti transfer dikirim ke mana?,pembayaran,val,pembayaran-12,pembayaran-12,manual,,sintetis
+Q1015,"halo kak, bukti transfer dikirim ke mana?",pembayaran,val,pembayaran-12,pembayaran-12,template_variasi,,sintetis
+Q1016,kak bukti transfer dikirim ke mana?,pembayaran,val,pembayaran-12,pembayaran-12,template_variasi,,sintetis
+Q1017,min bukti transfer dikirim ke mana ya kak,pembayaran,val,pembayaran-12,pembayaran-12,template_variasi,,sintetis
+Q1018,hai kak kuku saya lepas padahal baru kemarin,perawatan_keluhan,val,perawatan_keluhan-01,perawatan_keluhan-01,template_variasi,,sintetis
+Q1019,"halo kak, kuku saya lepas padahal baru kemarin",perawatan_keluhan,val,perawatan_keluhan-01,perawatan_keluhan-01,template_variasi,,sintetis
+Q1020,"Kak mau tanya, kuku saya lepas padahal baru kemarin",perawatan_keluhan,val,perawatan_keluhan-01,perawatan_keluhan-01,template_variasi,,sintetis
+Q1021,kuku saya lepas padahal baru kemarin,perawatan_keluhan,val,perawatan_keluhan-01,perawatan_keluhan-01,manual,,sintetis
+Q1022,KUKU SAYA LEPAS PADAHAL BARU KEMARIN DONG KAK,perawatan_keluhan,val,perawatan_keluhan-01,perawatan_keluhan-01,template_variasi,,sintetis
+Q1023,kuku saya lepas padhaal baru kemarin,perawatan_keluhan,val,perawatan_keluhan-01,perawatan_keluhan-01,template_variasi,,sintetis
+Q1024,"Permisi kak, kuku saya lepas padahal baru kemarin",perawatan_keluhan,val,perawatan_keluhan-01,perawatan_keluhan-01,template_variasi,,sintetis
+Q1025,jari saya iritasi setelah gel,perawatan_keluhan,val,perawatan_keluhan-09,perawatan_keluhan-09,manual,,sintetis
+Q1026,jari saya iritasi setelah gel ya,perawatan_keluhan,val,perawatan_keluhan-09,perawatan_keluhan-09,template_variasi,,sintetis
+Q1027,kak jari saya iritasi setelah gel,perawatan_keluhan,val,perawatan_keluhan-09,perawatan_keluhan-09,template_variasi,,sintetis
+Q1028,"Maaf kak, jari saya iritasi setelah gel dong",perawatan_keluhan,val,perawatan_keluhan-09,perawatan_keluhan-09,template_variasi,,sintetis
+Q1029,"permisi kak, jari saya iritasi setelah gel kak?",perawatan_keluhan,val,perawatan_keluhan-09,perawatan_keluhan-09,template_variasi,,sintetis
+Q1030,maaksih ka,sapaan,val,sapaan-05,sapaan-05,template_variasi,,sintetis
+Q1031,makasih kak,sapaan,val,sapaan-05,sapaan-05,manual,,sintetis
+Q1032,makasih kak min,sapaan,val,sapaan-05,sapaan-05,template_variasi,,sintetis
+Q1033,makasih kakak,sapaan,val,sapaan-05,sapaan-05,template_variasi,,sintetis
+Q1034,oke ka siap,sapaan,val,sapaan-07,sapaan-07,template_variasi,,sintetis
+Q1035,oke kak siap,sapaan,val,sapaan-07,sapaan-07,manual,,sintetis
+Q1036,oke kak siap ya,sapaan,val,sapaan-07,sapaan-07,template_variasi,,sintetis
+Q1037,wah makasi kak hasilyna bagus,sapaan,val,sapaan-12,sapaan-12,template_variasi,,sintetis
+Q1038,wah makasih ka hasilnya bagus,sapaan,val,sapaan-12,sapaan-12,template_variasi,,sintetis
+Q1039,wah makasih kak hasilnya bagus,sapaan,val,sapaan-12,sapaan-12,manual,,sintetis
+Q1040,wah makasih kak hasilnya bagus kak,sapaan,val,sapaan-12,sapaan-12,template_variasi,,sintetis
+Q1041,wah makasih kak hasilnya bagus ya,sapaan,val,sapaan-12,sapaan-12,template_variasi,,sintetis
+Q1042,sampai jumpa sabtu ya ka,sapaan,val,sapaan-24,sapaan-24,template_variasi,,sintetis
+Q1043,sampai jumpa sabtu ya kak,sapaan,val,sapaan-24,sapaan-24,manual,,sintetis
+Q1044,sampai jumpa sabtu ya kak min,sapaan,val,sapaan-24,sapaan-24,template_variasi,,sintetis
+Q1045,smapai jumpa sabtu ya kak,sapaan,val,sapaan-24,sapaan-24,template_variasi,,sintetis
+Q1046,terimakasih infonya min,sapaan,val,sapaan-30,sapaan-30,manual,,sintetis
+Q1047,Terimkaasih infonya min ya kak,sapaan,val,sapaan-30,sapaan-30,template_variasi,,sintetis
+Q1048,gimana cara booking?,cara_reservasi,test,cara_reservasi-01,cara_reservasi-01,manual,,sintetis
+Q1049,gimn cara book min,cara_reservasi,test,cara_reservasi-01,cara_reservasi-01,template_variasi,,sintetis
+Q1050,gmn cara booking dong,cara_reservasi,test,cara_reservasi-01,cara_reservasi-01,template_variasi,,sintetis
+Q1051,"kak mau tanya, gimana cara bokingan",cara_reservasi,test,cara_reservasi-01,cara_reservasi-01,template_variasi,,sintetis
+Q1052,"kak mau tanya, gimana cara booking kak?",cara_reservasi,test,cara_reservasi-01,cara_reservasi-01,template_variasi,,sintetis
+Q1053,"kak numpang tanya, gimana cara booking?",cara_reservasi,test,cara_reservasi-01,cara_reservasi-01,template_variasi,,sintetis
+Q1054,hai kak selasa pagi masih ada slot,cara_reservasi,test,cara_reservasi-03,cara_reservasi-03,template_variasi,,sintetis
+Q1055,"Kak numpang tanya, kamis jam 7 malam masih ada slot dong",cara_reservasi,test,cara_reservasi-03,cara_reservasi-03,template_variasi,,sintetis
+Q1056,kamis jam 4 masih ada slot?,cara_reservasi,test,cara_reservasi-03,cara_reservasi-03,template_variasi,,sintetis
+Q1057,min minggu jam 5 sore masih ada slot,cara_reservasi,test,cara_reservasi-03,cara_reservasi-03,template_variasi,,sintetis
+Q1058,min weekend jam 1 siang masih ada slot,cara_reservasi,test,cara_reservasi-03,cara_reservasi-03,template_variasi,,sintetis
+Q1059,rabu jam 4 masih ada slot?,cara_reservasi,test,cara_reservasi-03,cara_reservasi-03,manual,,sintetis
+Q1060,selasa sore masih ada slot?,cara_reservasi,test,cara_reservasi-03,cara_reservasi-03,template_variasi,,sintetis
+Q1061,weekend jam 7 malam masih ada slot??,cara_reservasi,test,cara_reservasi-03,cara_reservasi-03,template_variasi,,sintetis
+Q1062,booking atas nama saya ada g?,cek_ubah_batal,test,cek_ubah_batal-11,cek_ubah_batal-11,template_variasi,,sintetis
+Q1063,booking atas nama saya ada ga?,cek_ubah_batal,test,cek_ubah_batal-11,cek_ubah_batal-11,manual,,sintetis
+Q1064,BOOKING ATAS NAMA SAYA ADA NGGAK?,cek_ubah_batal,test,cek_ubah_batal-11,cek_ubah_batal-11,template_variasi,,sintetis
+Q1065,Hai kak bokingan atas nama saya ada ga?,cek_ubah_batal,test,cek_ubah_batal-11,cek_ubah_batal-11,template_variasi,,sintetis
+Q1066,Min book atas nama saya ada ga?,cek_ubah_batal,test,cek_ubah_batal-11,cek_ubah_batal-11,template_variasi,,sintetis
+Q1067,"permisi kak, bokingan atas nama saya ada g",cek_ubah_batal,test,cek_ubah_batal-11,cek_ubah_batal-11,template_variasi,,sintetis
+Q1068,batal bokingan caranya gimana,cek_ubah_batal,test,cek_ubah_batal-15,cek_ubah_batal-15,template_variasi,,sintetis
+Q1069,batal bokingan caranya gimn min,cek_ubah_batal,test,cek_ubah_batal-15,cek_ubah_batal-15,template_variasi,,sintetis
+Q1070,batal book caranya gimana,cek_ubah_batal,test,cek_ubah_batal-15,cek_ubah_batal-15,template_variasi,,sintetis
+Q1071,batal booking caranya gimana,cek_ubah_batal,test,cek_ubah_batal-15,cek_ubah_batal-15,manual,,sintetis
+Q1072,BATAL BOOKING CARANYA GIMN,cek_ubah_batal,test,cek_ubah_batal-15,cek_ubah_batal-15,template_variasi,,sintetis
+Q1073,"halo kak, batal booking caranya gimana",cek_ubah_batal,test,cek_ubah_batal-15,cek_ubah_batal-15,template_variasi,,sintetis
+Q1074,"maaf kak, batal book caranya gimana min",cek_ubah_batal,test,cek_ubah_batal-15,cek_ubah_batal-15,template_variasi,,sintetis
+Q1075,jual kutek buat dipake sendiri?,di_luar_konteks,test,di_luar_konteks-08,di_luar_konteks-08,manual,,sintetis
+Q1076,jual kutek buat dipake sendiri kak,di_luar_konteks,test,di_luar_konteks-08,di_luar_konteks-08,template_variasi,,sintetis
+Q1077,Jual kutek buat dipake sendiri min,di_luar_konteks,test,di_luar_konteks-08,di_luar_konteks-08,template_variasi,,sintetis
+Q1078,jual kutek buat dpiake sendiri min,di_luar_konteks,test,di_luar_konteks-08,di_luar_konteks-08,template_variasi,,sintetis
+Q1079,bisa jadi reselelr produk kutek,di_luar_konteks,test,di_luar_konteks-20,di_luar_konteks-20,template_variasi,,sintetis
+Q1080,bisa jadi reseller produk kutek?,di_luar_konteks,test,di_luar_konteks-20,di_luar_konteks-20,manual,,sintetis
+Q1081,Bisa jadi reseller produk kutek ya kak,di_luar_konteks,test,di_luar_konteks-20,di_luar_konteks-20,template_variasi,,sintetis
+Q1082,bisa jadi reseller proudk kutek ya,di_luar_konteks,test,di_luar_konteks-20,di_luar_konteks-20,template_variasi,,sintetis
+Q1083,bs jadi reseller produk kutek?,di_luar_konteks,test,di_luar_konteks-20,di_luar_konteks-20,template_variasi,,sintetis
+Q1084,bisa titip paket di studio?,di_luar_konteks,test,di_luar_konteks-25,di_luar_konteks-25,manual,,sintetis
+Q1085,Bisa titip paket di studio ya,di_luar_konteks,test,di_luar_konteks-25,di_luar_konteks-25,template_variasi,,sintetis
+Q1086,bs titip paket di studio?,di_luar_konteks,test,di_luar_konteks-25,di_luar_konteks-25,template_variasi,,sintetis
+Q1087,bs titip paket di studio ya kak,di_luar_konteks,test,di_luar_konteks-25,di_luar_konteks-25,template_variasi,,sintetis
+Q1088,boleh minta foto studio buat tugas kuliah?,di_luar_konteks,test,di_luar_konteks-29,di_luar_konteks-29,manual,,sintetis
+Q1089,boleh minta foto studio buat tugas kuliah min,di_luar_konteks,test,di_luar_konteks-29,di_luar_konteks-29,template_variasi,,sintetis
+Q1090,boleh minta foto studio buat tugas kuliah ya,di_luar_konteks,test,di_luar_konteks-29,di_luar_konteks-29,template_variasi,,sintetis
+Q1091,halo?? ada orang?,di_luar_konteks,test,di_luar_konteks-31,di_luar_konteks-31,manual,,sintetis
+Q1092,halo?? ada orang min,di_luar_konteks,test,di_luar_konteks-31,di_luar_konteks-31,template_variasi,,sintetis
+Q1093,Halo?? ada orang ya kak,di_luar_konteks,test,di_luar_konteks-31,di_luar_konteks-31,template_variasi,,sintetis
+Q1094,ext + art sama nail art full berapa lama totalnya??,durasi,test,durasi-06,durasi-06,template_variasi,S09,sintetis
+Q1095,"halo kak, nail art simple sama nail art full berapa lama totalnya dong",durasi,test,durasi-06,durasi-06,template_variasi,S05,sintetis
+Q1096,"kak mau tanya, full art sama nail art full brapa lama totalnya?",durasi,test,durasi-06,durasi-06,template_variasi,S06,sintetis
+Q1097,nail art simple sama nail art full berapa lma totalnya 🙏,durasi,test,durasi-06,durasi-06,template_variasi,S05,sintetis
+Q1098,nail art simple sama nail art full brapa lma totalnya,durasi,test,durasi-06,durasi-06,template_variasi,S05,sintetis
+Q1099,paket bridal sama nail art full berapa lama totalnya?,durasi,test,durasi-06,durasi-06,manual,S15,sintetis
+Q1100,paket wisuda sama nail art full brapa lama totalnya kak,durasi,test,durasi-06,durasi-06,template_variasi,S15,sintetis
+Q1101,"permisi kak, magnet sama nail art full berapa lama totalnya?",durasi,test,durasi-06,durasi-06,template_variasi,S11,sintetis
+Q1102,hai kak copot extension bs cepet ga soalnya ada acara kak?,durasi,test,durasi-10,durasi-10,template_variasi,S13,sintetis
+Q1103,kak gelpolish bisa cepet nggak soalnya ada acara,durasi,test,durasi-10,durasi-10,template_variasi,S04,sintetis
+Q1104,"maaf kak, manicure pedicure bs cepet ga soalnya ada acara",durasi,test,durasi-10,durasi-10,template_variasi,S03,sintetis
+Q1105,magnet bs cepet ga soalnya ada acara,durasi,test,durasi-10,durasi-10,template_variasi,S11,sintetis
+Q1106,manicure pedicure bisa cepet nggak soalnya ada acara ya,durasi,test,durasi-10,durasi-10,template_variasi,S03,sintetis
+Q1107,ombre bisa cepet ga soalnya ada acara,durasi,test,durasi-10,durasi-10,manual,S07,sintetis
+Q1108,paket mani pedi bisa cepet gak soalnya ada acara,durasi,test,durasi-10,durasi-10,template_variasi,S03,sintetis
+Q1109,PEDI BISA CEPET GA SOALNYA ADA ACARA,durasi,test,durasi-10,durasi-10,template_variasi,S02,sintetis
+Q1110,"halo kak, pricelist dong ka",harga,test,harga-05,harga-05,template_variasi,,sintetis
+Q1111,"kak numpang tanya, pricelist donk ka",harga,test,harga-05,harga-05,template_variasi,,sintetis
+Q1112,"permisi kak, pricelist dong ka dong",harga,test,harga-05,harga-05,template_variasi,,sintetis
+Q1113,pricelist dong kak,harga,test,harga-05,harga-05,manual,,sintetis
+Q1114,Pricelist dong kakak,harga,test,harga-05,harga-05,template_variasi,,sintetis
+Q1115,Pricelist donk kakak,harga,test,harga-05,harga-05,template_variasi,,sintetis
+Q1116,biaya gel + art simple utk kuku panjang beda ga kak?,harga,test,harga-11,harga-11,template_variasi,S05,sintetis
+Q1117,biaya isi ulang ext buat kuku panjang beda nggak?,harga,test,harga-11,harga-11,template_variasi,S10,sintetis
+Q1118,biaya lepas ext untuk kuku panjang beda ga?,harga,test,harga-11,harga-11,template_variasi,S13,sintetis
+Q1119,biaya nail art simple untuk kuku panjang beda ga?,harga,test,harga-11,harga-11,manual,S05,sintetis
+Q1120,Biaya ombre untuk kuku panjang beda nggak?,harga,test,harga-11,harga-11,template_variasi,S07,sintetis
+Q1121,"kak mau tanya, biaya copot gel untuk kuku panjang beda ga",harga,test,harga-11,harga-11,template_variasi,S12,sintetis
+Q1122,"kak mau tanya, biaya repair kuku untuk kuku panjang beda ga?",harga,test,harga-11,harga-11,template_variasi,S14,sintetis
+Q1123,"kak numpang tanya, biaya french tip untuk kuku panjang beda nggak",harga,test,harga-11,harga-11,template_variasi,S07,sintetis
+Q1124,hai kak minta list harga semua layanan,harga,test,harga-14,harga-14,template_variasi,,sintetis
+Q1125,"kak mau tanya, minta list hrg semua layanan",harga,test,harga-14,harga-14,template_variasi,,sintetis
+Q1126,kak minta list hrg semua layanan,harga,test,harga-14,harga-14,template_variasi,,sintetis
+Q1127,"Kak numpang tanya, minta list hrg semua layanan",harga,test,harga-14,harga-14,template_variasi,,sintetis
+Q1128,minta list harga semua layanan,harga,test,harga-14,harga-14,manual,,sintetis
+Q1129,minta list harga semua laynaan 🙏,harga,test,harga-14,harga-14,template_variasi,,sintetis
+Q1130,MINTA LIST HRG SEMUA LAYANAN YA,harga,test,harga-14,harga-14,template_variasi,,sintetis
+Q1131,"permisi kak, minta list hrg semua layanan",harga,test,harga-14,harga-14,template_variasi,,sintetis
+Q1132,"maaf kak, tutup jam berapa?",jam_operasional,test,jam_operasional-02,jam_operasional-02,template_variasi,,sintetis
+Q1133,tutup jam berapa?,jam_operasional,test,jam_operasional-02,jam_operasional-02,manual,,sintetis
+Q1134,Tutup jam berapa dong,jam_operasional,test,jam_operasional-02,jam_operasional-02,template_variasi,,sintetis
+Q1135,tutup jam berapa kak?,jam_operasional,test,jam_operasional-02,jam_operasional-02,template_variasi,,sintetis
+Q1136,tutup jam brapa 🙏,jam_operasional,test,jam_operasional-02,jam_operasional-02,template_variasi,,sintetis
+Q1137,tutup jam brp?,jam_operasional,test,jam_operasional-02,jam_operasional-02,template_variasi,,sintetis
+Q1138,hai kak malam masih buka ga kak,jam_operasional,test,jam_operasional-11,jam_operasional-11,template_variasi,,sintetis
+Q1139,"kak numpang tanya, malam masih buka nggak??",jam_operasional,test,jam_operasional-11,jam_operasional-11,template_variasi,,sintetis
+Q1140,"maaf kak, malam masih buka g dong",jam_operasional,test,jam_operasional-11,jam_operasional-11,template_variasi,,sintetis
+Q1141,malam masih buka ga?,jam_operasional,test,jam_operasional-11,jam_operasional-11,manual,,sintetis
+Q1142,malam masih buka gak?,jam_operasional,test,jam_operasional-11,jam_operasional-11,template_variasi,,sintetis
+Q1143,bisa request desain sesuai foto pinterest?,layanan_desain,test,layanan_desain-05,layanan_desain-05,manual,,sintetis
+Q1144,bisa request desain sesuai foto pinterest min,layanan_desain,test,layanan_desain-05,layanan_desain-05,template_variasi,,sintetis
+Q1145,hai kak bisa request desain sesuai foto pinterest?,layanan_desain,test,layanan_desain-05,layanan_desain-05,template_variasi,,sintetis
+Q1146,"kak mau tanya, bisa request desain sesuai foto pinterest?",layanan_desain,test,layanan_desain-05,layanan_desain-05,template_variasi,,sintetis
+Q1147,"kak numpang tanya, bs request desain sesuai foto pinterest?",layanan_desain,test,layanan_desain-05,layanan_desain-05,template_variasi,,sintetis
+Q1148,"Maaf kak, bisa request desain sesuai foto pinterest?",layanan_desain,test,layanan_desain-05,layanan_desain-05,template_variasi,,sintetis
+Q1149,min bs request desain sesuai foto pinterest?,layanan_desain,test,layanan_desain-05,layanan_desain-05,template_variasi,,sintetis
+Q1150,bisa nail art 3D pake charm?,layanan_desain,test,layanan_desain-07,layanan_desain-07,manual,,sintetis
+Q1151,hai kak bs nail art 3D pake charm?,layanan_desain,test,layanan_desain-07,layanan_desain-07,template_variasi,,sintetis
+Q1152,"halo kak, bisa nail art 3D pake charm",layanan_desain,test,layanan_desain-07,layanan_desain-07,template_variasi,,sintetis
+Q1153,"kak mau tanya, bisa nail art 3D pake charm",layanan_desain,test,layanan_desain-07,layanan_desain-07,template_variasi,,sintetis
+Q1154,hai kak terima refill extension untuk kuku pendek kak?,layanan_desain,test,layanan_desain-08,layanan_desain-08,template_variasi,S10,sintetis
+Q1155,"Kak numpang tanya, terima manicure+pedicure buat kuku pendek",layanan_desain,test,layanan_desain-08,layanan_desain-08,template_variasi,S03,sintetis
+Q1156,Kak terima refill extension untuk kuku pendek,layanan_desain,test,layanan_desain-08,layanan_desain-08,template_variasi,S10,sintetis
+Q1157,TERIMA GEL ART SIMPLE BUAT KUKU PENDEK 🙏,layanan_desain,test,layanan_desain-08,layanan_desain-08,template_variasi,S05,sintetis
+Q1158,terima ombre pink untuk kuku pendek?,layanan_desain,test,layanan_desain-08,layanan_desain-08,template_variasi,S07,sintetis
+Q1159,Terima pedicure biasa utk kuku pendek ya,layanan_desain,test,layanan_desain-08,layanan_desain-08,template_variasi,S02,sintetis
+Q1160,terima refill untuk kuku pendek?,layanan_desain,test,layanan_desain-08,layanan_desain-08,manual,S10,sintetis
+Q1161,kak lokasi studio di mana,lokasi,test,lokasi-02,lokasi-02,template_variasi,,sintetis
+Q1162,lokasi studio di mana?,lokasi,test,lokasi-02,lokasi-02,manual,,sintetis
+Q1163,lokasi studio di mana ya,lokasi,test,lokasi-02,lokasi-02,template_variasi,,sintetis
+Q1164,min lokasi studio di mana?,lokasi,test,lokasi-02,lokasi-02,template_variasi,,sintetis
+Q1165,"Kak mau tanya, minta link google maps dong kak",lokasi,test,lokasi-04,lokasi-04,template_variasi,,sintetis
+Q1166,"maaf kak, minta link google maps min",lokasi,test,lokasi-04,lokasi-04,template_variasi,,sintetis
+Q1167,min minta link gogole maps,lokasi,test,lokasi-04,lokasi-04,template_variasi,,sintetis
+Q1168,min minta link google maps,lokasi,test,lokasi-04,lokasi-04,template_variasi,,sintetis
+Q1169,minta link google maps,lokasi,test,lokasi-04,lokasi-04,manual,,sintetis
+Q1170,minta link google maps kak,lokasi,test,lokasi-04,lokasi-04,template_variasi,,sintetis
+Q1171,bayar nya di tempat atau transfer?,pembayaran,test,pembayaran-04,pembayaran-04,manual,,sintetis
+Q1172,Bayar nya di tempat atau transfer dong,pembayaran,test,pembayaran-04,pembayaran-04,template_variasi,,sintetis
+Q1173,bayar nya di tempat atau transfer ya,pembayaran,test,pembayaran-04,pembayaran-04,template_variasi,,sintetis
+Q1174,hai kak bayar nya di tempat atau transfer?,pembayaran,test,pembayaran-04,pembayaran-04,template_variasi,,sintetis
+Q1175,"HALO KAK, BAYAR NYA DI TEMPAT ATAU TRANSFER?",pembayaran,test,pembayaran-04,pembayaran-04,template_variasi,,sintetis
+Q1176,"permisi kak, bayar nya di tempat atau transfer ya",pembayaran,test,pembayaran-04,pembayaran-04,template_variasi,,sintetis
+Q1177,bisa split bill?,pembayaran,test,pembayaran-09,pembayaran-09,manual,,sintetis
+Q1178,bisa split bill ya,pembayaran,test,pembayaran-09,pembayaran-09,template_variasi,,sintetis
+Q1179,HAI KAK BS SPLIT BILL?,pembayaran,test,pembayaran-09,pembayaran-09,template_variasi,,sintetis
+Q1180,"kak mau tanya, bisa split bill dong kak",pembayaran,test,pembayaran-09,pembayaran-09,template_variasi,,sintetis
+Q1181,"kak mau tanya, bisa split bill ya",pembayaran,test,pembayaran-09,pembayaran-09,template_variasi,,sintetis
+Q1182,"kak numpang tanya, bisa split bill?",pembayaran,test,pembayaran-09,pembayaran-09,template_variasi,,sintetis
+Q1183,hasil nya kurang rapi ka,perawatan_keluhan,test,perawatan_keluhan-10,perawatan_keluhan-10,template_variasi,,sintetis
+Q1184,Hasil nya kurang rapi ka min,perawatan_keluhan,test,perawatan_keluhan-10,perawatan_keluhan-10,template_variasi,,sintetis
+Q1185,hasil nya kurang rapi kak,perawatan_keluhan,test,perawatan_keluhan-10,perawatan_keluhan-10,manual,,sintetis
+Q1186,hasil nya kurang rapi kak ya kak,perawatan_keluhan,test,perawatan_keluhan-10,perawatan_keluhan-10,template_variasi,,sintetis
+Q1187,hasil nya kurang rapi kakak ya kak,perawatan_keluhan,test,perawatan_keluhan-10,perawatan_keluhan-10,template_variasi,,sintetis
+Q1188,kak hasil nya kurang rapi kak??,perawatan_keluhan,test,perawatan_keluhan-10,perawatan_keluhan-10,template_variasi,,sintetis
+Q1189,boleh cuci piring abis extension?,perawatan_keluhan,test,perawatan_keluhan-11,perawatan_keluhan-11,manual,,sintetis
+Q1190,boleh cuci piring abis extension dong,perawatan_keluhan,test,perawatan_keluhan-11,perawatan_keluhan-11,template_variasi,,sintetis
+Q1191,kak boleh cuci piring abis extension 🙏,perawatan_keluhan,test,perawatan_keluhan-11,perawatan_keluhan-11,template_variasi,,sintetis
+Q1192,"kak mau tanya, boleh cuci piring abis extension?",perawatan_keluhan,test,perawatan_keluhan-11,perawatan_keluhan-11,template_variasi,,sintetis
+Q1193,min boleh cuci piring abis extension?,perawatan_keluhan,test,perawatan_keluhan-11,perawatan_keluhan-11,template_variasi,,sintetis
+Q1194,ASSALAMAULAIKUM,sapaan,test,sapaan-04,sapaan-04,template_variasi,,sintetis
+Q1195,assalamualaikum,sapaan,test,sapaan-04,sapaan-04,manual,,sintetis
+Q1196,Assalamualaikum ya kak,sapaan,test,sapaan-04,sapaan-04,template_variasi,,sintetis
+Q1197,assalamualiakum,sapaan,test,sapaan-04,sapaan-04,template_variasi,,sintetis
+Q1198,hai,sapaan,test,sapaan-17,sapaan-17,manual,,sintetis
+Q1199,hai kak,sapaan,test,sapaan-17,sapaan-17,template_variasi,,sintetis
+Q1200,halo selamat siang,sapaan,test,sapaan-18,sapaan-18,manual,,sintetis
+Q1201,halo selamat siang kak,sapaan,test,sapaan-18,sapaan-18,template_variasi,,sintetis
+Q1202,halo selamat siang min,sapaan,test,sapaan-18,sapaan-18,template_variasi,,sintetis
+Q1203,halo selamat siang ya,sapaan,test,sapaan-18,sapaan-18,template_variasi,,sintetis
+Q1204,hehe iya ka,sapaan,test,sapaan-26,sapaan-26,template_variasi,,sintetis
+Q1205,hehe iya kak,sapaan,test,sapaan-26,sapaan-26,manual,,sintetis
+Q1206,hehe iya kak kak,sapaan,test,sapaan-26,sapaan-26,template_variasi,,sintetis
+Q1207,hehe iya kak ya,sapaan,test,sapaan-26,sapaan-26,template_variasi,,sintetis
+Q1208,hehe iya kak ya kak,sapaan,test,sapaan-26,sapaan-26,template_variasi,,sintetis
+Q1209,mantap kak,sapaan,test,sapaan-27,sapaan-27,manual,,sintetis
+Q1210,Mantap kak kak,sapaan,test,sapaan-27,sapaan-27,template_variasi,,sintetis
+Q1211,mantap kakak,sapaan,test,sapaan-27,sapaan-27,template_variasi,,sintetis

@@ -1,0 +1,440 @@
+[
+  {
+    "pengeluaran_id": "P001",
+    "tanggal": "2026-04-01",
+    "bulan": "2026-04",
+    "keterangan": "bayar sewa tempat",
+    "kategori": "sewa",
+    "jumlah": 1500000,
+    "metode_bayar": "transfer",
+    "status_tanggal": "saran_v2",
+    "flags": [
+      "tanggal_saran_v2"
+    ]
+  },
+  {
+    "pengeluaran_id": "P002",
+    "tanggal": "2026-04-09",
+    "bulan": "2026-04",
+    "keterangan": "token listrik + wifi",
+    "kategori": "utilitas",
+    "jumlah": 411000,
+    "metode_bayar": "transfer",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P003",
+    "tanggal": "2026-04-21",
+    "bulan": "2026-04",
+    "keterangan": "kapas, tisu, cleanser",
+    "kategori": "bahan",
+    "jumlah": 120000,
+    "metode_bayar": "qris",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P004",
+    "tanggal": "2026-04-23",
+    "bulan": "2026-04",
+    "keterangan": "gel polish + base top coat",
+    "kategori": "bahan",
+    "jumlah": 600000,
+    "metode_bayar": "tunai",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P005",
+    "tanggal": "2026-05-01",
+    "bulan": "2026-05",
+    "keterangan": "bayar sewa tempat",
+    "kategori": "sewa",
+    "jumlah": 1500000,
+    "metode_bayar": "transfer",
+    "status_tanggal": "saran_v2",
+    "flags": [
+      "tanggal_saran_v2"
+    ]
+  },
+  {
+    "pengeluaran_id": "P006",
+    "tanggal": "2026-05-07",
+    "bulan": "2026-05",
+    "keterangan": "token listrik + wifi",
+    "kategori": "utilitas",
+    "jumlah": 325000,
+    "metode_bayar": "qris",
+    "status_tanggal": "asli",
+    "flags": [
+      "kategori_diisi_dari_keterangan_cek"
+    ]
+  },
+  {
+    "pengeluaran_id": "P007",
+    "tanggal": "2026-05-09",
+    "bulan": "2026-05",
+    "keterangan": "ganti lampu UV",
+    "kategori": "alat",
+    "jumlah": 185000,
+    "metode_bayar": "qris",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P008",
+    "tanggal": "2026-05-15",
+    "bulan": "2026-05",
+    "keterangan": "kapas tisu alkohol",
+    "kategori": "bahan",
+    "jumlah": 70000,
+    "metode_bayar": "tunai",
+    "status_tanggal": "asli",
+    "flags": [
+      "kategori_diisi_dari_keterangan_cek"
+    ]
+  },
+  {
+    "pengeluaran_id": "P009",
+    "tanggal": "2026-05-20",
+    "bulan": "2026-05",
+    "keterangan": "beli cat gel baru",
+    "kategori": "bahan",
+    "jumlah": 600000,
+    "metode_bayar": "qris",
+    "status_tanggal": "asli",
+    "flags": [
+      "kategori_diisi_dari_keterangan_cek"
+    ]
+  },
+  {
+    "pengeluaran_id": "P010",
+    "tanggal": "2026-06-01",
+    "bulan": "2026-06",
+    "keterangan": "bayar sewa tempat",
+    "kategori": "sewa",
+    "jumlah": 1500000,
+    "metode_bayar": "tunai",
+    "status_tanggal": "saran_v2",
+    "flags": [
+      "tanggal_saran_v2"
+    ]
+  },
+  {
+    "pengeluaran_id": "P011",
+    "tanggal": "2026-06-03",
+    "bulan": "2026-06",
+    "keterangan": "beli bor kuku baru",
+    "kategori": "alat",
+    "jumlah": 350000,
+    "metode_bayar": "transfer",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P012",
+    "tanggal": "2026-06-09",
+    "bulan": "2026-06",
+    "keterangan": "token listrik + wifi",
+    "kategori": "utilitas",
+    "jumlah": 419000,
+    "metode_bayar": "tunai",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P013",
+    "tanggal": "2026-06-19",
+    "bulan": "2026-06",
+    "keterangan": "bensin belanja",
+    "kategori": "transport",
+    "jumlah": 20000,
+    "metode_bayar": "tunai",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P014",
+    "tanggal": "2026-06-22",
+    "bulan": "2026-06",
+    "keterangan": "beli hiasan",
+    "kategori": "bahan",
+    "jumlah": 40000,
+    "metode_bayar": "tunai",
+    "status_tanggal": "asli",
+    "flags": [
+      "kategori_diisi_dari_keterangan_cek"
+    ]
+  },
+  {
+    "pengeluaran_id": "P015",
+    "tanggal": "2026-06-24",
+    "bulan": "2026-06",
+    "keterangan": "boost post IG",
+    "kategori": "iklan",
+    "jumlah": 150000,
+    "metode_bayar": "transfer",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P016",
+    "tanggal": "2026-06-26",
+    "bulan": "2026-06",
+    "keterangan": "kapas, tisu, cleanser",
+    "kategori": "bahan",
+    "jumlah": 110000,
+    "metode_bayar": "qris",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P017",
+    "tanggal": "2026-07-01",
+    "bulan": "2026-07",
+    "keterangan": "bayar sewa tempat",
+    "kategori": "sewa",
+    "jumlah": 1500000,
+    "metode_bayar": "transfer",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P018",
+    "tanggal": "2026-07-09",
+    "bulan": "2026-07",
+    "keterangan": "boost post IG",
+    "kategori": "iklan",
+    "jumlah": 200000,
+    "metode_bayar": "transfer",
+    "status_tanggal": "saran_otomatis",
+    "flags": [
+      "tanggal_saran_otomatis"
+    ]
+  },
+  {
+    "pengeluaran_id": "P019",
+    "tanggal": "2026-07-11",
+    "bulan": "2026-07",
+    "keterangan": "token listrik + wifi",
+    "kategori": "utilitas",
+    "jumlah": 274000,
+    "metode_bayar": "tunai",
+    "status_tanggal": "asli",
+    "flags": [
+      "kategori_diisi_dari_keterangan_cek"
+    ]
+  },
+  {
+    "pengeluaran_id": "P020",
+    "tanggal": "2026-07-18",
+    "bulan": "2026-07",
+    "keterangan": "beli tisu & kapas",
+    "kategori": "bahan",
+    "jumlah": 130,
+    "metode_bayar": "qris",
+    "status_tanggal": "asli",
+    "flags": [
+      "jumlah_mencurigakan",
+      "kategori_diisi_dari_keterangan_cek"
+    ]
+  },
+  {
+    "pengeluaran_id": "P021",
+    "tanggal": "2026-07-23",
+    "bulan": "2026-07",
+    "keterangan": "beli gel polish",
+    "kategori": "bahan",
+    "jumlah": 650000,
+    "metode_bayar": "transfer",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P022",
+    "tanggal": "2026-08-05",
+    "bulan": "2026-08",
+    "keterangan": "bayar sewa tempat",
+    "kategori": "sewa",
+    "jumlah": 1500000,
+    "metode_bayar": "transfer",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P023",
+    "tanggal": "2026-08-06",
+    "bulan": "2026-08",
+    "keterangan": "token listrik + wifi",
+    "kategori": "utilitas",
+    "jumlah": 286000,
+    "metode_bayar": "qris",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P024",
+    "tanggal": "2026-08-10",
+    "bulan": "2026-08",
+    "keterangan": "kapas, tisu, cleanser",
+    "kategori": "bahan",
+    "jumlah": 120000,
+    "metode_bayar": "tunai",
+    "status_tanggal": "asli",
+    "flags": [
+      "kategori_diisi_dari_keterangan_cek"
+    ]
+  },
+  {
+    "pengeluaran_id": "P025",
+    "tanggal": "2026-08-12",
+    "bulan": "2026-08",
+    "keterangan": "rhinestone + charm 3D",
+    "kategori": "bahan",
+    "jumlah": 210000,
+    "metode_bayar": "transfer",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P026",
+    "tanggal": "2026-08-20",
+    "bulan": "2026-08",
+    "keterangan": "beli gel polish",
+    "kategori": "bahan",
+    "jumlah": 300000,
+    "metode_bayar": "transfer",
+    "status_tanggal": "asli",
+    "flags": [
+      "kategori_diisi_dari_keterangan_cek"
+    ]
+  },
+  {
+    "pengeluaran_id": "P027",
+    "tanggal": "2026-08-24",
+    "bulan": "2026-08",
+    "keterangan": "ads instagram",
+    "kategori": "iklan",
+    "jumlah": 50000,
+    "metode_bayar": "transfer",
+    "status_tanggal": "asli",
+    "flags": [
+      "kategori_diisi_dari_keterangan_cek"
+    ]
+  },
+  {
+    "pengeluaran_id": "P028",
+    "tanggal": "2026-09-02",
+    "bulan": "2026-09",
+    "keterangan": "bayar sewa tempat",
+    "kategori": "sewa",
+    "jumlah": 1500000,
+    "metode_bayar": "tunai",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P029",
+    "tanggal": "2026-09-07",
+    "bulan": "2026-09",
+    "keterangan": "token listrik + wifi",
+    "kategori": "utilitas",
+    "jumlah": 327000,
+    "metode_bayar": "transfer",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P030",
+    "tanggal": "2026-09-10",
+    "bulan": "2026-09",
+    "keterangan": "bayar kelas nail art",
+    "kategori": "pelatihan",
+    "jumlah": 750000,
+    "metode_bayar": "transfer",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P031",
+    "tanggal": "2026-09-18",
+    "bulan": "2026-09",
+    "keterangan": "restock gel",
+    "kategori": "bahan",
+    "jumlah": 700000,
+    "metode_bayar": "tunai",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P032",
+    "tanggal": "2026-09-20",
+    "bulan": "2026-09",
+    "keterangan": "lain2",
+    "kategori": "belum_dikategorikan",
+    "jumlah": 50000,
+    "metode_bayar": "tunai",
+    "status_tanggal": "asli",
+    "flags": [
+      "kategori_tidak_diisi"
+    ]
+  },
+  {
+    "pengeluaran_id": "P033",
+    "tanggal": "2026-09-25",
+    "bulan": "2026-09",
+    "keterangan": "kapas, tisu, cleanser",
+    "kategori": "bahan",
+    "jumlah": 140000,
+    "metode_bayar": "tunai",
+    "status_tanggal": "asli",
+    "flags": [
+      "kategori_diisi_dari_keterangan_cek"
+    ]
+  },
+  {
+    "pengeluaran_id": "P034",
+    "tanggal": "2026-10-03",
+    "bulan": "2026-10",
+    "keterangan": "bayar sewa tempat",
+    "kategori": "sewa",
+    "jumlah": 1500000,
+    "metode_bayar": "transfer",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P035",
+    "tanggal": "2026-10-08",
+    "bulan": "2026-10",
+    "keterangan": "listrik",
+    "kategori": "utilitas",
+    "jumlah": 283000,
+    "metode_bayar": "transfer",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P036",
+    "tanggal": "2026-10-14",
+    "bulan": "2026-10",
+    "keterangan": "alkohol 70% + kapas",
+    "kategori": "bahan",
+    "jumlah": 160000,
+    "metode_bayar": "qris",
+    "status_tanggal": "asli",
+    "flags": []
+  },
+  {
+    "pengeluaran_id": "P037",
+    "tanggal": "2026-10-15",
+    "bulan": "2026-10",
+    "keterangan": "beli cat gel baru",
+    "kategori": "bahan",
+    "jumlah": 600000,
+    "metode_bayar": "qris",
+    "status_tanggal": "asli",
+    "flags": []
+  }
+]
