@@ -1,8 +1,11 @@
 # Dataset The Nail Palace: Data Siap-Pakai Aplikasi
 
 [![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://datasciencs-nail-art.streamlit.app/)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1LBMyXE6k9P2EoofLWoeHNRuKzu78CZEr)
 
 🔗 **Demo dasbor (live):** https://datasciencs-nail-art.streamlit.app/
+
+📓 **Notebook analisis (Google Colab):** https://colab.research.google.com/drive/1LBMyXE6k9P2EoofLWoeHNRuKzu78CZEr
 
 > **Sumber data:** data reservasi disusun tim berdasarkan flow bisnis The Nail Palace dan **disetujui langsung oleh owner**. Studio dijalankan sendiri oleh owner, sehingga pencatatan data belum menjadi kebutuhan; data inilah yang dipakai sebagai acuan. Katalog layanan, harga, dan jam operasional adalah fakta usaha. Detail ada di [Sumber & keterbatasan data](#sumber--keterbatasan-data).
 
@@ -13,10 +16,9 @@ File sumber **tidak diubah**. Semua hasil ada di folder `output/` dan bisa dibua
 Dokumen terkait:
 - [docs/01_masalah_dan_pertanyaan.md](docs/01_masalah_dan_pertanyaan.md): masalah UMKM, peran data, dan pertanyaan bisnis.
 - [docs/02_temuan_rekomendasi.md](docs/02_temuan_rekomendasi.md): temuan dan rekomendasi untuk tim dan owner.
-- [notebooks/analisis_reservasi.ipynb](notebooks/analisis_reservasi.ipynb): analisis P1–P7 (lokal & Google Colab).
-- [dashboard/](dashboard/README.md): dasbor Streamlit (KPI, filter, unggah CSV ekspor aplikasi).
+- [notebooks/analisis_reservasi.ipynb](notebooks/analisis_reservasi.ipynb): analisis P1–P7 (lokal & Google Colab). **[Buka di Colab](https://colab.research.google.com/drive/1LBMyXE6k9P2EoofLWoeHNRuKzu78CZEr)**.
+- [dashboard/](dashboard/README.md): dasbor Streamlit (KPI, filter, unggah CSV ekspor aplikasi). **[Buka demo live](https://datasciencs-nail-art.streamlit.app/)**.
 - [output/dataset_pertanyaan/](output/dataset_pertanyaan/README.md): dataset pertanyaan berlabel (sintetis) untuk model klasifikasi asisten.
-- - [dashboard/](dashboard/README.md): dasbor Streamlit (KPI, filter, unggah CSV ekspor aplikasi). **[Buka demo live](https://datasciencs-nail-art.streamlit.app/)**.
 - [PLAN_SIDE_QUEST.md](PLAN_SIDE_QUEST.md): rencana side quest.
 - [PLAN_MAIN_QUEST.md](PLAN_MAIN_QUEST.md): rencana Main Quest Data Science.
 - [checklist_data_science.md](checklist_data_science.md): progres checklist.
@@ -65,7 +67,11 @@ python3 scripts/validate_seed_backend.py   # 24 cek terhadap constraint Prisma/O
 ```
 
 ### Notebook analisis (P1–P7)
-[`notebooks/analisis_reservasi.ipynb`](notebooks/analisis_reservasi.ipynb) menjawab pertanyaan bisnis di `docs/01_masalah_dan_pertanyaan.md`. Hasilnya:
+[`notebooks/analisis_reservasi.ipynb`](notebooks/analisis_reservasi.ipynb) menjawab pertanyaan bisnis di `docs/01_masalah_dan_pertanyaan.md`. Notebook juga bisa dibuka langsung di Google Colab:
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1LBMyXE6k9P2EoofLWoeHNRuKzu78CZEr)
+
+Hasilnya:
 - grafik di `reports/figures/`;
 - file untuk tim di `output/analisis/`:
 
@@ -85,14 +91,18 @@ cd notebooks && ../.venv/bin/jupyter nbconvert --to notebook --execute --inplace
 ```
 
 **Menjalankan notebook di Google Colab:**
+
+Notebook yang sudah diunggah dan siap dibuka: **[analisis_reservasi di Colab](https://colab.research.google.com/drive/1LBMyXE6k9P2EoofLWoeHNRuKzu78CZEr)**
+
+Langkah:
 1. Buat paketnya dengan `python3 scripts/buat_paket_colab.py`. Hasilnya `colab_bundle.zip` (±0,5 MB), berisi data, notebook, dan `xlsx_reader.py`.
-2. Buka Colab → *File › Upload notebook* → pilih `notebooks/analisis_reservasi.ipynb`.
+2. Buka notebook lewat link di atas. Atau, kalau ingin versi dari repo: Colab → *File › Upload notebook* → pilih `notebooks/analisis_reservasi.ipynb`.
 3. Jalankan sel persiapan lalu unggah `colab_bundle.zip`. Atau simpan zip di Google Drive (`MyDrive/nail-art/`) dan set `PAKAI_DRIVE = True`.
 4. *Runtime › Run all*. Sel terakhir mengunduh hasil analisis sebagai zip.
 
 Colab sudah menyediakan pandas, numpy, matplotlib, dan seaborn, jadi tidak perlu instalasi tambahan.
 
-**Mengubah notebook:** sumbernya `notebooks/_build_notebook.py`. Edit file itu, lalu jalankan `.venv/bin/python notebooks/_build_notebook.py` dan eksekusi ulang notebook. Teks jawaban (`ANS`) perlu diperbarui manual bila datanya berubah.
+**Mengubah notebook:** sumbernya `notebooks/_build_notebook.py`. Edit file itu, lalu jalankan `.venv/bin/python notebooks/_build_notebook.py` dan eksekusi ulang notebook. Teks jawaban (`ANS`) perlu diperbarui manual bila datanya berubah. Setelah itu, unggah ulang notebook ke Colab agar versi di Colab sama dengan versi di repo.
 
 ### Seed untuk backend aplikasi
 `output/seed_backend/` berisi `services`, `jam_operasional`, dan `blocked_slots` (CSV + JSON) dengan format model Prisma `Service`, `BusinessHour`, dan `BlockedSlot` di `backend-nail-art-app`. Pemetaan kolom, keputusan harga, dan contoh `seed.ts` ada di [output/seed_backend/README.md](output/seed_backend/README.md).
@@ -107,10 +117,10 @@ Detail: [output/dataset_pertanyaan/README.md](output/dataset_pertanyaan/README.m
 ### Dasbor Streamlit
 Demo online: https://datasciencs-nail-art.streamlit.app/
 
-​```bash
+```bash
 .venv/bin/streamlit run dashboard/app.py      # data dummy / seed demo / unggah ekspor aplikasi
 .venv/bin/pytest -q dashboard/tests
-​```
+```
 Detail: [dashboard/README.md](dashboard/README.md).
 
 ### Seed reservasi demo
@@ -301,9 +311,4 @@ Semua poin di bawah sudah masuk ke `koreksi_owner.csv`, kecuali jadwal bentrok k
 
 - **Tanggal hasil saran**: 13 tanggal layanan dari saran v2 dan 4 dari tukar otomatis, ditambah tanggal catat hasil saran (`status_tanggal*` ≠ `asli`).
 - **BK-0141 dan BK-0279**: tanggalnya tetap tidak logis (BK-0141 jatuh di hari Minggu saat studio tutup).
-- **Duplikat**: terutama BK-0063/0064 dan BK-0179/0180, yang baru menjadi kembar setelah tanggal saran dipakai.
-- **Harga estimasi**: 50 booking memakai harga katalog, bukan harga transaksi asli.
-- **Harga Rp0**: BK-0040, BK-0174, BK-0257.
-- **Pengeluaran P020** sebesar Rp130 (kemungkinan lupa "rb"). Nilainya belum diubah, hanya ditandai `jumlah_mencurigakan`.
-- **Jadwal bentrok**: 4 booking. Wajar atau tidaknya bergantung pada jumlah nail artist.
-- **customer_id kosong**: 8 booking.
+- **Duplikat**: terutama BK-0063/0064 dan BK-0179/0180, yang baru menjadi kembar setelah tang
