@@ -33,7 +33,9 @@ SUMBER_INFO = {
     "aplikasi": "Ekspor aplikasi (Admin › Ekspor CSV). Data pribadi tidak ikut diekspor.",
 }
 
-st.set_page_config(page_title="Dasbor Reservasi · The Nail Palace", layout="wide")
+# sidebar ditutup: semua kontrol ada di halaman utama supaya muat di iframe sempit
+st.set_page_config(page_title="Dasbor Reservasi · The Nail Palace", layout="wide",
+                   initial_sidebar_state="collapsed")
 
 st.markdown(
     """
@@ -42,25 +44,22 @@ st.markdown(
 
 html, body, [class*="css"], .stApp { font-family: 'Public Sans', sans-serif; color: #2b2623; }
 .stApp { background: #faf7f4; }
-#MainMenu, footer, [data-testid="stToolbar"], [data-testid="stDecoration"] { display: none !important; }
+#MainMenu, footer, [data-testid="stToolbar"], [data-testid="stDecoration"],
+section[data-testid="stSidebar"], [data-testid="stSidebarCollapsedControl"], [data-testid="collapsedControl"] { display: none !important; }
 header[data-testid="stHeader"] { background: transparent; }
-.block-container { padding-top: 2.2rem; padding-bottom: 3rem; max-width: 1280px; }
+.block-container { padding-top: 1.4rem; padding-bottom: 2rem; padding-left: 1.2rem; padding-right: 1.2rem; max-width: 1280px; }
 
 /* kepala halaman */
-.kepala { margin-bottom: 1.4rem; }
+.kepala { margin-bottom: 1rem; }
 .kepala .atas { font-size: .72rem; letter-spacing: .14em; text-transform: uppercase; color: #a8475f; font-weight: 600; }
-.kepala h1 { font-family: 'Newsreader', serif; font-weight: 500; font-size: 2.4rem; line-height: 1.15;
+.kepala h1 { font-family: 'Newsreader', serif; font-weight: 500; font-size: clamp(1.7rem, 4vw, 2.4rem); line-height: 1.15;
              margin: .25rem 0 .35rem; padding: 0; color: #2b2623; }
 .kepala .ket { color: #80776f; font-size: .9rem; }
-
-/* sidebar */
-section[data-testid="stSidebar"] { background: #f3eee8; border-right: 1px solid #e8e1da; }
-section[data-testid="stSidebar"] h2 { font-family: 'Newsreader', serif; font-weight: 500; font-size: 1.3rem; }
 
 /* kartu KPI */
 div[data-testid="stMetric"] { background: #fff; border: 1px solid #e8e1da; border-radius: 10px; padding: .95rem 1.05rem; }
 div[data-testid="stMetricLabel"] p { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: #80776f; font-weight: 500; }
-div[data-testid="stMetricValue"] { font-family: 'Newsreader', serif; font-size: clamp(1.3rem, 1.9vw, 1.9rem); font-weight: 500; color: #2b2623; }
+div[data-testid="stMetricValue"] { font-family: 'Newsreader', serif; font-size: clamp(1.3rem, 2.2vw, 1.9rem); font-weight: 500; color: #2b2623; }
 /* jangan potong teks dengan "..." */
 div[data-testid="stMetricValue"], div[data-testid="stMetricValue"] > div,
 div[data-testid="stMetricLabel"], div[data-testid="stMetricLabel"] p, div[data-testid="stMetricLabel"] > div {
@@ -73,7 +72,9 @@ div[data-testid="stVerticalBlockBorderWrapper"] { background: #fff; border-color
 
 /* input */
 div[data-baseweb="select"] > div, div[data-baseweb="input"] > div { border-radius: 8px; border-color: #e8e1da; background: #fff; }
-span[data-baseweb="tag"] { background: #f3e3e7 !important; color: #6e2a3d !important; border-radius: 6px; }
+span[data-baseweb="tag"] { background: #f3e3e7 !important; color: #6e2a3d !important; border-radius: 6px;
+                           max-width: 100% !important; }
+span[data-baseweb="tag"] span { max-width: none !important; }   /* teks tag tidak dipotong "..." */
 label p { font-size: .78rem !important; color: #80776f !important; font-weight: 500; }
 
 /* tabel & expander */
@@ -106,21 +107,24 @@ def kartu(judul: str, sub: str | None = None):
     return c
 
 
-# ------------------------------------------------------------------ sumber data
-with st.sidebar:
-    st.header("Sumber data")
-    pilihan = st.radio("Pilih data", [*SUMBER_BAWAAN, "Unggah CSV"], index=0)
+# ------------------------------------------------------------------ kepala (diisi setelah data dimuat)
+slot_kepala = st.empty()
+
+
+def kepala(ket: str):
+    slot_kepala.markdown(f"<div class='kepala'><div class='atas'>The Nail Palace</div><h1>Dasbor Reservasi</h1>"
+                         f"<div class='ket'>{ket}</div></div>", unsafe_allow_html=True)
+
+
+# ------------------------------------------------------------------ sumber data (halaman utama, bukan sidebar)
+with st.container(border=True):
+    pilihan = st.radio("Sumber data", [*SUMBER_BAWAAN, "Unggah CSV"], index=0, horizontal=True)
     unggahan = None
     if pilihan == "Unggah CSV":
         unggahan = st.file_uploader("File CSV", type=["csv"],
                                     help="Ekspor reservasi dari admin aplikasi (Ekspor CSV), output/csv/booking.csv, "
                                          "atau output/seed_demo/reservasi.csv. Format dikenali otomatis.")
     st.caption("Metrik memakai definisi yang sama dengan dashboard admin aplikasi (FR-10).")
-
-
-def kepala(ket: str):
-    st.markdown(f"<div class='kepala'><div class='atas'>The Nail Palace</div><h1>Dasbor Reservasi</h1>"
-                f"<div class='ket'>{ket}</div></div>", unsafe_allow_html=True)
 
 
 @st.cache_data(show_spinner=False)
@@ -131,7 +135,7 @@ def muat_path(path: str) -> pd.DataFrame:
 try:
     if pilihan == "Unggah CSV":
         if unggahan is None:
-            kepala("Unggah file CSV di panel kiri untuk mulai.")
+            kepala("Unggah file CSV di atas untuk mulai.")
             st.stop()
         df_all = D.muat(unggahan)
     else:
@@ -147,13 +151,14 @@ except D.FormatTidakDikenal as e:
 jenis = df_all["jenis_data"].iloc[0] if len(df_all) else "aplikasi"
 kepala(SUMBER_INFO[jenis])
 
-# ------------------------------------------------------------------ filter
+# ------------------------------------------------------------------ filter (2 × 2 agar muat di layar sempit)
 with st.container(border=True):
-    f1, f2, f3, f4 = st.columns([1.5, 1, 1, 1])
     tmin, tmax = df_all["tanggal"].min().date(), df_all["tanggal"].max().date()
+    f1, f2 = st.columns(2)
     rentang = f1.date_input("Rentang tanggal layanan", (tmin, tmax), min_value=tmin, max_value=tmax, format="DD/MM/YYYY")
     status_ada = [s for s in D.STATUS_URUT if s in set(df_all["status"])]
     f_status = f2.multiselect("Status", status_ada, default=status_ada, format_func=D.LABEL_STATUS.get)
+    f3, f4 = st.columns(2)
     kanal_ada = sorted(df_all["kanal"].dropna().unique())
     f_kanal = f3.multiselect("Kanal / sumber", kanal_ada, default=kanal_ada, format_func=lambda k: D.LABEL_KANAL.get(k, k))
     kat_ada = sorted(df_all["kategori"].dropna().unique())
@@ -166,11 +171,11 @@ if df.empty:
     st.info("Tidak ada reservasi untuk filter ini. Longgarkan filter di atas.")
     st.stop()
 
-# ------------------------------------------------------------------ KPI
+# ------------------------------------------------------------------ KPI (2 baris × 3 kartu)
 m = D.metrik(df)
 pct = lambda x: "–" if x is None else f"{x:.1%}"  # noqa: E731
 st.write("")
-k = st.columns([1, 1, 1, 1, 1, 1.6])
+k = st.columns(3) + st.columns(3)
 k[0].metric("Reservasi", f"{m['total']:,}".replace(",", "."), help=f"{m['per_minggu']:.1f} per minggu" if m["per_minggu"] else None)
 k[1].metric("Selesai", f"{m['selesai']:,}".replace(",", "."))
 k[2].metric("No-show rate", pct(m["no_show_rate"]), help="tidak hadir ÷ (selesai + tidak hadir), sama dengan FR-10")
@@ -208,7 +213,7 @@ with c2:
                          "y": {"field": "hari", "type": "ordinal", "sort": D.HARI, "title": None, "axis": {"grid": False}},
                          "color": {"field": "reservasi", "type": "quantitative", "title": "reservasi",
                                    "scale": {"range": ["#f6e9e6", "#d98fa0", AKSEN_TUA]},
-                                   "legend": {"orient": "right", "gradientLength": 120}},
+                                   "legend": {"orient": "bottom", "gradientLength": 120}},
                          "tooltip": [{"field": "hari", "title": "Hari"}, {"field": "jam_label", "title": "Jam"},
                                      {"field": "reservasi", "type": "quantitative", "title": "Reservasi"}]}}, hj, tinggi=270)
 
