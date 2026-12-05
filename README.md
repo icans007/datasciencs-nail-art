@@ -1,5 +1,9 @@
 # Dataset The Nail Palace: Data Siap-Pakai Aplikasi
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://datasciencs-nail-art.streamlit.app/)
+
+🔗 **Demo dasbor (live):** https://datasciencs-nail-art.streamlit.app/
+
 > **Sumber data:** data reservasi disusun tim berdasarkan flow bisnis The Nail Palace dan **disetujui langsung oleh owner**. Studio dijalankan sendiri oleh owner, sehingga pencatatan data belum menjadi kebutuhan; data inilah yang dipakai sebagai acuan. Katalog layanan, harga, dan jam operasional adalah fakta usaha. Detail ada di [Sumber & keterbatasan data](#sumber--keterbatasan-data).
 
 Pipeline untuk mengubah `dataset baru.xlsx` (versi rapi v2, Capstone Asah 2026 tim A26-CS032) menjadi **CSV + JSON** yang bersih dan konsisten. Hasilnya siap diimpor ke aplikasi web reservasi (katalog layanan, slot, jadwal, status reservasi) dan dipakai untuk analisis Data Science.
@@ -12,6 +16,7 @@ Dokumen terkait:
 - [notebooks/analisis_reservasi.ipynb](notebooks/analisis_reservasi.ipynb): analisis P1–P7 (lokal & Google Colab).
 - [dashboard/](dashboard/README.md): dasbor Streamlit (KPI, filter, unggah CSV ekspor aplikasi).
 - [output/dataset_pertanyaan/](output/dataset_pertanyaan/README.md): dataset pertanyaan berlabel (sintetis) untuk model klasifikasi asisten.
+- - [dashboard/](dashboard/README.md): dasbor Streamlit (KPI, filter, unggah CSV ekspor aplikasi). **[Buka demo live](https://datasciencs-nail-art.streamlit.app/)**.
 - [PLAN_SIDE_QUEST.md](PLAN_SIDE_QUEST.md): rencana side quest.
 - [PLAN_MAIN_QUEST.md](PLAN_MAIN_QUEST.md): rencana Main Quest Data Science.
 - [checklist_data_science.md](checklist_data_science.md): progres checklist.
@@ -100,10 +105,12 @@ python3 scripts/buat_dataset_pertanyaan.py && python3 scripts/validate_dataset_p
 Detail: [output/dataset_pertanyaan/README.md](output/dataset_pertanyaan/README.md).
 
 ### Dasbor Streamlit
-```bash
+Demo online: https://datasciencs-nail-art.streamlit.app/
+
+​```bash
 .venv/bin/streamlit run dashboard/app.py      # data dummy / seed demo / unggah ekspor aplikasi
 .venv/bin/pytest -q dashboard/tests
-```
+​```
 Detail: [dashboard/README.md](dashboard/README.md).
 
 ### Seed reservasi demo
