@@ -1,0 +1,158 @@
+{
+  "versi": "1.0",
+  "jenis_data": "dummy_disetujui_owner",
+  "model": "ridge_selisih_katalog",
+  "catatan": "usulan = prediksi dibulatkan ke atas per 15 menit, minimal durasi katalog; perlu konfirmasi owner sebelum mengubah services.duration_minutes",
+  "layanan": [
+    {
+      "service_id": "S01",
+      "nama_layanan": "Manicure Basic",
+      "durasi_katalog": 60,
+      "n_data_riil": 6,
+      "rata_selisih_riil": 2.5,
+      "prediksi_model": 63.9,
+      "usulan_menit": 60,
+      "status": "pantau (n<10)"
+    },
+    {
+      "service_id": "S02",
+      "nama_layanan": "Pedicure Basic",
+      "durasi_katalog": 60,
+      "n_data_riil": 4,
+      "rata_selisih_riil": 11.2,
+      "prediksi_model": 69.3,
+      "usulan_menit": 60,
+      "status": "pantau (n<10)"
+    },
+    {
+      "service_id": "S03",
+      "nama_layanan": "Manicure + Pedicure",
+      "durasi_katalog": 120,
+      "n_data_riil": 7,
+      "rata_selisih_riil": 6.4,
+      "prediksi_model": 124.9,
+      "usulan_menit": 120,
+      "status": "pantau (n<10)"
+    },
+    {
+      "service_id": "S04",
+      "nama_layanan": "Gel Polish Polos",
+      "durasi_katalog": 60,
+      "n_data_riil": 19,
+      "rata_selisih_riil": 4.7,
+      "prediksi_model": 67.7,
+      "usulan_menit": 60,
+      "status": "tetap"
+    },
+    {
+      "service_id": "S05",
+      "nama_layanan": "Gel Polish + Nail Art Simple",
+      "durasi_katalog": 90,
+      "n_data_riil": 16,
+      "rata_selisih_riil": 9.4,
+      "prediksi_model": 95.7,
+      "usulan_menit": 105,
+      "status": "usul_naik"
+    },
+    {
+      "service_id": "S06",
+      "nama_layanan": "Gel Polish + Nail Art Full",
+      "durasi_katalog": 120,
+      "n_data_riil": 24,
+      "rata_selisih_riil": 3.1,
+      "prediksi_model": 124.8,
+      "usulan_menit": 120,
+      "status": "tetap"
+    },
+    {
+      "service_id": "S07",
+      "nama_layanan": "French Tip / Ombre",
+      "durasi_katalog": 90,
+      "n_data_riil": 7,
+      "rata_selisih_riil": 10.7,
+      "prediksi_model": 96.7,
+      "usulan_menit": 90,
+      "status": "pantau (n<10)"
+    },
+    {
+      "service_id": "S08",
+      "nama_layanan": "Nail Extension (Soft Gel)",
+      "durasi_katalog": 150,
+      "n_data_riil": 7,
+      "rata_selisih_riil": 2.1,
+      "prediksi_model": 148.5,
+      "usulan_menit": 150,
+      "status": "pantau (n<10)"
+    },
+    {
+      "service_id": "S09",
+      "nama_layanan": "Nail Extension + Art",
+      "durasi_katalog": 180,
+      "n_data_riil": 5,
+      "rata_selisih_riil": -12.0,
+      "prediksi_model": 176.6,
+      "usulan_menit": 180,
+      "status": "pantau (n<10)"
+    },
+    {
+      "service_id": "S10",
+      "nama_layanan": "Refill Extension",
+      "durasi_katalog": 120,
+      "n_data_riil": 11,
+      "rata_selisih_riil": 1.4,
+      "prediksi_model": 120.4,
+      "usulan_menit": 120,
+      "status": "tetap"
+    },
+    {
+      "service_id": "S11",
+      "nama_layanan": "Cat Eye / Chrome",
+      "durasi_katalog": 90,
+      "n_data_riil": 4,
+      "rata_selisih_riil": 11.2,
+      "prediksi_model": 96.7,
+      "usulan_menit": 90,
+      "status": "pantau (n<10)"
+    },
+    {
+      "service_id": "S12",
+      "nama_layanan": "Remove Gel",
+      "durasi_katalog": 30,
+      "n_data_riil": 8,
+      "rata_selisih_riil": 0.0,
+      "prediksi_model": 36.2,
+      "usulan_menit": 30,
+      "status": "pantau (n<10)"
+    },
+    {
+      "service_id": "S13",
+      "nama_layanan": "Remove Extension",
+      "durasi_katalog": 45,
+      "n_data_riil": 5,
+      "rata_selisih_riil": 15.0,
+      "prediksi_model": 50.2,
+      "usulan_menit": 45,
+      "status": "pantau (n<10)"
+    },
+    {
+      "service_id": "S14",
+      "nama_layanan": "Nail Repair (per kuku)",
+      "durasi_katalog": 15,
+      "n_data_riil": 1,
+      "rata_selisih_riil": 0.0,
+      "prediksi_model": 22.1,
+      "usulan_menit": 15,
+      "status": "pantau (n<10)"
+    },
+    {
+      "service_id": "S15",
+      "nama_layanan": "Paket Wisuda / Bridal",
+      "durasi_katalog": 180,
+      "n_data_riil": 4,
+      "rata_selisih_riil": 0.0,
+      "prediksi_model": 181.0,
+      "usulan_menit": 180,
+      "status": "pantau (n<10)"
+    }
+  ]
+}

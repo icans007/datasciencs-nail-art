@@ -1,0 +1,92 @@
+{
+  "versi": "1.0",
+  "jenis_data": "dummy_disetujui_owner",
+  "model": "logistic_regression",
+  "target": "reservasi tidak berjalan (batal/tidak_hadir/dijadwalkan_ulang)",
+  "intercept": -0.984481,
+  "numerik": {
+    "log_jeda": {
+      "mean": 1.253281,
+      "std": 0.950796,
+      "coef": -0.006871
+    },
+    "pesan_mendadak": {
+      "mean": 0.380137,
+      "std": 0.48542,
+      "coef": -0.098386
+    },
+    "is_sabtu": {
+      "mean": 0.284247,
+      "std": 0.451055,
+      "coef": -0.054534
+    },
+    "sore": {
+      "mean": 0.434932,
+      "std": 0.495748,
+      "coef": -0.121055
+    },
+    "harga_katalog_rb": {
+      "mean": 154.383562,
+      "std": 76.457058,
+      "coef": 0.081294
+    },
+    "kunjungan_sebelumnya": {
+      "mean": 0.732877,
+      "std": 1.231944,
+      "coef": -0.036955
+    },
+    "pelanggan_baru": {
+      "mean": 0.606164,
+      "std": 0.488599,
+      "coef": -0.022097
+    },
+    "pernah_gagal": {
+      "mean": 0.030822,
+      "std": 0.172835,
+      "coef": -0.089683
+    }
+  },
+  "kategori": {
+    "kategori": {
+      "extension": 0.393485,
+      "gel_polish": 0.347077,
+      "manicure": 0.249314,
+      "nail_art": -0.269419,
+      "paket": -0.10288,
+      "pedicure": -0.512485,
+      "tambahan": -0.261627,
+      "tidak_diketahui": 0.156663
+    },
+    "sumber": {
+      "admin": -0.986894,
+      "online": 0.987021
+    }
+  },
+  "ambang_badge": 0.5987,
+  "catatan_skor": "skor = sigmoid(intercept + sum(coef*(x-mean)/std) + coef_kategori). Model memakai class_weight=balanced, jadi skor adalah PERINGKAT risiko, bukan peluang terkalibrasi. Kategori yang tidak dikenal = 0.",
+  "definisi_fitur": {
+    "log_jeda": "ln(1 + hari antara reservasi dibuat dan hari layanan)",
+    "pesan_mendadak": "1 bila jeda <= 1 hari",
+    "is_sabtu": "1 bila hari layanan Sabtu",
+    "sore": "1 bila jam mulai >= 15:00",
+    "harga_katalog_rb": "harga katalog layanan (ribu rupiah)",
+    "kunjungan_sebelumnya": "jumlah reservasi customer yang hari layanannya sudah lewat",
+    "pelanggan_baru": "1 bila kunjungan_sebelumnya = 0",
+    "pernah_gagal": "1 bila customer pernah batal/tidak hadir/dijadwalkan ulang",
+    "kategori": "kategori layanan",
+    "sumber": "online | admin"
+  },
+  "metrik_uji_waktu": {
+    "fitur": "rekayasa",
+    "model": "Logistic Regression",
+    "cv_pr_auc_mean": 0.225,
+    "cv_pr_auc_std": 0.072,
+    "uji_roc_auc": 0.437,
+    "uji_pr_auc": 0.163,
+    "uji_brier": 0.271,
+    "uji_recall_top20": 0.071,
+    "uji_precision_top20": 0.067
+  },
+  "siap_produksi": false,
+  "gerbang_aktivasi": "uji_roc_auc >= 0.65 dan uji_pr_auc > baseline; latih ulang dengan ekspor FR-15"
+}

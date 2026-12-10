@@ -1,0 +1,190 @@
+{
+  "versi": "1.0",
+  "jenis_data": "dummy_disetujui_owner",
+  "split_waktu_latih_sampai": "2026-08-31",
+  "klasifikasi_risiko": {
+    "info": {
+      "n_latih": 216,
+      "n_uji": 76,
+      "positif_latih": 26,
+      "positif_uji": 14,
+      "rasio_positif": 0.137
+    },
+    "hasil": [
+      {
+        "fitur": "dasar",
+        "model": "Baseline (rasio kelas)",
+        "cv_pr_auc_mean": 0.12,
+        "cv_pr_auc_std": 0.008,
+        "uji_roc_auc": 0.5,
+        "uji_pr_auc": 0.184,
+        "uji_brier": 0.154,
+        "uji_recall_top20": 0.286,
+        "uji_precision_top20": 0.267
+      },
+      {
+        "fitur": "dasar",
+        "model": "Logistic Regression",
+        "cv_pr_auc_mean": 0.229,
+        "cv_pr_auc_std": 0.066,
+        "uji_roc_auc": 0.404,
+        "uji_pr_auc": 0.154,
+        "uji_brier": 0.276,
+        "uji_recall_top20": 0.0,
+        "uji_precision_top20": 0.0
+      },
+      {
+        "fitur": "dasar",
+        "model": "Random Forest",
+        "cv_pr_auc_mean": 0.291,
+        "cv_pr_auc_std": 0.155,
+        "uji_roc_auc": 0.419,
+        "uji_pr_auc": 0.16,
+        "uji_brier": 0.243,
+        "uji_recall_top20": 0.0,
+        "uji_precision_top20": 0.0
+      },
+      {
+        "fitur": "rekayasa",
+        "model": "Baseline (rasio kelas)",
+        "cv_pr_auc_mean": 0.12,
+        "cv_pr_auc_std": 0.008,
+        "uji_roc_auc": 0.5,
+        "uji_pr_auc": 0.184,
+        "uji_brier": 0.154,
+        "uji_recall_top20": 0.286,
+        "uji_precision_top20": 0.267
+      },
+      {
+        "fitur": "rekayasa",
+        "model": "Logistic Regression",
+        "cv_pr_auc_mean": 0.225,
+        "cv_pr_auc_std": 0.072,
+        "uji_roc_auc": 0.437,
+        "uji_pr_auc": 0.163,
+        "uji_brier": 0.271,
+        "uji_recall_top20": 0.071,
+        "uji_precision_top20": 0.067
+      },
+      {
+        "fitur": "rekayasa",
+        "model": "Random Forest",
+        "cv_pr_auc_mean": 0.244,
+        "cv_pr_auc_std": 0.087,
+        "uji_roc_auc": 0.44,
+        "uji_pr_auc": 0.165,
+        "uji_brier": 0.218,
+        "uji_recall_top20": 0.071,
+        "uji_precision_top20": 0.067
+      }
+    ]
+  },
+  "regresi_durasi": {
+    "info": {
+      "n": 128,
+      "n_latih": 94,
+      "n_uji": 34
+    },
+    "hasil": [
+      {
+        "fitur": "-",
+        "model": "Baseline (durasi katalog)",
+        "cv_mae_mean": 10.23,
+        "cv_mae_std": 2.04,
+        "uji_mae": 9.26,
+        "uji_dalam_15_menit": 0.853,
+        "uji_rmse": 14.32
+      },
+      {
+        "fitur": "-",
+        "model": "Baseline (median per layanan)",
+        "cv_mae_mean": 10.23,
+        "cv_mae_std": 1.66,
+        "uji_mae": 10.37,
+        "uji_dalam_15_menit": 0.794,
+        "uji_rmse": 15.16
+      },
+      {
+        "fitur": "dasar",
+        "model": "Ridge (selisih katalog)",
+        "cv_mae_mean": 11.91,
+        "cv_mae_std": 1.54,
+        "uji_mae": 11.82,
+        "uji_dalam_15_menit": 0.706,
+        "uji_rmse": 14.24
+      },
+      {
+        "fitur": "dasar",
+        "model": "Random Forest (selisih katalog)",
+        "cv_mae_mean": 11.9,
+        "cv_mae_std": 1.57,
+        "uji_mae": 11.35,
+        "uji_dalam_15_menit": 0.706,
+        "uji_rmse": 13.98
+      },
+      {
+        "fitur": "rekayasa",
+        "model": "Ridge (selisih katalog)",
+        "cv_mae_mean": 12.54,
+        "cv_mae_std": 1.62,
+        "uji_mae": 11.58,
+        "uji_dalam_15_menit": 0.706,
+        "uji_rmse": 14.38
+      },
+      {
+        "fitur": "rekayasa",
+        "model": "Random Forest (selisih katalog)",
+        "cv_mae_mean": 12.16,
+        "cv_mae_std": 1.62,
+        "uji_mae": 10.83,
+        "uji_dalam_15_menit": 0.735,
+        "uji_rmse": 13.41
+      }
+    ]
+  },
+  "forecast_harian": {
+    "info": {
+      "n_hari_buka": 174,
+      "minggu_uji": 8,
+      "awal_uji": "2026-09-06",
+      "ambang_hari_ramai": 2.0
+    },
+    "hasil": [
+      {
+        "model": "Naif (rata-rata keseluruhan)",
+        "mae_harian": 0.99,
+        "rmse_harian": 1.222,
+        "recall_hari_ramai": 0.0,
+        "precision_hari_ramai": 0.0
+      },
+      {
+        "model": "Seasonal naive (minggu lalu)",
+        "mae_harian": 1.137,
+        "rmse_harian": 1.463,
+        "recall_hari_ramai": 0.167,
+        "precision_hari_ramai": 0.2
+      },
+      {
+        "model": "Rata-rata per hari, 8 minggu terakhir",
+        "mae_harian": 0.906,
+        "rmse_harian": 1.111,
+        "recall_hari_ramai": 0.667,
+        "precision_hari_ramai": 0.444
+      },
+      {
+        "model": "Poisson (dasar)",
+        "mae_harian": 0.905,
+        "rmse_harian": 1.077,
+        "recall_hari_ramai": 0.667,
+        "precision_hari_ramai": 0.5
+      },
+      {
+        "model": "Poisson (rekayasa)",
+        "mae_harian": 1.086,
+        "rmse_harian": 1.262,
+        "recall_hari_ramai": 0.667,
+        "precision_hari_ramai": 0.222
+      }
+    ]
+  }
+}

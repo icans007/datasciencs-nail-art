@@ -2,7 +2,7 @@
 
 > **Progres per 21 Nov 2026** (setelah dasbor, dataset pertanyaan, dan label v1.0)
 > - Main Quest: **7/7 selesai**. Masih perlu direview tim, ada keputusan owner yang tertunda (lihat #5), dan seed belum diuji impor ke PostgreSQL.
-> - Side Quest: **8/14 selesai**. Dasbor 4/5, data untuk model AI 4/4; model prediksi tidak dikerjakan DS (ranah tim AI).
+> - Side Quest: **12/14 selesai**. Dasbor 4/5, data untuk model AI 4/4, model prediksi 4/5 (integrasi menunggu tim Full-stack).
 >
 > - Terakhir diverifikasi 21 Nov 2026:
 >   - semua file bukti ada;
@@ -113,15 +113,20 @@
 
 ### Model Prediksi untuk Fitur Aplikasi
 
-Tidak dikerjakan tim DS (keputusan 21 Nov 2026). Model klasifikasi pertanyaan dikerjakan tim AI (Naufal, Bima) memakai dataset di atas. Model berbasis data reservasi tidak termasuk project plan, dan dengan 292 baris data dummy hasilnya tidak bermakna.
+Dikerjakan Des 2026 (sebelumnya ditunda 21 Nov). Tiga model berbasis data reservasi, masing-masing untuk satu fitur aplikasi. Lihat [notebooks/model_prediksi.ipynb](notebooks/model_prediksi.ipynb), [docs/03_model_prediksi.md](docs/03_model_prediksi.md), dan [output/model/](output/model/README.md). Model klasifikasi pertanyaan tetap dikerjakan tim AI.
 
--   [ ] Mengembangkan model *classification*, *regression*,
+-   [x] Mengembangkan model *classification*, *regression*,
     *forecasting*, dan model lain yang sesuai kebutuhan fitur.
--   [ ] Melakukan *feature engineering* dan mengevaluasi pengaruhnya
+    - **Selesai.** Klasifikasi risiko reservasi tidak berjalan (badge admin), regresi durasi riil (usulan durasi slot), forecast reservasi harian (penanda hari ramai). Kode: `scripts/model_prediksi.py`.
+-   [x] Melakukan *feature engineering* dan mengevaluasi pengaruhnya
     terhadap kinerja model.
--   [ ] Menguji model pada data yang tidak digunakan untuk *training*
+    - **Selesai.** Lead time (log, mendadak), Sabtu/sore, harga & durasi katalog, riwayat customer anti-leakage, kata kunci desain, tren/musim/awal bulan. Setiap model diuji dengan set fitur *dasar* vs *rekayasa*; hasilnya tidak ada perbaikan berarti, dan untuk forecast justru memburuk.
+-   [x] Menguji model pada data yang tidak digunakan untuk *training*
     dengan pembagian data dan metrik evaluasi yang sesuai.
--   [ ] Membandingkan hasil model dan menjelaskan keterbatasannya jika
+    - **Selesai.** Split waktu (latih ≤ 31 Agu, uji Sep–Okt), CV 5×5 di data latih, walk-forward 8 minggu untuk forecast. Metrik: PR-AUC/ROC-AUC/Brier, MAE/RMSE/±15 menit, MAE harian + recall hari ramai. Tes anti-leakage di `tests/test_model_prediksi.py` (5/5 lulus).
+-   [x] Membandingkan hasil model dan menjelaskan keterbatasannya jika
     menguji lebih dari satu model.
--   [ ] Mengintegrasikan hasil prediksi ke aplikasi web bersama tim
+    - **Selesai.** Setiap model dibandingkan dengan baseline dan 2–4 model lain. Hanya forecast Poisson yang mengalahkan baseline (tipis); klasifikasi dan regresi kalah dari baseline sehingga tidak diaktifkan/hanya jadi pendukung keputusan. Keterbatasan: data dummy, data uji kecil, kanal WA/IG dilebur ke `online`.
+-   ⚠️ Mengintegrasikan hasil prediksi ke aplikasi web bersama tim
     Full-stack.
+    - **Sebagian.** Semua model diekspor sebagai JSON + contoh TypeScript (`output/model/README.md`), termasuk gerbang `siap_produksi`. Pemasangan di backend/frontend belum dilakukan bersama tim Full-stack.

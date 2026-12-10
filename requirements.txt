@@ -8,6 +8,8 @@ seaborn==0.13.2
 jupyter==1.1.1
 ipykernel==7.1.0
 nbconvert==7.16.6
+# Model prediksi (scripts/model_prediksi.py)
+scikit-learn==1.7.2
 # Dasbor (dashboard/) & tes
 streamlit==1.50.0
 pytest==8.4.2

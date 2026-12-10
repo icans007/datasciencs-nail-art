@@ -19,6 +19,7 @@ Dokumen terkait:
 - [notebooks/analisis_reservasi.ipynb](notebooks/analisis_reservasi.ipynb): analisis P1–P7 (lokal & Google Colab). **[Buka di Colab](https://colab.research.google.com/drive/1LBMyXE6k9P2EoofLWoeHNRuKzu78CZEr)**.
 - [dashboard/](dashboard/README.md): dasbor Streamlit (KPI, filter, unggah CSV ekspor aplikasi). **[Buka demo live](https://datasciencs-nail-art.streamlit.app/)**.
 - [output/dataset_pertanyaan/](output/dataset_pertanyaan/README.md): dataset pertanyaan berlabel (sintetis) untuk model klasifikasi asisten.
+- [docs/03_model_prediksi.md](docs/03_model_prediksi.md) dan [notebooks/model_prediksi.ipynb](notebooks/model_prediksi.ipynb): model prediksi untuk fitur aplikasi (klasifikasi risiko, regresi durasi, forecast kepadatan). Serah-terima: [output/model/](output/model/README.md).
 - [PLAN_SIDE_QUEST.md](PLAN_SIDE_QUEST.md): rencana side quest.
 - [PLAN_MAIN_QUEST.md](PLAN_MAIN_QUEST.md): rencana Main Quest Data Science.
 - [checklist_data_science.md](checklist_data_science.md): progres checklist.
@@ -103,6 +104,19 @@ Langkah:
 Colab sudah menyediakan pandas, numpy, matplotlib, dan seaborn, jadi tidak perlu instalasi tambahan.
 
 **Mengubah notebook:** sumbernya `notebooks/_build_notebook.py`. Edit file itu, lalu jalankan `.venv/bin/python notebooks/_build_notebook.py` dan eksekusi ulang notebook. Teks jawaban (`ANS`) perlu diperbarui manual bila datanya berubah. Setelah itu, unggah ulang notebook ke Colab agar versi di Colab sama dengan versi di repo.
+
+### Model prediksi (data reservasi)
+```bash
+.venv/bin/python scripts/model_prediksi.py     # latih + evaluasi 3 model → output/model/
+.venv/bin/pytest tests                         # anti-leakage & konsistensi ekspor JSON
+.venv/bin/python notebooks/_build_notebook_model.py   # bangun ulang notebook model
+```
+| File | Untuk | Isi |
+|---|---|---|
+| `risiko_reservasi_model.json` | Backend admin | Koefisien LogReg + ambang badge + `siap_produksi` |
+| `durasi_rekomendasi.json` | Backend / owner | Usulan durasi per layanan (S05 → 105 menit) |
+| `prakiraan_kepadatan.json` | Frontend kalender | Prakiraan reservasi 4 minggu + tingkat ramai/normal/sepi |
+| `metrik_model.json` | Seluruh tim | Hasil evaluasi semua model vs baseline |
 
 ### Seed untuk backend aplikasi
 `output/seed_backend/` berisi `services`, `jam_operasional`, dan `blocked_slots` (CSV + JSON) dengan format model Prisma `Service`, `BusinessHour`, dan `BlockedSlot` di `backend-nail-art-app`. Pemetaan kolom, keputusan harga, dan contoh `seed.ts` ada di [output/seed_backend/README.md](output/seed_backend/README.md).
