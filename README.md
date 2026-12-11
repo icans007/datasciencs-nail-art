@@ -115,7 +115,7 @@ Colab sudah menyediakan pandas, numpy, matplotlib, dan seaborn, jadi tidak perlu
 |---|---|---|
 | `risiko_reservasi_model.json` | Backend admin | Koefisien LogReg + ambang badge + `siap_produksi` |
 | `durasi_rekomendasi.json` | Backend / owner | Usulan durasi per layanan (S05 → 105 menit) |
-| `prakiraan_kepadatan.json` | Frontend kalender | Prakiraan reservasi 4 minggu + tingkat ramai/normal/sepi |
+| `prakiraan_kepadatan.json` | Frontend kalender | Prakiraan reservasi harian s.d. akhir bulan ke-3 dari hari ini + tingkat ramai/normal/sepi |
 | `metrik_model.json` | Seluruh tim | Hasil evaluasi semua model vs baseline |
 
 ### Seed untuk backend aplikasi

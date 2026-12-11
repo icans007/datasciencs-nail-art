@@ -64,3 +64,11 @@ def test_file_ekspor_lengkap():
     assert all(d["usulan_menit"] >= d["durasi_katalog"] for d in dur)
     fc = json.loads((OUT / "prakiraan_kepadatan.json").read_text())["hari"]
     assert fc and all(h["hari"] != "Minggu" and h["tingkat"] in {"ramai", "normal", "sepi"} for h in fc)
+
+
+def test_prakiraan_mencakup_bulan_berjalan():
+    b = mp.load_booking()
+    d = mp.deret_harian(b, mp.load_libur())
+    fc = mp.prakiraan_ke_depan(d, mp.load_libur(), sampai=mp.batas_prakiraan("2026-12-11"))
+    assert fc.tanggal.iloc[-1] == "2027-03-31"
+    assert fc.tanggal.str.startswith("2026-12").sum() > 20  # Desember penuh (tanpa Minggu)

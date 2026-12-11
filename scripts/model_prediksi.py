@@ -5,7 +5,7 @@ Tiga model, masing-masing untuk satu fitur aplikasi:
                     -> badge "perlu konfirmasi ulang" di daftar reservasi admin.
   2. Regresi      - durasi riil pengerjaan per reservasi
                     -> usulan durasi layanan (slot) di katalog.
-  3. Forecasting  - jumlah reservasi per hari buka, 4 minggu ke depan
+  3. Forecasting  - jumlah reservasi per hari buka, sampai akhir bulan ke-3 dari hari ini
                     -> penanda "hari ramai" di kalender reservasi.
 
 Semua fitur hanya memakai informasi yang SUDAH ADA saat reservasi dibuat (tanpa harga
@@ -110,7 +110,7 @@ def fitur_reservasi(b: pd.DataFrame) -> pd.DataFrame:
     f["sore"] = (f["jam_mulai"] >= 15).astype(int)
     f["durasi_katalog"] = b["durasi_katalog"].fillna(b["durasi_katalog"].median())
     f["harga_katalog_rb"] = b["harga_katalog"].fillna(b["harga_katalog"].median()) / 1000
-    f["harga_variabel"] = (~b["harga_tetap"].fillna(True).astype(bool)).astype(int)
+    f["harga_variabel"] = (b["harga_tetap"] == False).astype(int)  # noqa: E712  (kosong -> 0)
     rw = riwayat_pelanggan(b)
     f["kunjungan_sebelumnya"] = rw["kunjungan_sebelumnya"]
     f["pelanggan_baru"] = (rw["kunjungan_sebelumnya"] == 0).astype(int)
@@ -433,11 +433,28 @@ def jalankan_forecast(d, minggu_uji=8):
     return pd.DataFrame(hasil), detail, info
 
 
-def prakiraan_ke_depan(d, libur, model_key="dasar", minggu=4):
+BULAN_KE_DEPAN = 3  # prakiraan mencakup sampai akhir bulan ke-3 setelah hari ini
+
+
+def batas_prakiraan(hari_ini=None, bulan=BULAN_KE_DEPAN):
+    """Akhir bulan ke-`bulan` setelah hari ini (mis. 11 Des 2026 -> 31 Mar 2027)."""
+    hari_ini = pd.Timestamp.today().normalize() if hari_ini is None else pd.Timestamp(hari_ini)
+    return (hari_ini + pd.DateOffset(months=bulan)) + pd.offsets.MonthEnd(0)
+
+
+def prakiraan_ke_depan(d, libur, model_key="dasar", sampai=None):
+    """Prakiraan per hari buka, dari hari setelah data terakhir sampai `sampai`.
+
+    Default `sampai` = batas_prakiraan(), supaya kalender bulan berjalan dan beberapa bulan
+    berikutnya selalu punya penanda walaupun data terakhir sudah lewat beberapa minggu.
+    Model "dasar" hanya memakai hari dalam seminggu, jadi horizon panjang tidak mengekstrapolasi tren.
+    Hari tutup diambil dari hari Minggu + hari_libur.csv; libur yang belum tercatat perlu ditambahkan di sana.
+    """
     t0 = d["tanggal"].min()
     cols = FITUR_FC[model_key]
     m = _poisson(cols).fit(fitur_harian(d, t0)[cols["num"] + cols["cat"]], d["jumlah"])
-    hari = pd.date_range(d["tanggal"].max() + pd.Timedelta(days=1), periods=7 * minggu, freq="D")
+    sampai = batas_prakiraan() if sampai is None else pd.Timestamp(sampai)
+    hari = pd.date_range(d["tanggal"].max() + pd.Timedelta(days=1), sampai, freq="D")
     dd = pd.DataFrame({"tanggal": hari})
     dd = dd[(dd["tanggal"].dt.dayofweek != 6) & ~dd["tanggal"].isin(libur)].reset_index(drop=True)
     p = m.predict(fitur_harian(dd, t0)[cols["num"] + cols["cat"]])
@@ -483,6 +500,8 @@ def main():
     (OUT / "prakiraan_kepadatan.json").write_text(json.dumps(
         {"versi": VERSI, "jenis_data": "dummy_disetujui_owner", "model": f"poisson_{key}",
          "dibuat_dari_data_sampai": str(d["tanggal"].max().date()),
+         "berlaku_sampai": fc["tanggal"].iloc[-1],
+         "catatan": "hari tutup = Minggu + hari_libur.csv; jalankan ulang tiap minggu/bulan agar horizon ikut maju",
          "aturan_tingkat": "ramai > p75 harian historis; normal >= p25; sisanya sepi",
          "hari": fc.to_dict(orient="records")}, indent=2, ensure_ascii=False))
 

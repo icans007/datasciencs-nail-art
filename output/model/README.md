@@ -78,7 +78,7 @@ Backend cukup memakai `usulan_menit` saat membuat seed `services` **setelah owne
 { "tanggal": "2026-11-07", "hari": "Sabtu", "prakiraan_reservasi": 2.55, "tingkat": "ramai" }
 ```
 
-Frontend dapat mewarnai tanggal di kalender berdasarkan `tingkat`. Dibuat dari data sampai `dibuat_dari_data_sampai`; di produksi dijalankan ulang tiap minggu (cron/GitHub Actions) dari ekspor FR-15.
+Frontend dapat mewarnai tanggal di kalender berdasarkan `tingkat`. Horizon: dari hari setelah `dibuat_dari_data_sampai` sampai `berlaku_sampai` (akhir bulan ke-3 dari tanggal script dijalankan). Tanggal yang tidak ada di file = hari tutup (Minggu/libur) atau di luar horizon, jadi tampilkan tanpa penanda. Di produksi dijalankan ulang tiap minggu (cron/GitHub Actions) dari ekspor FR-15 supaya horizon ikut maju.
 
 ## Memperbarui
 ```bash

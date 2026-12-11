@@ -39,6 +39,17 @@ Aturan yang dipakai di ketiga model:
 """)
 
 code(r"""
+# Persiapan Google Colab: ambil kode & data dari GitHub (dilewati bila dijalankan lokal).
+import os, sys
+REPO = "https://github.com/icans007/datasciencs-nail-art.git"  # ganti bila nama repo berbeda
+if "google.colab" in sys.modules and not os.path.exists("scripts/model_prediksi.py"):
+    if not os.path.exists("/content/datasciencs-nail-art"):
+        os.system(f"git clone -q {REPO} /content/datasciencs-nail-art")
+    os.chdir("/content/datasciencs-nail-art/notebooks")
+print("folder kerja:", os.getcwd())
+""")
+
+code(r"""
 import sys, json
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -145,11 +156,11 @@ fc = mp.prakiraan_ke_depan(d, libur, "dasar")
 fig, ax = plt.subplots(figsize=(11, 3.6))
 ax.plot(d["tanggal"], d["jumlah"], color="#bbb", lw=.8, label="aktual")
 ax.plot(det3["tanggal"], det3["Poisson (dasar)"], color="#2a78d6", lw=1.6, label="Poisson (walk-forward)")
-ax.plot(pd.to_datetime(fc["tanggal"]), fc["prakiraan_reservasi"], color="#d9534f", lw=1.6, label="prakiraan 4 minggu")
+ax.plot(pd.to_datetime(fc["tanggal"]), fc["prakiraan_reservasi"], color="#d9534f", lw=1.6, label="prakiraan ke depan")
 ax.axhline(i3["ambang_hari_ramai"], ls=":", color="k", lw=.8, label="ambang ramai (p75)")
 ax.set_ylabel("reservasi / hari"); ax.legend(ncol=4, fontsize=8)
 plt.tight_layout(); plt.savefig(FIG / "m3_forecast_harian.png"); plt.show()
-fc.head(12)
+print("prakiraan:", fc.tanggal.iloc[0], "s/d", fc.tanggal.iloc[-1]); fc.head(12)
 """)
 md(r"""
 **Interpretasi**
