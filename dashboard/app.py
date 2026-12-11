@@ -121,7 +121,8 @@ with st.container(border=True):
     pilihan = st.radio("Sumber data", [*SUMBER_BAWAAN, "Unggah CSV"], index=0, horizontal=True)
     unggahan = None
     if pilihan == "Unggah CSV":
-        unggahan = st.file_uploader("File CSV", type=["csv"],
+        # Tanpa type=["csv"]: pesan bawaan Streamlit berbahasa Inggris, jadi ekstensi dicek sendiri di bawah.
+        unggahan = st.file_uploader("File CSV (.csv)",
                                     help="Ekspor reservasi dari admin aplikasi (Ekspor CSV), output/csv/booking.csv, "
                                          "atau output/seed_demo/reservasi.csv. Format dikenali otomatis.")
     st.caption("Metrik memakai definisi yang sama dengan dashboard admin aplikasi (FR-10).")
@@ -137,6 +138,10 @@ try:
         if unggahan is None:
             kepala("Unggah file CSV di atas untuk mulai.")
             st.stop()
+        if not unggahan.name.lower().endswith(".csv"):
+            kepala("File tidak bisa dimuat.")
+            st.error(f"File {unggahan.name} bukan CSV. Unggah file berekstensi .csv.")
+            st.stop()
         df_all = D.muat(unggahan)
     else:
         path = SUMBER_BAWAAN[pilihan]
@@ -144,7 +149,8 @@ try:
             st.error(f"File {path} belum ada. Jalankan pipeline dulu (lihat README).")
             st.stop()
         df_all = muat_path(str(path))
-except D.FormatTidakDikenal as e:
+except (D.FormatTidakDikenal, D.CsvKosong) as e:
+    kepala("File tidak bisa dimuat.")
     st.error(str(e))
     st.stop()
 

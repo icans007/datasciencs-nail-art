@@ -30,6 +30,10 @@ class FormatTidakDikenal(ValueError):
     pass
 
 
+class CsvKosong(ValueError):
+    """File CSV 0 byte / hanya spasi, atau hanya header tanpa baris data."""
+
+
 def kenali_format(df: pd.DataFrame) -> str:
     c = set(df.columns)
     if {"booking_code", "start_at", "service_code"} <= c:
@@ -96,8 +100,16 @@ def dari_aplikasi(df: pd.DataFrame) -> pd.DataFrame:
 
 def muat(sumber) -> pd.DataFrame:
     """`sumber`: path atau file-like (unggahan Streamlit)."""
-    df = pd.read_csv(sumber)
+    try:
+        df = pd.read_csv(sumber)
+    except pd.errors.EmptyDataError:
+        raise CsvKosong("File CSV kosong. Unggah file yang berisi data.") from None
+    except (UnicodeDecodeError, pd.errors.ParserError):
+        raise FormatTidakDikenal("Isi file tidak bisa dibaca sebagai CSV. Pastikan file disimpan sebagai CSV, "
+                                 "bukan Excel atau format lain yang diganti namanya.") from None
     fmt = kenali_format(df)
+    if df.empty:
+        raise CsvKosong("File CSV hanya berisi header, belum ada baris reservasi. Unggah file yang berisi data.")
     return {"dummy": dari_dummy, "demo": dari_demo, "aplikasi": dari_aplikasi}[fmt](df)
 
 
